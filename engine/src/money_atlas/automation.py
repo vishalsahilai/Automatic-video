@@ -8,7 +8,7 @@ import shutil
 import time
 import uuid
 from .flow.batch import FlowBatch, atomic, digest, exclusive, read
-from .flow.factory import make_provider,resolve_config
+from .flow.factory import make_provider
 from .planning import PlannerAPI, ScriptPlanner,make_planner
 from .gemini_keys import GeminiUnavailable
 from .secure_settings import SECRETS
@@ -144,12 +144,9 @@ class VideoWorkflow:
                 if not flow_options:raise ValueError('Local Google Flow runtime is not configured.')
                 if not re.fullmatch(r'https://flow\.google\.com/project/[A-Za-z0-9-]+',prefs['flow_project_url']):
                     raise ValueError('Configure the Google Flow project URL before starting billable planning.')
-                if flow_options.get('provider','google-flow-mcp')=='google-flow-mcp':
-                    flow_options=resolve_config(flow_options,self.engine)
-                    if self.provider_factory is make_provider:
-                        if not all(Path(flow_options[k]).is_file() for k in ('node','server')) or not Path(prefs['flow_chrome']).is_file() or not Path(prefs['flow_profile']).is_absolute():
-                            raise ValueError('Configure the installed Chrome/profile and local Flow runtime before starting billable planning.')
-                elif flow_options.get('provider')=='gflow-cli' and self.provider_factory is make_provider:
+                if self.provider_factory is make_provider and flow_options.get('provider')!='gflow-cli':
+                    raise ValueError('LEGACY_PROVIDER_RETIRED: Historical batch/checkpoints preserved. Review uncertain jobs; no planning or image resubmission was started.')
+                if flow_options.get('provider')=='gflow-cli' and self.provider_factory is make_provider:
                     from .flow.gflow_cli import GflowCLIProvider
                     preflight=self.folder/'gflow-config.json';atomic(preflight,flow_options)
                     check=GflowCLIProvider(preflight,self.root);check.verify();check.generation_gate()

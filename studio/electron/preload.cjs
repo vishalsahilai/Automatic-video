@@ -11,7 +11,7 @@ contextBridge.exposeInMainWorld('api', {
   settingsGet: () => ipcRenderer.invoke('studio:settingsGet'),
   settingsTest: (payload={}) => ipcRenderer.invoke('studio:settingsTest',payload),
   settingsSave: payload => ipcRenderer.invoke('studio:settingsSave',payload),
-  flowLogin: () => ipcRenderer.invoke('studio:flowLogin'),
+  gflowUpdates: () => ipcRenderer.invoke('studio:gflowUpdates'),
   gflowHealth: () => ipcRenderer.invoke('studio:gflowHealth'),
   gflowLogin: () => ipcRenderer.invoke('studio:gflowLogin'),
   characterPick: () => ipcRenderer.invoke('studio:characterPick'),

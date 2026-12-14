@@ -38,6 +38,9 @@ class GflowCLIProvider:
     def __init__(self, config_file, project, runner=None):
         self.config_file = Path(config_file).resolve()
         self.options = read(self.config_file)
+        from .versions import verified_version
+        self.version = self.options.get('version', VERSION)
+        verified_version(self.version)
         self.project = Path(project).resolve()
         self.run_process = runner or subprocess.run
         base = Path(self.options.get('runtime_root', self.config_file.parent))
@@ -53,6 +56,7 @@ class GflowCLIProvider:
     def environment(self):
         env = {k: v for k, v in os.environ.items() if not k.startswith(('GFLOW_', 'FLOW_CLI_', 'CODEX', 'OPENAI', 'QWEN', 'GEMINI', 'DEEPGRAM', 'SLACK')) and k.upper() not in {'PYTHONPATH', 'PYTHONHOME', 'VIRTUAL_ENV', 'HTTP_PROXY', 'HTTPS_PROXY', 'ALL_PROXY', 'NO_PROXY'}}
         env.update(GFLOW_CLI_HOME=str(self.home), GFLOW_CLI_TRANSPORT='ui_automation',
+                   MONEY_ATLAS_GFLOW_VERIFIED_VERSION=self.version,
                    GFLOW_CLI_BROWSER_VISIBILITY='headed', GFLOW_CLI_BROWSER_ENGINE='playwright',
                    GFLOW_CLI_FLOW_HOST='flow.google.com', GFLOW_CLI_UI_MODE='classic',
                    GFLOW_CLI_EXPERIMENTAL_TRANSPORTS='0', GFLOW_CLI_WIRE_READS='0', GFLOW_CLI_WIRE_WRITES='0',
@@ -79,12 +83,12 @@ class GflowCLIProvider:
         if self.verified: return
         if not self.python.is_file(): raise FlowFailure('The pinned isolated gflow Python runtime is missing; run the documented setup script.')
         result = self.invoke([], version=True)
-        if result.returncode or result.stdout.strip() != VERSION:
-            raise FlowFailure('Expected isolated gflow-cli '+VERSION+'; dependencies were not changed automatically.')
+        if result.returncode or result.stdout.strip() != self.version:
+            raise FlowFailure('Expected verified isolated gflow-cli '+self.version+'; dependencies were not changed automatically.')
         check = self.invoke(['--money-atlas-guard-check'], guard_check=True)
         try: proof = json.loads(check.stdout)
         except ValueError: proof = {}
-        if check.returncode or proof != {'guard': 1, 'version': VERSION}:
+        if check.returncode or proof != {'guard': 1, 'version': self.version}:
             raise FlowFailure('Pinned zero-credit image guard is unavailable/incompatible; generation refused.')
         self.verified = True
 
@@ -102,7 +106,7 @@ class GflowCLIProvider:
         if caps.returncode or not isinstance(capabilities.get('capabilities'),dict):
             raise FlowFailure('Pinned gflow capability/configuration check failed; no generation was attempted.')
         status = self.invoke(['auth', 'status', '--profile', self.profile])
-        return dict(provider='gflow-cli', version=VERSION, authenticated=status.returncode == 0,
+        return dict(provider='gflow-cli', version=self.version, authenticated=status.returncode == 0,
                     authentication_exit_code=status.returncode, generation_enabled=bool(self.options.get('generation_enabled', False)),
                     live_compatibility='unverified', transport='ui_automation', browser='headed/playwright', zero_credit_guard=True,
                     capabilities=capabilities, message='Authentication verified; image generation remains untested.' if status.returncode == 0 else 'No verified session in the isolated profile. Sign in manually; no existing profile was copied.')
@@ -124,7 +128,7 @@ class GflowCLIProvider:
         return args
 
     def identity(self, request):
-        data = dict(scene=request.scene_id, prompt=request.prompt, refs=[digest(p) for p in request.references], project=request.project_url, version=VERSION)
+        data = dict(scene=request.scene_id, prompt=request.prompt, refs=[digest(p) for p in request.references], project=request.project_url, version=self.version)
         return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
 
     def record_path(self, request):
@@ -139,7 +143,7 @@ class GflowCLIProvider:
         status = self.health()
         if not status['authenticated']: raise FlowFailure('AUTH_REQUIRED: '+status['message'])
         self.generation_gate()
-        return dict(status='ready_for_confirmation', provider='gflow-cli', version=VERSION, references_attached=len(request.references),
+        return dict(status='ready_for_confirmation', provider='gflow-cli', version=self.version, references_attached=len(request.references),
                     model='Nano Banana 2.1', ratio='16:9', composer_verified=False,
                     message='Local inputs/auth checked. The pinned Direct Image guard must read a fresh zero-credit UI quote before every submit; no composer or generation was opened.')
 
@@ -155,7 +159,7 @@ class GflowCLIProvider:
             for legacy in (self.project/'flow/mcp-state/jobs').glob('*.json'):
                 if read(legacy, {}).get('output_dir') == str(request.output_dir): raise FlowFailure('Existing legacy request preserved; no gflow submission allowed.')
             request.output_dir.mkdir(parents=True, exist_ok=True)
-            intent = dict(status='submitting', scene_id=request.scene_id, request_sha256=self.identity(request), created=time.time(), provider='gflow-cli', version=VERSION)
+            intent = dict(status='submitting', scene_id=request.scene_id, request_sha256=self.identity(request), created=time.time(), provider='gflow-cli', version=self.version)
             atomic(file, intent)  # OS/thread-safe checkpoint before starting a blocking CLI.
             try:
                 process = self.invoke(self.arguments(request), timeout=600, quote_identity=self.identity(request))
@@ -187,7 +191,7 @@ class GflowCLIProvider:
                 if body.get('route') not in {None, 'ui_automation', 'ui'} or body.get('retried'):
                     raise FlowFailure('NEEDS_REVIEW: unexpected transport/retry reported; no further images will be submitted.')
                 result = dict(status='completed', files=[str(target)], media_ids=[item['media_name']], job_id=file.stem,
-                              references_attached=len(request.references), model='Nano Banana 2.1', ratio='16:9', provider='gflow-cli', version=VERSION,
+                              references_attached=len(request.references), model='Nano Banana 2.1', ratio='16:9', provider='gflow-cli', version=self.version,
                               quote=proofs[0])
                 intent.update(status='completed', result=result, source_sha256=digest(target)); atomic(file, intent)
                 return result

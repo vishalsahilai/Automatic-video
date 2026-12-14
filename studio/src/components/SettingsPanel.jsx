@@ -3,7 +3,7 @@ import React,{useEffect,useState} from 'react';
 const secretFields=['openai_key','qwen_key','deepgram_key','slack_webhook'];
 export default function SettingsPanel({onClose}){
  const [values,setValues]=useState(null),[error,setError]=useState(''),[saving,setSaving]=useState(false),[saved,setSaved]=useState(false),[testing,setTesting]=useState(false),[connection,setConnection]=useState(''),[keyStatus,setKeyStatus]=useState(null);
- const [flowHealth,setFlowHealth]=useState(null);
+ const [flowHealth,setFlowHealth]=useState(null),[flowUpdates,setFlowUpdates]=useState(null);
  useEffect(()=>{window.api.settingsGet().then(r=>{setValues(r.settings);setKeyStatus(r.settings.gemini_status);}).catch(e=>setError(e.message));},[]);
  useEffect(()=>{if(values?.provider!=='gemini')return;const timer=setInterval(()=>window.api.settingsGet().then(r=>setKeyStatus(r.settings.gemini_status)).catch(()=>{}),5000);return()=>clearInterval(timer);},[values?.provider]);
  const set=(key,value)=>{setSaved(false);setConnection('');setValues(old=>({...old,[key]:value}));};
@@ -47,18 +47,16 @@ export default function SettingsPanel({onClose}){
    {field('deepgram_speed','Narration speed','number')}
    <small>Existing local Deepgram credentials remain available for legacy projects. Enter a key here to store it securely for the new workflow.</small>
    <h3>Google Flow and character</h3>
-   <label>Image provider<select aria-label="Image provider" value={values.image_provider} onChange={e=>set('image_provider',e.target.value)}><option value="gflow-cli">gflow-cli 0.118.0 (isolated)</option><option value="google-flow-mcp">Existing Google Flow provider</option></select></label>
+   <p aria-label="Image provider">gflow-cli — exclusive image provider</p>
    {field('flow_project_url','Google Flow project URL')}
-   {values.image_provider==='gflow-cli'?<>
-    {field('gflow_python','Isolated gflow Python runtime')}{field('gflow_home','Isolated gflow data directory')}{field('gflow_profile','gflow profile name')}
+    {field('gflow_python','Isolated gflow Python runtime')}{field('gflow_version','Verified gflow version')}{field('gflow_home','Isolated gflow data directory')}{field('gflow_profile','gflow profile name')}
     <p role="status">Live generation {values.gflow_generation_enabled?'enabled':'disabled — provider restriction review and one-image acceptance approval required'}. Public CLI, visible Playwright Chrome, Direct Mode, Nano Banana 2.1, 16:9, x1, zero-credit cap. No proxy or experimental transport.</p>
     <button disabled={saving||testing} onClick={async()=>{setTesting(true);setError('');try{const r=await window.api.gflowHealth();setFlowHealth(r.gflow);}catch(e){setError(e.message);}finally{setTesting(false);}}}>Test Flow Authentication (no generation)</button>
     <button disabled={saving||testing} onClick={async()=>{setError('');try{await window.api.gflowLogin();}catch(e){setError(e.message);}}}>Open Isolated Flow Login</button>
     <small>Save changes before testing. Sign in manually. This never copies the older browser session or clears Google's restrictions.</small>
     {flowHealth&&<p role="status">gflow {flowHealth.version}: {flowHealth.authenticated?'Authenticated':'Login required'} · {flowHealth.message} · live generation compatibility unverified.</p>}
-   </>:<>{field('flow_profile','Flow Chrome profile directory')}{field('flow_chrome','Chrome executable')}{field('flow_port','Flow browser port','number')}
-    <button disabled={saving||testing} onClick={async()=>{setError('');try{await window.api.flowLogin();}catch(e){setError(e.message);}}}>Open Saved Flow Browser</button>
-   </>}
+    <button disabled={saving||testing} onClick={async()=>{setTesting(true);setError('');try{setFlowUpdates((await window.api.gflowUpdates()).updates);}catch(e){setError(e.message);}finally{setTesting(false);}}}>Check Upstream Releases (no installation)</button>
+    {flowUpdates&&<p role="status">{flowUpdates.status}: installed selection {flowUpdates.current}{flowUpdates.latest?` · upstream ${flowUpdates.latest} · ${flowUpdates.latest_verified?'verified':'not verified for Studio'}`:''}. {flowUpdates.message}</p>}
    {field('character_reference','Default character reference')}
    <button onClick={async()=>{const refs=await window.api.flowPickReferences();if(refs?.[0])set('character_reference',refs[0]);}}>Choose Default Character</button>
    <small>Uses the local Flow browser integration. Sign in normally; provider confirmations and uncertain jobs require review.</small>

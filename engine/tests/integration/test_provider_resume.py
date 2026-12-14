@@ -39,7 +39,7 @@ def test_resume_reads_current_ai_settings_not_frozen_snapshot(tmp_path):
     def factory(prefs):
         captured.append(prefs.copy())
         raise RuntimeError('offline stop before API')
-    w=VideoWorkflow(root,engine,Settings(),MemoryStore(current),planner_factory=factory,event=events.append)
+    w=VideoWorkflow(root,engine,Settings(),MemoryStore(current),planner_factory=factory,event=events.append,provider_factory=lambda *_:pytest.fail('Planning-only test must not generate images'))
     with pytest.raises(RuntimeError,match='offline stop'):w.run()
     p=captured[0]
     assert (p['provider'],p['qwen_model'],p['qwen_key'],p['qwen_base_url'])==('qwen','current-qwen','current-key',current['qwen_base_url'])

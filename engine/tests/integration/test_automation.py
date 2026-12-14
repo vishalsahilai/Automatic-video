@@ -10,13 +10,12 @@ from money_atlas.automation import create_video,VideoWorkflow
 from money_atlas.config import Settings
 from money_atlas.flow.batch import digest,read,atomic
 from money_atlas.flow.replay import ReplayImageProvider
-from money_atlas.flow.mcp import GoogleFlowProvider
 
 FIXTURES=Path(__file__).parents[1]/'fixtures/flow'
 
 def preferences():
     return dict(DEFAULTS,openai_key='offline-openai-key',openai_model='offline-model',deepgram_key='offline-deepgram-key',
-                image_provider='google-flow-mcp',character_reference=str(FIXTURES/'alex.png'),flow_project_url='https://flow.google.com/project/offline-test',
+                image_provider='gflow-cli',character_reference=str(FIXTURES/'alex.png'),flow_project_url='https://flow.google.com/project/offline-test',
                 width=320,height=180,slack_enabled=True,slack_webhook='https://hooks.slack.com/services/OFFLINE/TEST/fixture')
 
 class MemoryStore:
@@ -80,16 +79,6 @@ def test_api_keys_cannot_be_sent_to_an_arbitrary_host():
     with pytest.raises(ValueError):qwen_endpoint('https://attacker.invalid/compatible-mode/v1')
     assert qwen_endpoint('https://workspace1.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1').endswith('/chat/completions')
 
-def test_legacy_flow_job_never_connects_or_resubmits(tmp_path):
-    from money_atlas.flow.provider import ImageRequest,FlowFailure
-    options=tmp_path/'provider.json';atomic(options,{'node':'unused','server':'unused','browser':{}})
-    project=tmp_path/'VIDEO';provider=GoogleFlowProvider(options,project)
-    req=ImageRequest('001','same prompt',(), 'https://flow.google.com/project/offline',project/'downloads')
-    job={'kind':'image','phase':'sent','project_url':req.project_url,'output_dir':str(req.output_dir),'job_id':'legacy-unresolved'}
-    atomic(provider.jobs/'legacy.json',job)
-    provider.connect=lambda *args:pytest.fail('Legacy job must not open browser')
-    with pytest.raises(FlowFailure,match='legacy Flow job'):provider.recover(req)
-    assert read(provider.jobs/'legacy.json')==job
 
 def test_full_workflow_cached_audio_editable_export_and_resume(tmp_path):
     # Reuse the validated 8.9-second cached real narration, not a paid TTS request.
@@ -119,7 +108,7 @@ def test_full_workflow_cached_audio_editable_export_and_resume(tmp_path):
     assert any(e['stage']=='Generating scene images' for e in events)
     # Pause at a stage boundary; no API call happens before the requested pause.
     second=create_video(tmp_path/'workspace','Pause test','A short script.',prefs)
-    other=VideoWorkflow(second,engine,Settings(),MemoryStore(prefs),planner_factory=lambda _:api)
+    other=VideoWorkflow(second,engine,Settings(),MemoryStore(prefs),planner_factory=lambda _:api,provider_factory=lambda *_:pytest.fail('Paused planning must not generate images'))
     def stop(state):
         if state['stage']=='Planning scenes':other.control('pause')
     other.event=stop

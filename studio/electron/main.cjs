@@ -8,11 +8,11 @@ const IMAGE_EXT = ['png', 'jpg', 'jpeg', 'webp'];
 const AUDIO_EXT = ['mp3', 'wav', 'm4a', 'aac', 'ogg', 'flac'];
 
 app.setName('MoneyAtlasStudio');
-app.setPath('userData', process.env.MONEY_ATLAS_USER_DATA || path.join(app.getPath('appData'), process.env.ATLAS_SMOKE ? 'MoneyAtlasStudio-Automatic-video-Test' : 'MoneyAtlasStudio-Automatic-video'));
+app.setPath('userData', process.env.MONEY_ATLAS_USER_DATA || path.join(app.getPath('appData'), process.env.ATLAS_SMOKE ? 'MoneyAtlasStudio-GflowExclusive-Test' : 'MoneyAtlasStudio-GflowExclusive'));
 // Copy encrypted configuration once into this build's own data directory;
 // never edit the production app's settings or browser profile.
 if(!process.env.MONEY_ATLAS_USER_DATA){
- const prior=path.join(app.getPath('appData'),'MoneyAtlasStudio-NativeEffects');
+ const prior=path.join(app.getPath('appData'),fs.existsSync(path.join(app.getPath('appData'),'MoneyAtlasStudio-Automatic-video/settings.dpapi'))?'MoneyAtlasStudio-Automatic-video':'MoneyAtlasStudio-NativeEffects');
  for(const name of ['settings.dpapi','gemini-state.json','studio-workspace.json']){
   const target=path.join(app.getPath('userData'),name),source=path.join(prior,name);
   if(!fs.existsSync(target)&&fs.existsSync(source)){fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(source,target);}

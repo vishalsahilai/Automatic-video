@@ -1,0 +1,9 @@
+{
+  "default": "0.118.0",
+  "versions": {
+    "0.118.0": {
+      "guard_contract": 1,
+      "requirements": "engine/integrations/gflow-cli/requirements.lock.txt"
+    }
+  }
+}

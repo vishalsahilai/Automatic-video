@@ -49,18 +49,12 @@ module.exports = function registerStudio({ ipcMain, dialog, shell, win, initialA
   ipcMain.handle('studio:logs',(_e,id)=>bridge('logs',id));
   ipcMain.handle('studio:settingsGet',()=>bridge('settings-get'));
   ipcMain.handle('studio:gflowHealth',()=>bridge('gflow-health'));
+  ipcMain.handle('studio:gflowUpdates',()=>bridge('gflow-updates'));
   ipcMain.handle('studio:gflowLogin',()=>{
     if(running||flowRunning)throw new Error('Wait for the active worker before signing in.');
     return bridge('gflow-login');
   });
   ipcMain.handle('studio:settingsTest',(_e,payload)=>bridge('settings-test',null,false,payload||{})); 
-  ipcMain.handle('studio:flowLogin',async()=>{
-    if(running||flowRunning)throw new Error('Wait for the active worker before opening Flow setup.');
-    const {settings}=await bridge('settings-get');
-    if(!settings.flow_chrome || path.basename(settings.flow_chrome).toLowerCase()!=='chrome.exe' || !fs.existsSync(settings.flow_chrome) || !path.isAbsolute(settings.flow_profile))throw new Error('Save a valid Chrome executable and absolute Flow profile directory in Settings.');
-    const child=spawn(settings.flow_chrome,['--user-data-dir='+settings.flow_profile,'--profile-directory=Default','--remote-debugging-port='+settings.flow_port,'--remote-debugging-address=127.0.0.1',settings.flow_project_url || 'https://flow.google.com'],{detached:true,windowsHide:true,stdio:'ignore'});
-    await new Promise((resolve,reject)=>{child.once('spawn',resolve);child.once('error',reject);});child.unref();return {opened:true};
-  });
   ipcMain.handle('studio:settingsSave',(_e,payload)=>{
     if(running||flowRunning)throw new Error('Wait for the active operation before changing Settings.');
     return bridge('settings-save',null,false,payload);

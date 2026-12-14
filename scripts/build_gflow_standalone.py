@@ -3,7 +3,12 @@ from pathlib import Path
 import argparse,hashlib,json,os,shutil,subprocess
 
 def copy_tree(source,dest,ignore=None):
-    shutil.copytree(source,dest,dirs_exist_ok=True,ignore=ignore or shutil.ignore_patterns('__pycache__','.git'))
+    # Bundled Playwright contains deep documentation paths. Use Windows' normal
+    # extended-path form without changing system policy or excluding package files.
+    def extended(value):
+        value=str(Path(value).resolve())
+        return '\\\\?\\'+value if os.name=='nt' and not value.startswith('\\\\?\\') else value
+    shutil.copytree(extended(source),extended(dest),dirs_exist_ok=True,ignore=ignore or shutil.ignore_patterns('__pycache__','.git'))
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--baseline',type=Path,required=True);parser.add_argument('--gflow-venv',type=Path,required=True);parser.add_argument('--out',type=Path);args=parser.parse_args()
@@ -13,11 +18,21 @@ def main():
     rtk=os.environ.get('RTK_EXECUTABLE') or shutil.which('rtk')
     subprocess.run([rtk,'npm','run','build'] if rtk else ['npm.cmd','run','build'],cwd=root/'studio',check=True)
     if os.name=='nt':
-        result=subprocess.run(['robocopy',str(baseline),str(out),'/E','/COPY:DAT','/R:1','/W:1','/MT:16','/XJ','/NFL','/NDL','/NJH','/NJS','/NP'],capture_output=True)
+        result=subprocess.run(['robocopy',str(baseline),str(out),'/E','/COPY:DAT','/R:1','/W:1','/MT:16','/XJ','/XD','google-flow-mcp','/NFL','/NDL','/NJH','/NJS','/NP'],capture_output=True)
         if result.returncode>=8:raise SystemExit('Baseline copy failed; production was not altered.')
     else:copy_tree(baseline,out)
     app=out/'resources/app';engine=out/'resources/engine'
+    # Prune only the new, unreleased candidate. Baseline and recovery copies stay intact.
+    for obsolete in (engine/'integrations/google-flow-mcp',engine/'src/money_atlas/flow/mcp.py',engine/'flow-provider.json',engine/'runtime/node.exe'):
+        target=obsolete.resolve()
+        if not target.is_relative_to(out) or target==out:raise SystemExit('Unsafe build cleanup target.')
+        if target.is_dir():shutil.rmtree(target)
+        elif target.exists():target.unlink()
     copy_tree(root/'studio/electron',app/'electron');copy_tree(root/'studio/dist',app/'dist');copy_tree(root/'engine/src',engine/'src')
+    for stale in (engine/'src/money_atlas/flow/__pycache__').glob('mcp.*.pyc'):
+        if not stale.resolve().is_relative_to(out):raise SystemExit('Unsafe bytecode cleanup target.')
+        stale.unlink()
+    if (engine/'integrations/google-flow-mcp').exists() or (engine/'src/money_atlas/flow/mcp.py').exists():raise SystemExit('Legacy provider was not removed from candidate.')
     runtime=engine/'integrations/gflow-cli/runtime'
     # Keep provider dependencies separate from narration/planning dependencies.
     copy_tree(engine/'runtime',runtime,shutil.ignore_patterns('site-packages','__pycache__','test','tests'))

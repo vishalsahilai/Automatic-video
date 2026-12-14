@@ -58,13 +58,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["list", "generate", "editable", "modern", "create", "logs",
                                            "flow-defaults", "flow-configure", "flow-status", "flow-prepare", "flow-run", "flow-control",
-                                           "settings-get", "settings-save", "settings-test", "gflow-health", "gflow-login", "auto-create", "auto-run", "auto-retry", "auto-status", "auto-control", "auto-approve"])
+                                           "settings-get", "settings-save", "settings-test", "gflow-health", "gflow-login", "gflow-updates", "auto-create", "auto-run", "auto-retry", "auto-status", "auto-control", "auto-approve"])
     parser.add_argument("project_id", nargs="?")
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
     try:
         from .secure_settings import SettingsStore, SECRETS as SETTINGS_SECRETS
         store=SettingsStore(engine=Path.cwd())
+        if args.action=='gflow-updates':
+            from .flow.versions import check_upstream
+            emit('result',updates=check_upstream(store.load().get('gflow_version','0.118.0')))
+            return
         if args.action in {'gflow-health','gflow-login'}:
             from .flow.configuration import selected_config
             from .flow.gflow_cli import GflowCLIProvider
@@ -109,11 +113,9 @@ def main():
             emit('result',project=describe(root))
             return
         if args.action == "flow-defaults":
-            from .flow.batch import read
-            config = read(Path('flow-provider.json'), {})
-            emit('result', flowDefaults={'provider': config.get('provider', 'google-flow-mcp'),
-                 'project_url': config.get('default_project_url', ''), 'references': config.get('reference_images', []),
-                 'configured': bool(config)})
+            prefs=store.load()
+            emit('result', flowDefaults={'provider':'gflow-cli', 'project_url':prefs['flow_project_url'],
+                 'references':[prefs['character_reference']] if prefs.get('character_reference') else [], 'configured':True})
             return
         if args.action == "list":
             workspace = settings.workspace.resolve()

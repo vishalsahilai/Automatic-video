@@ -17,11 +17,12 @@ let main,renderer,child;
  const config=await renderer.evaluate('window.api.studioConfig()');assert.equal(path.resolve(config.root),path.join(bundle,'resources/engine'));result.bundledEngine=true;
  await wait(()=>renderer.evaluate(`Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Settings'&&!b.disabled)`));
  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Settings').click()`);
- await wait(()=>renderer.evaluate(`!!document.querySelector('select[aria-label="Image provider"]')`));
- assert(await renderer.evaluate(`document.querySelector('select[aria-label="Image provider"]').value==='gflow-cli'`));
+ await wait(()=>renderer.evaluate(`!!document.querySelector('[aria-label="Image provider"]')`));
+ assert(await renderer.evaluate(`!document.querySelector('select[aria-label="Image provider"]') && document.querySelector('[aria-label="Image provider"]').textContent.includes('gflow-cli') && !window.api.flowLogin && !!window.api.gflowUpdates && !document.querySelector('[aria-label="Flow browser port"]')`));result.exclusiveProvider=true;
  const settings={provider:'openai',openai_key:'offline-test-not-a-real-key',openai_model:'offline-model',deepgram_key:'offline-test-not-a-real-key',flow_project_url:'https://flow.google.com/project/offline-test',gflow_home:path.join(out,'provider-data'),character_reference:''};
  await renderer.evaluate(`window.api.settingsSave(${JSON.stringify(settings)})`);
  const health=await renderer.evaluate('window.api.gflowHealth()',{timeout:180000});assert.equal(health.gflow.version,'0.118.0');assert.equal(health.gflow.authenticated,false);assert.equal(health.gflow.generation_enabled,false);assert.equal(health.gflow.zero_credit_guard,true);result.zeroCreditGuard=true;result.authOnly=health.gflow.message;
+ if(process.env.MONEY_ATLAS_TEST_RELEASE_CHECK==='1'){const update=await renderer.evaluate('window.api.gflowUpdates()',{timeout:45000});assert.equal(update.updates.auto_installed,false);assert.equal(update.updates.current,'0.118.0');result.releaseCheck=update.updates;}
  const created=await renderer.evaluate(`window.api.autoCreate({title:'Offline gflow integration',script:'Exact saved source words. Another sentence.',character_reference:''})`);const id=created.project.id;
  let error='';try{await renderer.evaluate(`window.api.autoRun(${JSON.stringify(id)})`,{timeout:60000});}catch(e){error=e.message;}
  assert.match(error,/POLICY_BLOCKED.*disabled/);const p=path.join(env.MONEY_ATLAS_WORKSPACE,id);assert.equal(fs.readFileSync(path.join(p,'input/script.txt'),'utf8'),'Exact saved source words. Another sentence.');assert(!fs.existsSync(path.join(p,'automation/planning')));assert(!fs.existsSync(path.join(p,'flow/gflow-jobs')));

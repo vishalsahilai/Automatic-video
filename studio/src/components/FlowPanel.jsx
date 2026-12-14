@@ -3,13 +3,13 @@ import React, { useEffect, useState } from 'react';
 export default function FlowPanel({ projectId, busy, onBusyChange, onRefresh }) {
   const [flow,setFlow]=useState({status:'loading',items:[]});
   const [prompts,setPrompts]=useState(''),[references,setReferences]=useState([]),[url,setUrl]=useState('');
-  const [error,setError]=useState(''),[pending,setPending]=useState(false),[provider,setProvider]=useState('google-flow-mcp');
+  const [error,setError]=useState(''),[pending,setPending]=useState(false);
   const active=flow.active || ['running','preparing'].includes(flow.status);
   const refresh=async()=>{const result=await window.api.flowStatus(projectId);setFlow(result.flow);return result.flow;};
   useEffect(()=>{
     let alive=true;
     const update=()=>window.api.flowStatus(projectId).then(r=>{if(alive)setFlow(r.flow);}).catch(e=>{if(alive)setError(e.message);});
-    window.api.flowDefaults().then(r=>{if(alive){setReferences(r.flowDefaults.references);setUrl(r.flowDefaults.project_url);setProvider(r.flowDefaults.provider);}}).catch(e=>{if(alive)setError(e.message);});
+    window.api.flowDefaults().then(r=>{if(alive){setReferences(r.flowDefaults.references);setUrl(r.flowDefaults.project_url);}}).catch(e=>{if(alive)setError(e.message);});
     update();
     const off=window.api.onStudioEvent(item=>{if(alive && item.projectId===projectId && item.type==='flow')setFlow(old=>({...old,...item}));});
     const timer=setInterval(update,3000);
@@ -21,7 +21,7 @@ export default function FlowPanel({ projectId, busy, onBusyChange, onRefresh }) 
   const configured=flow.items?.length>0;
   const disabled=pending || active || busy;
   return <section className="flow-panel" aria-label="Google Flow image generation">
-    <h2>Google Flow Images {provider==='replay' && <small>— offline validation</small>}</h2>
+    <h2>Google Flow Images · gflow-cli</h2>
     <p>Numbered prompts use the same character references. Images keep their native dimensions; video rendering fits the canvas.</p>
     {!configured && <>
       <label>Flow project URL<input aria-label="Flow project URL" value={url} disabled={disabled} onChange={e=>setUrl(e.target.value)} /></label>

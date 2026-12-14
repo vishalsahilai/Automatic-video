@@ -8,7 +8,6 @@ from pathlib import Path
 import pytest
 
 from money_atlas.flow.batch import FlowBatch, atomic, digest, exclusive, parse_prompts, read
-from money_atlas.flow.mcp import GoogleFlowProvider
 from money_atlas.flow.provider import FlowFailure
 from money_atlas.flow.replay import ReplayImageProvider
 from money_atlas.models import ScriptLine
@@ -162,59 +161,8 @@ def test_duplicate_image_bytes_stop_batch(batch):
     assert batch.status()['completed']==1
 
 
-def test_offline_real_node_stdio_and_standalone_cli(tmp_path, monkeypatch):
-    """A local MCP fixture exercises the production RPC adapter without contacting Google."""
-    node=shutil.which('node')
-    assert node
-    monkeypatch.setenv('OPENAI_API_KEY','offline-dummy-value')
-    monkeypatch.setenv('DEEPGRAM_API_KEY','offline-dummy-value')
-    server=tmp_path/'mcp-fixture.cjs'
-    server.write_text('''const fs=require('fs'),path=require('path'),readline=require('readline');
-if(process.env.OPENAI_API_KEY || process.env.DEEPGRAM_API_KEY)throw Error('API key leaked');
-const cfg=JSON.parse(fs.readFileSync(process.env.FLOW_MCP_CONFIG,'utf8'));
-readline.createInterface({input:process.stdin}).on('line',line=>{
- const q=JSON.parse(line);if(!q.id)return;let result={};
- if(q.method==='initialize')result={protocolVersion:'2025-06-18',capabilities:{tools:{}},serverInfo:{name:'offline-fixture',version:'1'}};
- if(q.method==='tools/call'){
-  const a=q.params.arguments;let body={ok:true};
-  if(q.params.name==='flow_connect')body.logged_in=true;
-  else if(q.params.name==='flow_generate_image'){
-   body={ok:true,status:'ready_for_confirmation',references_attached:a.reference_images.length,model:'Nano Banana 2.1',ratio:'16:9'};
-   if(a.auto_confirm){const id=a.prompt.match(/00[123]/)[0];fs.mkdirSync(a.output_dir,{recursive:true});const file=path.join(a.output_dir,id+'.png');fs.copyFileSync(path.join(cfg.fixtureDir,id+'.png'),file,fs.constants.COPYFILE_EXCL);body={...body,status:'completed',job_id:'mock-'+id,files:[file],media_ids:[]};}
-  }result={structuredContent:body,content:[]};
- }process.stdout.write(JSON.stringify({jsonrpc:'2.0',id:q.id,result})+'\\n');
-});''',encoding='utf8')
-    config=tmp_path/'flow-provider.json'
-    atomic(config,{'provider':'google-flow-mcp','node':node,'server':str(server),'browser':{'fixtureDir':str(FIXTURES)}})
-    project=tmp_path/'CLI'
-    b=FlowBatch(project)
-    b.configure(PROMPTS,[FIXTURES/'alex.png'],'https://flow.google.com/project/offline-test',project/'input/images')
-    result=subprocess.run([sys.executable,'-m','money_atlas.flow.cli','run','--project',str(project),'--config',str(config)],capture_output=True,text=True,timeout=90)
-    assert result.returncode==0,result.stderr
-    assert json.loads(result.stdout.splitlines()[-1])['flow']['completed']==3
-    assert b.status()['completed']==3
-    assert not (tmp_path/'flow-provider.lock').stat().st_size==0
-    one=GoogleFlowProvider(config,project)
-    two=GoogleFlowProvider(config,project)
-    try:
-        one.connect('https://flow.google.com/project/offline-test')
-        with pytest.raises(FlowFailure,match='already running'):
-            two.connect('https://flow.google.com/project/offline-test')
-    finally:
-        one.close()
-        two.close()
 
 
-def test_recover_saved_mcp_job_without_browser(tmp_path):
-    config=tmp_path/'config.json'
-    atomic(config,{'node':'unused','server':'unused','browser':{}})
-    b=FlowBatch(tmp_path/'project')
-    b.configure(PROMPTS,[FIXTURES/'alex.png'],'https://flow.google.com/project/offline-test',b.project/'input/images')
-    req=b.request(b.status(),b.status()['items'][0])
-    provider=GoogleFlowProvider(config,b.project)
-    result={'status':'completed','files':['cached.png']}
-    atomic(provider.jobs/'one.json',{'kind':'image','project_url':req.project_url,'output_dir':str(req.output_dir),'phase':'done','result':result})
-    assert provider.recover(req)==result and provider.process is None
 
 def test_rebind_only_unsubmitted_batch_preserves_all_prompts_and_paths(batch):
     original=batch.status();first=read(batch.manifest);first['items'][0]['status']='preparing';atomic(batch.manifest,first)

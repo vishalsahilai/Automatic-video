@@ -14,9 +14,9 @@ SECRETS = {'openai_key', 'qwen_key', 'deepgram_key', 'slack_webhook'} | {f'gemin
 DEFAULTS = dict(provider='openai', openai_model='', qwen_model='', qwen_base_url='https://dashscope-intl.aliyuncs.com/compatible-mode/v1',
                 openai_key='', qwen_key='', deepgram_key='', slack_webhook='', slack_enabled=False,
                 deepgram_model='flux-jack-en', deepgram_endpoint='https://api.deepgram.com/v2/speak', deepgram_speed=1.1, character_reference='',
-                flow_project_url='', flow_profile='', flow_chrome='', flow_port=9447,
+                flow_project_url='',
                 image_provider='gflow-cli',gflow_python='integrations/gflow-cli/runtime/python.exe',
-                gflow_home=str(Path(os.environ.get('LOCALAPPDATA',str(Path.home())))/'MoneyAtlasStudio/gflow-cli-0.118.0'),gflow_profile='default',gflow_generation_enabled=False,
+                gflow_home=str(Path(os.environ.get('LOCALAPPDATA',str(Path.home())))/'MoneyAtlasStudio/gflow-cli-0.118.0'),gflow_profile='default',gflow_version='0.118.0',gflow_generation_enabled=False,
                 width=1920, height=1080, fps=30, image_mode='cover',
                 visual_style='cinematic editorial art, 16:9, no readable captions or logos',
                 ai_input_token_budget=1000000,ai_output_token_budget=100000,ai_request_output_limit=4096,
@@ -66,29 +66,29 @@ def qwen_endpoint(base):
 class SettingsStore:
     def __init__(self, path=None, engine=None):
         self.engine = Path(engine or Path.cwd()).resolve()
-        default = Path(os.environ.get('APPDATA', str(Path.home()))) / 'MoneyAtlasStudio-NativeEffects/settings.dpapi'
+        default = Path(os.environ.get('APPDATA', str(Path.home()))) / 'MoneyAtlasStudio-GflowExclusive/settings.dpapi'
         self.path = Path(path or os.environ.get('MONEY_ATLAS_SETTINGS_PATH', default))
 
     def load(self):
         values = dict(DEFAULTS)
         old = read(self.engine/'flow-provider.json', {})
-        browser = old.get('browser', {})
         reference=next(iter(old.get('reference_images', [])), '')
         if reference and not Path(reference).is_absolute():reference=str(self.engine/reference)
-        values.update(flow_project_url=old.get('default_project_url', ''), flow_profile=os.path.expandvars(browser.get('userDataDir', '')),
-                      flow_chrome=os.path.expandvars(browser.get('chromePath', '')), flow_port=browser.get('cdpPort', 9447),character_reference=reference)
+        values.update(flow_project_url=old.get('default_project_url', ''),character_reference=reference)
         if self.path.exists():
             try:
                 values.update(json.loads(crypt(self.path.read_bytes(), decrypt=True)))
             except Exception as exc:
                 raise RuntimeError('Saved settings cannot be decrypted. Use the Windows account that saved them.') from exc
+        if values.get('image_provider')!='gflow-cli':values['gflow_generation_enabled']=False
+        values['image_provider']='gflow-cli'  # Preferences for new batches only; historical ownership is frozen.
         return values
 
     def public(self):
         values = self.load()
         from .gemini_keys import GeminiKeys
         status=GeminiKeys(values,self.path.with_name('gemini-state.json')).public()
-        return {'gemini_status':status,**{k:v for k,v in values.items() if k not in SECRETS}, 'configured': {k:bool(values.get(k)) for k in SECRETS}}
+        return {'gemini_status':status,**{k:v for k,v in values.items() if k in DEFAULTS and k not in SECRETS}, 'configured': {k:bool(values.get(k)) for k in SECRETS}}
 
     def save(self, updates):
         if not isinstance(updates, dict) or any(k not in DEFAULTS and k != 'clear_secrets' for k in updates):
@@ -123,11 +123,12 @@ class SettingsStore:
                 raise ValueError('Enter a Slack webhook before enabling notifications.')
             if not 320<=int(values['width'])<=7680 or not 180<=int(values['height'])<=4320 or int(values['width']) % 2 or int(values['height']) % 2 or not 1 <= int(values['fps']) <= 120:
                 raise ValueError('Use even video dimensions and FPS between 1 and 120.')
-            if values['image_mode'] not in {'cover','contain','blur_pad'} or not 1024 <= int(values['flow_port']) <= 65535:
-                raise ValueError('Invalid image fit mode or browser port.')
+            if values['image_mode'] not in {'cover','contain','blur_pad'}:raise ValueError('Invalid image fit mode.')
             if type(values['gemini_pause_slack_enabled']) is not bool:raise ValueError('Invalid Gemini pause notification setting.')
-            if values['image_provider'] not in {'gflow-cli','google-flow-mcp'} or type(values['gflow_generation_enabled']) is not bool:
-                raise ValueError('Choose a supported image provider and a boolean generation gate.')
+            if values['image_provider']!='gflow-cli' or type(values['gflow_generation_enabled']) is not bool:
+                raise ValueError('Only gflow-cli is supported for image generation.')
+            from .flow.versions import verified_version
+            verified_version(values['gflow_version'])
             if not Path(values['gflow_home']).is_absolute() or not re.fullmatch(r'[\w-]{1,64}',values['gflow_profile']):
                 raise ValueError('Use an absolute isolated gflow data directory and a plain profile name.')
             if values['rtk_proxy_enabled'] is not False:

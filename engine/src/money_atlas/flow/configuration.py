@@ -9,19 +9,17 @@ def selected_config(engine, preferences, project=None):
     if project is not None:
         project=Path(project)
         prior=project/'automation/flow-provider.json'
+        if any((project/'flow/mcp-state/jobs').glob('*.json')):
+            # A lost manifest or manually changed configuration cannot authorize
+            # replacing an old submission with a fresh gflow request.
+            legacy=read(prior,{})
+            return legacy if legacy and legacy.get('provider')!='gflow-cli' else {'provider':'retired-historical'}
         if (project/'flow/batch.json').exists() and prior.is_file():
             # Never transfer an unresolved scene to a different provider.
             return read(prior)
         if (project/'flow/batch.json').exists():
             # Older manual batches used the engine's legacy provider config.
-            options=read(engine/'flow-provider.json')
-            return resolve_config(options,engine) if options.get('provider','google-flow-mcp')=='google-flow-mcp' else options
-    if preferences.get('image_provider')=='gflow-cli':
-        return resolve_config(dict(provider='gflow-cli',python=preferences['gflow_python'],home=preferences['gflow_home'],
-                                   profile=preferences['gflow_profile'],version='0.118.0',generation_enabled=preferences.get('gflow_generation_enabled',False)),engine)
-    options=read(engine/'flow-provider.json')
-    if options.get('provider','google-flow-mcp')!='google-flow-mcp': return options
-    options=resolve_config(options,engine)
-    options['browser']=dict(options.get('browser',{}),userDataDir=preferences['flow_profile'],chromePath=preferences['flow_chrome'],cdpPort=int(preferences['flow_port']))
-    options['lock_file']=str(engine/'flow-provider.lock')
-    return options
+            return read(engine/'flow-provider.json', {})  # Frozen legacy ownership, never inferred as gflow.
+    return resolve_config(dict(provider='gflow-cli',python=preferences['gflow_python'],home=preferences['gflow_home'],
+                               profile=preferences['gflow_profile'],version=preferences.get('gflow_version','0.118.0'),
+                               generation_enabled=preferences.get('gflow_generation_enabled',False)),engine)

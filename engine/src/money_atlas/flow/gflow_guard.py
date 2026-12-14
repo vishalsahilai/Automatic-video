@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import time
+from pathlib import Path
 from urllib.parse import urlparse
 
 VERSION = '0.118.0'
@@ -74,8 +75,10 @@ async def verify_quote(composer, page):
 
 def install():
     """Pin and check the one private hook; unsupported routes cannot generate."""
-    if importlib.metadata.version('gflow-cli') != VERSION:
-        raise RuntimeError('Money Atlas quote guard requires gflow-cli '+VERSION)
+    version = os.environ.get('MONEY_ATLAS_GFLOW_VERIFIED_VERSION', VERSION)
+    profiles = json.loads(Path(__file__).with_name('gflow_verified.json').read_text(encoding='utf-8'))['versions']
+    if profiles.get(version, {}).get('guard_contract') != 1 or importlib.metadata.version('gflow-cli') != version:
+        raise RuntimeError('Money Atlas quote guard requires an explicitly verified matching gflow runtime.')
     from gflow_cli.api.transports.migrated_composer import MigratedComposer
     from gflow_cli.api.transports import agent_only_composer
     from gflow_cli.api.transports._ui_image import ImageGenerationMixin
@@ -84,7 +87,7 @@ def install():
 
     original = MigratedComposer.submit_images_and_observe
     if getattr(original, '_money_atlas_quote_guard', False):
-        return
+        return version
     expected = {'self', 'page', 'request', 'reference_ids', 'entity_ids', 'before_click'}
     if set(inspect.signature(original).parameters) != expected:
         raise RuntimeError('Pinned image submission hook changed; generation refused.')
@@ -147,12 +150,13 @@ def install():
             raise stopped('Legacy/unknown host cannot use the live image quote gate.')
         return await original_generate(self, *args, **kwargs)
     ImageGenerationMixin._generate_images_locked = only_flow
+    return version
 
 
 if __name__ == '__main__':
-    install()
+    version = install()
     if sys.argv[1:] == ['--money-atlas-guard-check']:
-        print(json.dumps({'guard': 1, 'version': VERSION}))
+        print(json.dumps({'guard': 1, 'version': version}))
     else:
         from gflow_cli.cli import main
         main()

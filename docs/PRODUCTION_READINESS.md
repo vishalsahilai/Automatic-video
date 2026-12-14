@@ -1,5 +1,7 @@
 # Production checkpoint and image quote fixes — 2026-12-15
 
+This report describes the earlier checkpoint/quote release. See [the current exclusive-gflow integration](GFLOW_EXCLUSIVE.md) for the subsequent retirement, latest restriction result and delivered build.
+
 ## Delivered behavior
 
 `checkpoints.py` now retries Windows error 1175 within the existing three-second/16-attempt bound. Previously it was excluded from the transient-error classifier, so an otherwise recoverable replacement stopped immediately. Microsoft documents that error 1175 retains both file names: [ReplaceFileW return values](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-replacefilew). The specific external lock holder was not identified. Partial-outcome errors 1176/1177 still stop without blind retries. Locks, ACL preservation, durable staged receipts and original checkpoints are retained; there is no delete-first or permission-changing fallback.

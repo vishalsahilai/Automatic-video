@@ -30,6 +30,8 @@ cookies.sqlite*
 # Browser profiles and provider state
 **/FlowProfile/
 **/profile_default/
+**/profile_*/
+**/gflow-data*/
 **/browser-profile/
 **/gflow-home/
 **/flow-state/

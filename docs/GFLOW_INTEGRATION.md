@@ -24,7 +24,7 @@ Reviewed upstream release documentation:
 | Pause/resume after the first image | Offline tested across a three-image batch |
 | Restrictions, rate limits and uncertain results | Mocked structured errors tested; no automatic fresh-submit loop |
 | Updated standalone without Codex environment | Tested: bundled runtime, Settings UI, authentication-only status, DPAPI and generation gate |
-| Actual live image generation/download through this adapter | One image generated/downloaded in 76 seconds; native 1376 × 768 with Flow's 16:9 preset; full batch not tested |
+| Actual live image generation/download through this adapter | Earlier image succeeded in 76 seconds; latest normal-browser standalone test was rejected with unusual activity/HTTP 403 after a verified zero-credit quote. No further generation authorized. |
 
 The new adapter uses `image i2i` with local `--ref` paths or `image t2i` without a reference. It does not use `image batch`, which upstream's capability report marks unsupported on `flow.google.com`. It never selects the Gemini image API or a prompt tool. Existing Gemini/Qwen/OpenAI scene planning remains separate.
 
@@ -58,7 +58,7 @@ Upstream reports no idempotent-submit guarantee, server-side cancellation, unive
 
 ## Preservation and source control
 
-The original standalone and repositories remain unchanged. Development and the new build use a consolidated checkout with separate application user data. Existing batches freeze their provider config, so an unresolved legacy job is never transferred to gflow-cli. All real project data, browser sessions, encrypted settings and generated media remain outside Git.
+The original standalone and repositories remain unchanged. The current gflow-only build removes the old MCP provider and uses separate application user data. Existing batches freeze their provider config, so an unresolved legacy job is never transferred to gflow-cli. Retired batches stop for review. All real project data, browser sessions, encrypted settings and generated media remain outside Git. See [exclusive integration and update procedure](GFLOW_EXCLUSIVE.md).
 
 The original integration passed 64 and 66 offline tests covering argument/result/error handling, three-image pause/resume and skipping, Windows checkpoint concurrency, provider switching, exact script preservation, cached audio, rendering and editable CapRocket export. The separate actual-application test checks bundled dependencies, encrypted settings and the gate preventing planner/image calls. Subsequent quote-guard and checkpoint fixes are tested offline; no additional live images, AI/narration requests or Slack messages are authorized by those tests.
 

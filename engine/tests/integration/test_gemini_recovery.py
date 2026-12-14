@@ -58,7 +58,7 @@ def test_503_exhaustion_pauses_without_infinite_resume_and_sends_slack_once(tmp_
     calls=[];notices=[]
     def transport(*args):calls.append(clock());raise reject(503,'UNAVAILABLE')
     def factory(settings):return GeminiAPI(settings,transport=transport,clock=clock,sleeper=clock.sleep)
-    workflow=VideoWorkflow(root,engine,Settings(),store,planner_factory=factory,notifier=lambda url,body,timeout:(notices.append(json.loads(body)) or (200,'ok')))
+    workflow=VideoWorkflow(root,engine,Settings(),store,planner_factory=factory,notifier=lambda url,body,timeout:(notices.append(json.loads(body)) or (200,'ok')),provider_factory=lambda *_:pytest.fail('Exhausted Gemini must not generate images'))
     assert workflow.run()['status']=='paused' and calls==[1000,1030,1090,1210] and len(notices)==1
     state=workflow.status();assert state['api_recovery'][0]['status']=='retry_exhausted' and state['gemini_retry']['status']=='exhausted'
     assert workflow.run()['status']=='paused' and len(calls)==4 and len(notices)==1

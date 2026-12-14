@@ -175,7 +175,7 @@ def test_pause_slack_is_exact_and_not_duplicated_on_resume(tmp_path,delivery):
         notices.append(json.loads(body))
         if delivery=='timeout':raise TimeoutError('offline Slack uncertainty')
         return 200,'ok'
-    workflow=VideoWorkflow(root,engine,Settings(),store,planner_factory=lambda p:GeminiAPI(p,transport=transport),notifier=notify)
+    workflow=VideoWorkflow(root,engine,Settings(),store,planner_factory=lambda p:GeminiAPI(p,transport=transport),notifier=notify,provider_factory=lambda *_:pytest.fail('Paused Gemini must not generate images'))
     assert workflow.run()['status']=='paused' and len(calls)==1 and len(notices)==1
     text=notices[0]['text'];assert text.startswith('⚠️ Money Atlas Studio: All configured Gemini API credentials are currently unavailable.')
     assert 'Video: Gemini interrupted title' in text and 'Current stage:' in text and 'Production has been paused. Completed work is saved.' in text

@@ -6,7 +6,7 @@ The intended daily workflow is **video title + complete script + optional charac
 
 ## Current delivery status
 
-The gflow-cli adapter is pinned to **0.118.0**. One approved reference-conditioned image was generated and downloaded successfully after the user confirmed normal manual generation worked in the same profile. This establishes one-image compatibility, not full-batch reliability or immunity from Google's restrictions. Production generation remains disabled until explicitly enabled for an approved batch. Every new image submission must read a fresh, explicit zero-credit quote from the Direct Generation settings; missing, changed or nonzero quotes stop production.
+**gflow-cli 0.118.0 is the exclusive image provider.** The previous Node Google Flow MCP integration and its selector, browser controls and dependencies have been removed from the active source/build. Recovery copies and historical project checkpoints are preserved. An earlier gflow image succeeded, but the latest normal-browser standalone acceptance test was rejected with `PUBLIC_ERROR_UNUSUAL_ACTIVITY` / HTTP 403 after a verified zero-credit quote. Production remains blocked; this change does not remove Google's restriction. No further live generation is authorized until normal provider recovery and explicit acceptance approval.
 
 The existing AI planners, Deepgram narration, timestamp alignment, FFmpeg rendering, native camera effects, captions, Modern CapRocket export, review and Slack components are retained. An offline cached-audio end-to-end test covers rendering and editable export. Existing uncertain provider jobs remain owned by their original provider and are never transferred or blindly retried.
 
@@ -20,7 +20,7 @@ flowchart LR
     JOB --> PLAN[Gemini / Qwen / OpenAI planners]
     JOB --> BATCH[Sequential image batch]
     BATCH --> CLI[Pinned gflow public CLI]
-    BATCH --> LEGACY[Preserved legacy Flow provider]
+    BATCH -->|historical provider ownership| REVIEW[Stop for manual review; preserve checkpoints]
     CLI --> FLOW[Google Flow / isolated normal Chrome]
     JOB --> TTS[Deepgram + cached narration]
     TTS --> SYNC[Faster-Whisper and alignment]
@@ -47,12 +47,13 @@ engine/
       gflow_cli.py         Replaceable pinned CLI provider
       configuration.py     New-batch selection; existing-provider ownership
       batch.py             Sequential processing, validation, resume and numbering
-      mcp.py               Preserved customized browser-provider client
+      gflow_guard.py       Mandatory live zero-credit and account-safety gate
+      versions.py          Credential-free official release check
+      gflow_verified.json  Reviewed runtime compatibility profiles
     caprocket_export.py    Editable native editor projects
     pipeline.py            Narration, transcription, synchronization and render
   integrations/
     gflow-cli/             Pinned dependency lock and MIT license, not upstream code
-    google-flow-mcp/       Licensed, customized legacy provider source
   tests/                   Offline tests; private real media excluded
 studio/
   electron/                Main process, IPC, editor launch and preview/export helpers
@@ -95,7 +96,7 @@ The Settings screen contains:
 
 - Gemini, Qwen or OpenAI provider, model, credentials, connection test and API token budgets/rates.
 - Deepgram voice/model and endpoint.
-- Google Flow project URL and selectable image provider.
+- Google Flow project URL and the exclusive gflow-cli runtime/profile configuration.
 - Isolated gflow Python path, data directory, profile name and an authentication-only test.
 - Normal isolated Flow login, default character reference and optional Slack webhook.
 - Resolution, FPS and image-fit defaults.
@@ -129,6 +130,10 @@ engine\venv\Scripts\python.exe -m pytest engine\tests\integration\test_gflow_cli
 These tests use mocked CLI JSON and local images/audio; they do not call paid APIs. Some historical acceptance tests require excluded local fixtures and skip when unavailable. Do not run external tests or live generation without authorization.
 
 ## Standalone build and verification
+
+The current gflow-only application uses `MoneyAtlasStudio-GflowExclusive` user data. It copies existing DPAPI-encrypted settings once from the prior installation without modifying that installation. Existing projects are retained. Historical batches owned by the retired provider are blocked for review, never transferred or resubmitted automatically.
+
+The Settings **Check Upstream Releases** button reads only the official GitHub release metadata. It does not install, upgrade, authenticate to Flow or submit images. See [gflow-only migration and update procedure](docs/GFLOW_EXCLUSIVE.md) for independent runtime updates and the successful/failed-test comparison.
 
 The tested incremental build reuses a verified existing runtime/editor while writing a **new** output directory:
 
