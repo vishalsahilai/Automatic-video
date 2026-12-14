@@ -1,0 +1,2912 @@
+[
+  {
+    "target": "abril-fatface-latin-400-normal-CSRW-xuf.woff",
+    "sha256": "1ba2926a3629847973ed87f4e5d8a9600fd816ccc9722e102605edbaf805a477",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/abril-fatface-latin-400-normal-CSRW-xuf-CSRW-xuf.woff"
+  },
+  {
+    "target": "abril-fatface-latin-400-normal-utNZUC9m.woff2",
+    "sha256": "edf7a1f3bc22e815ea426b102fa0493d20af482b242066e689a1263ebb2eeb68",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/abril-fatface-latin-400-normal-utNZUC9m-utNZUC9m.woff2"
+  },
+  {
+    "target": "abril-fatface-latin-ext-400-normal-Ctcf6qDM.woff2",
+    "sha256": "c7cc6ab22643e87e9693f54ad411dde5012b5d4f96f53408f52c541144be9b6a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/abril-fatface-latin-ext-400-normal-Ctcf6qDM-Ctcf6qDM.woff2"
+  },
+  {
+    "target": "abril-fatface-latin-ext-400-normal-CYCbX7fF.woff",
+    "sha256": "68939d38aab7c228a51df2bc5a5051f27ce5d6ced7ced40225c41b541c161231",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/abril-fatface-latin-ext-400-normal-CYCbX7fF-CYCbX7fF.woff"
+  },
+  {
+    "target": "almarai-arabic-400-normal-BFOw1b4Z.woff2",
+    "sha256": "530903c9168cfc13d3ef363b71c042d5c887476c4454a91223309465ae89c87f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-arabic-400-normal-BFOw1b4Z-BFOw1b4Z.woff2"
+  },
+  {
+    "target": "almarai-arabic-400-normal-BFru3eIr.woff",
+    "sha256": "03d8b91a6bc352ec79f88a3e268d1f4a87639aa61c1c3cf7f7ae8746c8a622a0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-arabic-400-normal-BFru3eIr-BFru3eIr.woff"
+  },
+  {
+    "target": "almarai-arabic-800-normal-q55zvtRO.woff2",
+    "sha256": "7acac6ae3ea4d4eeb7c9b636856c46274f5904e02caff83a545d75ebb9754faf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-arabic-800-normal-q55zvtRO-q55zvtRO.woff2"
+  },
+  {
+    "target": "almarai-arabic-800-normal-tXREQugt.woff",
+    "sha256": "2dcbca9711e951fb632d7bbe7c97beed5cfb1a9a961aa4a032068e82d23c78da",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-arabic-800-normal-tXREQugt-tXREQugt.woff"
+  },
+  {
+    "target": "almarai-latin-400-normal-nk-oBp0x.woff",
+    "sha256": "3c2006109002b611189c41808d984aa0cd5eaa437d8cfe41a470b67b9b49ee1a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-latin-400-normal-nk-oBp0x-nk-oBp0x.woff"
+  },
+  {
+    "target": "almarai-latin-400-normal-vHk6bQw7.woff2",
+    "sha256": "6f289856f002502ea9cc6aa85c2fd509f8aa6c3a17b5adf08f2ccc148cfeea4f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-latin-400-normal-vHk6bQw7-vHk6bQw7.woff2"
+  },
+  {
+    "target": "almarai-latin-800-normal-B6zOSGTD.woff2",
+    "sha256": "7f9acc49f37d11319a44ecf80edb205f11cffddcb3013a0bbbc6af46dcf12b9c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-latin-800-normal-B6zOSGTD-B6zOSGTD.woff2"
+  },
+  {
+    "target": "almarai-latin-800-normal-LcFWNW6i.woff",
+    "sha256": "2865aee0d0f1dd5d192b2c318aaefc6a925a24cad81a983df82ccb7425682f2a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/almarai-latin-800-normal-LcFWNW6i-LcFWNW6i.woff"
+  },
+  {
+    "target": "amiri-arabic-400-normal-CBLEcY0Z.woff",
+    "sha256": "af791f380fde4e2b467904e98129ff4a1c24a1747c6361ff39821e510d08a40d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-arabic-400-normal-CBLEcY0Z-CBLEcY0Z.woff"
+  },
+  {
+    "target": "amiri-arabic-400-normal-CT-oGClK.woff2",
+    "sha256": "0d23e3fcdadc995db12650b30c3dcdedafc57e8daf4fbd016b6dae17bc59348d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-arabic-400-normal-CT-oGClK-CT-oGClK.woff2"
+  },
+  {
+    "target": "amiri-arabic-700-normal-3pcsEkwp.woff2",
+    "sha256": "eb6e352c9a2f2d75a8971059cbf1da90053b20e57edb6c6ac1170ed166f17517",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-arabic-700-normal-3pcsEkwp-3pcsEkwp.woff2"
+  },
+  {
+    "target": "amiri-arabic-700-normal-DToP4gPc.woff",
+    "sha256": "473d1b4b2d0252085b3fc54a2015a7c7752f71963533562268476c40f445f100",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-arabic-700-normal-DToP4gPc-DToP4gPc.woff"
+  },
+  {
+    "target": "amiri-latin-400-normal-Bj0naF7t.woff",
+    "sha256": "c3b397719311775e7b80065bc80da94abf91fb3da1183e871bfa9e7bf099b03d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-400-normal-Bj0naF7t-Bj0naF7t.woff"
+  },
+  {
+    "target": "amiri-latin-400-normal-D5x-wuf7.woff2",
+    "sha256": "a92804b4f3d92b723406c03e1f9c5c108aef481303f4e8a9f4fc60f2141aca6b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-400-normal-D5x-wuf7-D5x-wuf7.woff2"
+  },
+  {
+    "target": "amiri-latin-700-normal-B3G9gqwd.woff2",
+    "sha256": "1a8f71fc51db00860f9f3dea4b9261b7abd75f48cb3ade8b1e015bc910974549",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-700-normal-B3G9gqwd-B3G9gqwd.woff2"
+  },
+  {
+    "target": "amiri-latin-700-normal-DOhvJfC2.woff",
+    "sha256": "4eae49f86a64f243d1d99b40fbf0d74d5442257c811dc903c9ec26a04b929ba9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-700-normal-DOhvJfC2-DOhvJfC2.woff"
+  },
+  {
+    "target": "amiri-latin-ext-400-normal-BJiOGtWB.woff2",
+    "sha256": "1d327723479cdc24ecf5578db3a7bf01b8358c6b2e461990560ecd3e56f67a49",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-ext-400-normal-BJiOGtWB-BJiOGtWB.woff2"
+  },
+  {
+    "target": "amiri-latin-ext-400-normal-tu7BJhx4.woff",
+    "sha256": "ac7d7e4b5bd075da9f1a70655c027b333e3e5c6d65eb395c352efee1e8a80542",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-ext-400-normal-tu7BJhx4-tu7BJhx4.woff"
+  },
+  {
+    "target": "amiri-latin-ext-700-normal-DzGbQM6A.woff2",
+    "sha256": "7d914a2c7b176730459e2f8be8ce383a3b4927825a3ae2201979639b4ff1911b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-ext-700-normal-DzGbQM6A-DzGbQM6A.woff2"
+  },
+  {
+    "target": "amiri-latin-ext-700-normal-K21h_8P9.woff",
+    "sha256": "59272be959e8328dd322bcebfe91ec280c25cbd49cb522c374be65d89c45bdb9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/amiri-latin-ext-700-normal-K21h_8P9-K21h_8P9.woff"
+  },
+  {
+    "target": "anton-latin-400-normal-B3yWuKjA.woff",
+    "sha256": "922632cf92867661039a12ee564b10a7f43e1a577ac4e36ddf5b8a6e6f569084",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-latin-400-normal-B3yWuKjA-B3yWuKjA.woff"
+  },
+  {
+    "target": "anton-latin-400-normal-CgrieXVz.woff2",
+    "sha256": "f9ad420bf51c2930fc2a49d44209d202cb18acb2d8b82853a01023e69eab6885",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-latin-400-normal-CgrieXVz-CgrieXVz.woff2"
+  },
+  {
+    "target": "anton-latin-ext-400-normal-BGzEkNa2.woff",
+    "sha256": "d9b95f23dc37536feed38b589937f121c2fbe867dcdc62589ad3661fe3b6e6ed",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-latin-ext-400-normal-BGzEkNa2-BGzEkNa2.woff"
+  },
+  {
+    "target": "anton-latin-ext-400-normal-C4DWxNwG.woff2",
+    "sha256": "4bdafd944408a41c747677fe400829de545a27c26c77d44a3ff73643057c6fea",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-latin-ext-400-normal-C4DWxNwG-C4DWxNwG.woff2"
+  },
+  {
+    "target": "anton-vietnamese-400-normal-B7WhQ-gz.woff",
+    "sha256": "435d4e97a1238f576807adc5d68462a18d37dab9b33ae52b9517c386b0987496",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-vietnamese-400-normal-B7WhQ-gz-B7WhQ-gz.woff"
+  },
+  {
+    "target": "anton-vietnamese-400-normal-Ophpuo_x.woff2",
+    "sha256": "59cd6f2f048a6c5208fae1c15dc530b006c2e0d34f86a735d1798500b34249ce",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/anton-vietnamese-400-normal-Ophpuo_x-Ophpuo_x.woff2"
+  },
+  {
+    "target": "archivo-black-latin-400-normal-BTVu2TQR.woff2",
+    "sha256": "25f33e61cf995abd6be62931cf03bf427286259177b43618cc410ee0157cfd30",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/archivo-black-latin-400-normal-BTVu2TQR-BTVu2TQR.woff2"
+  },
+  {
+    "target": "archivo-black-latin-400-normal-HW9MwEcM.woff",
+    "sha256": "d02e2312fd11842ead4e6de49733501d34f6980dbebf5807798eafe7dc3d648e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/archivo-black-latin-400-normal-HW9MwEcM-HW9MwEcM.woff"
+  },
+  {
+    "target": "archivo-black-latin-ext-400-normal--j5WRK12.woff",
+    "sha256": "98a2e04f869b97c8f2627b69699fd3a71839e2cfea3e9b79c75b48daac2d07af",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/archivo-black-latin-ext-400-normal--j5WRK12--j5WRK12.woff"
+  },
+  {
+    "target": "archivo-black-latin-ext-400-normal-DQAASfvW.woff2",
+    "sha256": "a69dfe4ff8ea7fd225bc3c1fe703866e9ec308024bbac1b27cd76cc63f5e3e54",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/archivo-black-latin-ext-400-normal-DQAASfvW-DQAASfvW.woff2"
+  },
+  {
+    "target": "aref-ruqaa-arabic-400-normal-AKnCEuAE.woff2",
+    "sha256": "98156c60a0838ddb66303b31b3a048d46692e5e5fcafb04c17d44dac122b65f6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-arabic-400-normal-AKnCEuAE-AKnCEuAE.woff2"
+  },
+  {
+    "target": "aref-ruqaa-arabic-400-normal-DTcVTQXE.woff",
+    "sha256": "680eaf5bcffcf16c5ed70a9617a5d03c739945e6f66aaf795e28f615320a44f0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-arabic-400-normal-DTcVTQXE-DTcVTQXE.woff"
+  },
+  {
+    "target": "aref-ruqaa-arabic-700-normal-D30apH1C.woff2",
+    "sha256": "a2d18c431048642fd695211a9466364a3d7287942d701b4f21bce8969ed491ac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-arabic-700-normal-D30apH1C-D30apH1C.woff2"
+  },
+  {
+    "target": "aref-ruqaa-arabic-700-normal-DLleZ2O-.woff",
+    "sha256": "f453fc4dee8f8c39a93c86f83de59443054e09370ccdb3d708bb0910cd4232ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-arabic-700-normal-DLleZ2O--DLleZ2O-.woff"
+  },
+  {
+    "target": "aref-ruqaa-latin-400-normal-BaTgTcXa.woff2",
+    "sha256": "76fa53c03565ea3dc5452dc5c93ad0d065fe05cb2a146f6c22b00d1912a43965",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-latin-400-normal-BaTgTcXa-BaTgTcXa.woff2"
+  },
+  {
+    "target": "aref-ruqaa-latin-400-normal-CD776mpm.woff",
+    "sha256": "10a427d73b24b59cba43b9b94fd413c8163bda5c902d5acb2b8ad425cea7a6f8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-latin-400-normal-CD776mpm-CD776mpm.woff"
+  },
+  {
+    "target": "aref-ruqaa-latin-700-normal-CBkzp2t9.woff",
+    "sha256": "9a1219c9c877007d87158a3b6c805d1551a143ffac4ad221ae796e5ef9e9efaf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-latin-700-normal-CBkzp2t9-CBkzp2t9.woff"
+  },
+  {
+    "target": "aref-ruqaa-latin-700-normal-DsYZho2f.woff2",
+    "sha256": "da291d8fd9d3404719a6a110fdb6d988c0fea3b10246934edd206bcef8741998",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/aref-ruqaa-latin-700-normal-DsYZho2f-DsYZho2f.woff2"
+  },
+  {
+    "target": "audiowide-latin-400-normal-6GFCX7ni.woff2",
+    "sha256": "e21fd195dd9dcdafc5a0f162a8fc252703f3683179861afb057cd58f9d27dbe5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/audiowide-latin-400-normal-6GFCX7ni-6GFCX7ni.woff2"
+  },
+  {
+    "target": "audiowide-latin-400-normal-D6mHIfnv.woff",
+    "sha256": "eea4fbef723737d9c9f02ac1dadb23a81950e70a58b035c8e5d1842dfb02d7ec",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/audiowide-latin-400-normal-D6mHIfnv-D6mHIfnv.woff"
+  },
+  {
+    "target": "audiowide-latin-ext-400-normal-BAMgNcg_.woff",
+    "sha256": "496a3d6e992e3a3b5a5aa01ca0d6ceffcc15f4a4481cec215f03a5fbf964d441",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/audiowide-latin-ext-400-normal-BAMgNcg_-BAMgNcg_.woff"
+  },
+  {
+    "target": "audiowide-latin-ext-400-normal-DBgo3hnO.woff2",
+    "sha256": "bc0d2b852eb2c7c2048ef8852f0b41a9900a9b6b8b72bfa96efa0a1f4393458f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/audiowide-latin-ext-400-normal-DBgo3hnO-DBgo3hnO.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-arabic-400-normal-CQZLWjs7.woff2",
+    "sha256": "682fdfad2063e96973b36606d9b6e94d9d6a4153564379a1429c12850f23552a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-arabic-400-normal-CQZLWjs7-CQZLWjs7.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-arabic-400-normal-uJsh1wn7.woff",
+    "sha256": "6b80c5204003f31d2b1fca842e7108f8e61c669584da99f07c7272935a299242",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-arabic-400-normal-uJsh1wn7-uJsh1wn7.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-arabic-800-normal-53vlEMIg.woff",
+    "sha256": "502ee7bac9ac68131ee451002d79518ae1024f82caccf92ed1acf45cb5b60dd9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-arabic-800-normal-53vlEMIg-53vlEMIg.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-arabic-800-normal-seqr1dGG.woff2",
+    "sha256": "6607c57381fb866acfab32bf8683c09f5fc3d810d39f20261bae8d661b4ad44f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-arabic-800-normal-seqr1dGG-seqr1dGG.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-400-normal-C4etBQ4l.woff2",
+    "sha256": "8835535f62dc67d7fed1217e8ce1bd5867e5a9830da2be3e1ea457455ae3488e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-400-normal-C4etBQ4l-C4etBQ4l.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-400-normal-CqBcNGUL.woff",
+    "sha256": "0b1a8dcbfd0484f5087945718cf4a142558e5d132c46172b6e8e3c0d03f46f6c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-400-normal-CqBcNGUL-CqBcNGUL.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-800-normal-2iymj7n2.woff2",
+    "sha256": "e23687948b255f58f5f31263669e67214b565a71165949549156dd808a96a42a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-800-normal-2iymj7n2-2iymj7n2.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-800-normal-CKI2l_NE.woff",
+    "sha256": "37ce17b40839d43403780f1bf7a252068ca7dcf22cd68f4de689d565c6abef2c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-800-normal-CKI2l_NE-CKI2l_NE.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-ext-400-normal-CiZmZU_i.woff2",
+    "sha256": "38809284489bec019c7b05716ec997a31eb5193686e31c179ff80da32de80da5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-ext-400-normal-CiZmZU_i-CiZmZU_i.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-ext-400-normal-rpgrsdwc.woff",
+    "sha256": "76e9bb5f2dc40ba8d4e2ef25d9b5b550a424a4a995bfa7886bde4dab764f7bc8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-ext-400-normal-rpgrsdwc-rpgrsdwc.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-ext-800-normal-9QOAxkYD.woff",
+    "sha256": "81bd0c1bea88733b4a401633308d10290549991eea55e2ef91c79dd191357416",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-ext-800-normal-9QOAxkYD-9QOAxkYD.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-latin-ext-800-normal-vCJlA_TC.woff2",
+    "sha256": "e18bda4bbe0802e79241b8ee307b654a882ce8ca8f7a27c05400fdc7e1ca62ed",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-latin-ext-800-normal-vCJlA_TC-vCJlA_TC.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-vietnamese-400-normal-BUbojPZg.woff",
+    "sha256": "e3ef72076db4f97fe4f88363a8a82efd1699ac63e0dbee29171a735e89750b86",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-vietnamese-400-normal-BUbojPZg-BUbojPZg.woff"
+  },
+  {
+    "target": "baloo-bhaijaan-2-vietnamese-400-normal-BW8DHixr.woff2",
+    "sha256": "6ee386ce97e64c88b60f3b755a96c4b01d9632fa7ac027fcfe7e94a44f01debe",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-vietnamese-400-normal-BW8DHixr-BW8DHixr.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-vietnamese-800-normal-Bul8vo8s.woff2",
+    "sha256": "e9e6087f6e6f91c59e825b1be184bb9ce3c5c1728afac2e3b028c04a25d60dd6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-vietnamese-800-normal-Bul8vo8s-Bul8vo8s.woff2"
+  },
+  {
+    "target": "baloo-bhaijaan-2-vietnamese-800-normal-DojlCLMa.woff",
+    "sha256": "34c5a271537c7ae7be6ed994e7b28ea34aed9e03a7bf8c7c92daedb0f076262c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/baloo-bhaijaan-2-vietnamese-800-normal-DojlCLMa-DojlCLMa.woff"
+  },
+  {
+    "target": "bangers-latin-400-normal-CondpPRf.woff2",
+    "sha256": "8dda284b2884152157e98574f8340cd385a9b6bb2d1fd8179fe990785ec228c8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-latin-400-normal-CondpPRf-CondpPRf.woff2"
+  },
+  {
+    "target": "bangers-latin-400-normal-_pKr8EKx.woff",
+    "sha256": "80c0ded36f2229b4f50b3d212c6aea3af2bf88e4eda34d0545c288eac8d95c98",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-latin-400-normal-_pKr8EKx-_pKr8EKx.woff"
+  },
+  {
+    "target": "bangers-latin-ext-400-normal-CE1yv2Kp.woff",
+    "sha256": "01e75bc0e7abc7897ba1c70e0b41c17176193a95329387eba2c9f21a198d741d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-latin-ext-400-normal-CE1yv2Kp-CE1yv2Kp.woff"
+  },
+  {
+    "target": "bangers-latin-ext-400-normal-CuUygl31.woff2",
+    "sha256": "4614229a23ccc05f1e31e7a342180b34fe0770467506273a78d3a8b7a601d5d2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-latin-ext-400-normal-CuUygl31-CuUygl31.woff2"
+  },
+  {
+    "target": "bangers-vietnamese-400-normal-CqY-T-W0.woff2",
+    "sha256": "7eb983a33fee4233d3f9f10cea94fa3b0ce22283ab17a5d2a3afdbffa451da65",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-vietnamese-400-normal-CqY-T-W0-CqY-T-W0.woff2"
+  },
+  {
+    "target": "bangers-vietnamese-400-normal-_bd9wsER.woff",
+    "sha256": "77ba3e11ea2a6fa672b28d8b931dcacc77bb248925b891e458a3c19520f8303c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bangers-vietnamese-400-normal-_bd9wsER-_bd9wsER.woff"
+  },
+  {
+    "target": "barlow-condensed-latin-400-normal-BXL2z6Kg.woff",
+    "sha256": "d990cc7e8f51893d4ba74c18fb0ca04e31d9c791c2c0dfbe95b7fa8e64c0b2c2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-400-normal-BXL2z6Kg-BXL2z6Kg.woff"
+  },
+  {
+    "target": "barlow-condensed-latin-400-normal-Dc2u_eUW.woff2",
+    "sha256": "7fff1bb22e5773f0d1a55d3093068b6dac4539e8bb3ac23fb9f0a729df2c7bb4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-400-normal-Dc2u_eUW-Dc2u_eUW.woff2"
+  },
+  {
+    "target": "barlow-condensed-latin-800-normal-BKzMuPgK.woff2",
+    "sha256": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-800-normal-BKzMuPgK-BKzMuPgK.woff2"
+  },
+  {
+    "target": "barlow-condensed-latin-800-normal-e9GbPXiK.woff",
+    "sha256": "8ac1acb3ce8849a2fb0160f778099fc48a440d4f50b6121cd66e628816c2fb2b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-800-normal-e9GbPXiK-e9GbPXiK.woff"
+  },
+  {
+    "target": "barlow-condensed-latin-ext-400-normal-DN7qpd_C.woff",
+    "sha256": "45609841ea21cbe16e61681ab0e32fce48234556e7f3f2c2e88ba59a372e62a1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-ext-400-normal-DN7qpd_C-DN7qpd_C.woff"
+  },
+  {
+    "target": "barlow-condensed-latin-ext-400-normal-DPMBkgfB.woff2",
+    "sha256": "1eb62753e2922d13801bed22f0a35af396035da04958d4d7fcead522fbaae4ea",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-ext-400-normal-DPMBkgfB-DPMBkgfB.woff2"
+  },
+  {
+    "target": "barlow-condensed-latin-ext-800-normal-DGNyg4u8.woff2",
+    "sha256": "22539b785b3cbcee08e0722ff37fa16a18e71e4482d9078f7da79da1258e7614",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-ext-800-normal-DGNyg4u8-DGNyg4u8.woff2"
+  },
+  {
+    "target": "barlow-condensed-latin-ext-800-normal-gY_0Gifi.woff",
+    "sha256": "58d8c3f5d736b15a3d7f4c429a10b1c8526bb0cedd5a9173d6427664ed38d6b2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-latin-ext-800-normal-gY_0Gifi-gY_0Gifi.woff"
+  },
+  {
+    "target": "barlow-condensed-vietnamese-400-normal-BHpO_q_4.woff",
+    "sha256": "268a53178e7d0a13860827dc5e1b13069a6e9214201a35fd0b607601455898b6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-vietnamese-400-normal-BHpO_q_4-BHpO_q_4.woff"
+  },
+  {
+    "target": "barlow-condensed-vietnamese-400-normal-Dq9fsqrz.woff2",
+    "sha256": "9e7e7207af0d66872b3d480231a7f767fbc3424d42c46b41d372b40c3f0b423a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-vietnamese-400-normal-Dq9fsqrz-Dq9fsqrz.woff2"
+  },
+  {
+    "target": "barlow-condensed-vietnamese-800-normal-BZxKbt5V.woff",
+    "sha256": "f2fcbe27267e2f68442b7fb77baf146e51eb85162e417291138436743b62d00c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-vietnamese-800-normal-BZxKbt5V-BZxKbt5V.woff"
+  },
+  {
+    "target": "barlow-condensed-vietnamese-800-normal-CpjukuLw.woff2",
+    "sha256": "87b35049bcb491c02a45d740cb88abd709e73cda023fbe5e28eefbff6649cdfe",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/barlow-condensed-vietnamese-800-normal-CpjukuLw-CpjukuLw.woff2"
+  },
+  {
+    "target": "bebas-neue-latin-400-normal-5LZebNIn.woff2",
+    "sha256": "02f5dfc0c21e92f3c724260f035833e627513a1b91230cc490a1ea756c95e5e5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bebas-neue-latin-400-normal-5LZebNIn-5LZebNIn.woff2"
+  },
+  {
+    "target": "bebas-neue-latin-400-normal-Bv0c_J_s.woff",
+    "sha256": "97e883a75e7bec27cc06c4192632436e812bcd47cb3ef03b76455a6dddeb4376",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bebas-neue-latin-400-normal-Bv0c_J_s-Bv0c_J_s.woff"
+  },
+  {
+    "target": "bebas-neue-latin-ext-400-normal-CH8jWPQC.woff2",
+    "sha256": "61aa10130560d84a643343607c0c79e7f317005aa90a99a408a473dc4d3ee4d0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bebas-neue-latin-ext-400-normal-CH8jWPQC-CH8jWPQC.woff2"
+  },
+  {
+    "target": "bebas-neue-latin-ext-400-normal-DZC-Wzbs.woff",
+    "sha256": "146e0cb922780b15997270e70608f4103695009f119ad2c0d9e205cda3a60f22",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bebas-neue-latin-ext-400-normal-DZC-Wzbs-DZC-Wzbs.woff"
+  },
+  {
+    "target": "black-ops-one-latin-400-normal-CYRH0z_U.woff2",
+    "sha256": "6e4c5eb97c2b5a41ebe33f4462385d551dabef7aa28cae7b3d6b77e63529eee5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-latin-400-normal-CYRH0z_U-CYRH0z_U.woff2"
+  },
+  {
+    "target": "black-ops-one-latin-400-normal-DmcO2QRk.woff",
+    "sha256": "0cdaca6fb952e44fe6458d5f48a4f45aa124bfa1a0eebdc517cd5ba9ce54b807",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-latin-400-normal-DmcO2QRk-DmcO2QRk.woff"
+  },
+  {
+    "target": "black-ops-one-latin-ext-400-normal-CMPv-r5W.woff2",
+    "sha256": "250b26304048adccd1db0acbca72896d6fbc3eec45521ed84bebffa91ba81bdc",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-latin-ext-400-normal-CMPv-r5W-CMPv-r5W.woff2"
+  },
+  {
+    "target": "black-ops-one-latin-ext-400-normal-qz3wlKjE.woff",
+    "sha256": "f919867e9811e7885357cfa716cbb832b339338c564285da89860034c62dd4bb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-latin-ext-400-normal-qz3wlKjE-qz3wlKjE.woff"
+  },
+  {
+    "target": "black-ops-one-vietnamese-400-normal-C73XRxqP.woff2",
+    "sha256": "aafce99d96a32ca3e8021cacf44db65bf98b86dd1682e80a3b35ac6b01be6e61",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-vietnamese-400-normal-C73XRxqP-C73XRxqP.woff2"
+  },
+  {
+    "target": "black-ops-one-vietnamese-400-normal-zxIl8_id.woff",
+    "sha256": "4f65d26f49f3c42ca422236d0cf35481c1c973673e20a68da321a53835c39d5e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/black-ops-one-vietnamese-400-normal-zxIl8_id-zxIl8_id.woff"
+  },
+  {
+    "target": "bungee-latin-400-normal-DA8IEVW_.woff",
+    "sha256": "ce965f529c48def2baf2447acafc3bdc2eba88c916e38d713a542a3a9eb36837",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-latin-400-normal-DA8IEVW_-DA8IEVW_.woff"
+  },
+  {
+    "target": "bungee-latin-400-normal-Dfnurram.woff2",
+    "sha256": "126eec706b7931682dbcf6c6efc274132c603f181fbf912678e6cfeb341e721b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-latin-400-normal-Dfnurram-Dfnurram.woff2"
+  },
+  {
+    "target": "bungee-latin-ext-400-normal-DWzJMwsA.woff2",
+    "sha256": "dff060f6e0f1d527570e707f5517a6332033030ea4619f4a86b39e10b66ecb74",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-latin-ext-400-normal-DWzJMwsA-DWzJMwsA.woff2"
+  },
+  {
+    "target": "bungee-latin-ext-400-normal-DXe9_7Rr.woff",
+    "sha256": "91d0712949b18be41b67c6f47cccdd08c845c1d90aa8a8c4eca006fabe800954",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-latin-ext-400-normal-DXe9_7Rr-DXe9_7Rr.woff"
+  },
+  {
+    "target": "bungee-vietnamese-400-normal-B6gKbkHm.woff2",
+    "sha256": "73d615497987a45a1bc0c1a835326906c168be6f46eb690d118fa204477a1e09",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-vietnamese-400-normal-B6gKbkHm-B6gKbkHm.woff2"
+  },
+  {
+    "target": "bungee-vietnamese-400-normal-CmjDSWyd.woff",
+    "sha256": "6f77f9c0e29e751728c545b61163483a6059b8942edb60b3568da4fbbc97ccde",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/bungee-vietnamese-400-normal-CmjDSWyd-CmjDSWyd.woff"
+  },
+  {
+    "target": "cairo-arabic-400-normal-CI-r9s-3.woff",
+    "sha256": "d3a6fcd37f560e775a19b586e75646340b3f8277be708ae96774b878b268d469",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-400-normal-CI-r9s-3-CI-r9s-3.woff"
+  },
+  {
+    "target": "cairo-arabic-400-normal-h-BtS9qV.woff2",
+    "sha256": "673b09d876a8d35a8e0beb633961ff166b000f51bd2222c4c13e236bc16eaf87",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-400-normal-h-BtS9qV-h-BtS9qV.woff2"
+  },
+  {
+    "target": "cairo-arabic-700-normal-BSE79iNS.woff2",
+    "sha256": "09147def57e55e626f58b97b08590c19130477db1b44c6410e8b2eaa4497fd3d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-700-normal-BSE79iNS-BSE79iNS.woff2"
+  },
+  {
+    "target": "cairo-arabic-700-normal-C1Bm1EwF.woff",
+    "sha256": "0f76cd25f49d3f596d6e7797d7b585c1e8c63d1eee503cda6c3b131bd9fd138e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-700-normal-C1Bm1EwF-C1Bm1EwF.woff"
+  },
+  {
+    "target": "cairo-arabic-900-normal-CPyu-sEz.woff",
+    "sha256": "f4614513f2cc6603773d5314866d6abc1940fb7bd975b8dc7503922eec29a954",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-900-normal-CPyu-sEz-CPyu-sEz.woff"
+  },
+  {
+    "target": "cairo-arabic-900-normal-DrpAh93K.woff2",
+    "sha256": "7b2c8098438580b8a316fae9b1444a128e0a00e868462a393285000e56a6e13f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-arabic-900-normal-DrpAh93K-DrpAh93K.woff2"
+  },
+  {
+    "target": "cairo-latin-400-normal-CThZ5gOL.woff2",
+    "sha256": "cc8b30e9bfe6a385b5619c0d0a34b8f562e02ee4c09ab0637eed496ca3944fcb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-400-normal-CThZ5gOL-CThZ5gOL.woff2"
+  },
+  {
+    "target": "cairo-latin-400-normal-QAyfwbjQ.woff",
+    "sha256": "4d8a0b1a522adffb702b3b42cfe202ae76257510959694fbc946e41f964b8706",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-400-normal-QAyfwbjQ-QAyfwbjQ.woff"
+  },
+  {
+    "target": "cairo-latin-700-normal-CusH9kSK.woff2",
+    "sha256": "2fdd535e5cf84aa96b0329bea21f6f060400a4fc699aba9fc3c651a63caa3d03",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-700-normal-CusH9kSK-CusH9kSK.woff2"
+  },
+  {
+    "target": "cairo-latin-700-normal-DhqWbAW9.woff",
+    "sha256": "e7cd0dbb574f3ed1904856933d4d6e9ba6cb3d982bb00d25792d43c11b906313",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-700-normal-DhqWbAW9-DhqWbAW9.woff"
+  },
+  {
+    "target": "cairo-latin-900-normal-C6EP9DCa.woff2",
+    "sha256": "b592cbd3146f76d70e35b1cb5807a0df441c83c29a5bc70d7b68c4269cc8444d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-900-normal-C6EP9DCa-C6EP9DCa.woff2"
+  },
+  {
+    "target": "cairo-latin-900-normal-CZCABt0f.woff",
+    "sha256": "4152f352f91ee1e8ba822ae0207ba5dd71fd6a17da8d7a5250f5239ed0f48a0b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-900-normal-CZCABt0f-CZCABt0f.woff"
+  },
+  {
+    "target": "cairo-latin-ext-400-normal-D4JKxl0R.woff2",
+    "sha256": "a215c780ed8cd50adb7e2d49975e7568facf3dfc2f22922a6845e347a54f3978",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-400-normal-D4JKxl0R-D4JKxl0R.woff2"
+  },
+  {
+    "target": "cairo-latin-ext-400-normal-L5OHPnlz.woff",
+    "sha256": "3c250e0863e1f24adffa8d3f44ca802e5028886e1303078aefc7fc8e02f60e00",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-400-normal-L5OHPnlz-L5OHPnlz.woff"
+  },
+  {
+    "target": "cairo-latin-ext-700-normal-BauXs8nZ.woff",
+    "sha256": "9c241853863cfbfaf38c9120ef06f914a885459a987c83abef3dec3ea4dab52c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-700-normal-BauXs8nZ-BauXs8nZ.woff"
+  },
+  {
+    "target": "cairo-latin-ext-700-normal-XJQDPGXz.woff2",
+    "sha256": "ea1078bc7c794285cf835ef703793e3ed18fd2fe87c9f86104e7fb6785b5942e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-700-normal-XJQDPGXz-XJQDPGXz.woff2"
+  },
+  {
+    "target": "cairo-latin-ext-900-normal-BPQZyj1z.woff",
+    "sha256": "c947ba543be8648b5b69421b06fd0e0491bc482a50357689269d0af16ef12d51",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-900-normal-BPQZyj1z-BPQZyj1z.woff"
+  },
+  {
+    "target": "cairo-latin-ext-900-normal-BtWuuZxx.woff2",
+    "sha256": "f475658418976140f046d025064488c27887a351c30500efeb2c7ff7904a67fd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cairo-latin-ext-900-normal-BtWuuZxx-BtWuuZxx.woff2"
+  },
+  {
+    "target": "caveat-cyrillic-400-normal-CbkcHSWp.woff2",
+    "sha256": "be998a2a4d62ac74898729a83c01b61fe287001801d9f71b6c34deb1e06dfa8e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-400-normal-CbkcHSWp-CbkcHSWp.woff2"
+  },
+  {
+    "target": "caveat-cyrillic-400-normal-DHQzmBXI.woff",
+    "sha256": "1f8d4f9028b537af954c5d8a858b66371317e16d4f8e188daca87dfb6194d1d9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-400-normal-DHQzmBXI-DHQzmBXI.woff"
+  },
+  {
+    "target": "caveat-cyrillic-700-normal-Ct8evghU.woff2",
+    "sha256": "264a4c382539d8658c437e8995fc2cd4aa1332d78dfd6c53fb44decfdad60ffa",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-700-normal-Ct8evghU-Ct8evghU.woff2"
+  },
+  {
+    "target": "caveat-cyrillic-700-normal-DmiVy7lA.woff",
+    "sha256": "ab1cdec7c9e83aaa8cc6b8ef183af40d4d4b5923f663e46393bdf9cc230e926e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-700-normal-DmiVy7lA-DmiVy7lA.woff"
+  },
+  {
+    "target": "caveat-cyrillic-ext-400-normal-BBhkZp71.woff",
+    "sha256": "6588462e389c84076cc0fb3d420af6da54ed1dc40d5fe592d016a15f89bee433",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-ext-400-normal-BBhkZp71-BBhkZp71.woff"
+  },
+  {
+    "target": "caveat-cyrillic-ext-400-normal-DCwGx3A7.woff2",
+    "sha256": "83cbc7b6bb5cabd00bea133076eeb0906b6f6369bbfa5dfefd3b13056d087229",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-ext-400-normal-DCwGx3A7-DCwGx3A7.woff2"
+  },
+  {
+    "target": "caveat-cyrillic-ext-700-normal-B-OpcBHV.woff",
+    "sha256": "34cf7dbf5fdc455ea285c35eaa05a3da9f2bdcbb5aeafdc113add81ec93c29cc",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-ext-700-normal-B-OpcBHV-B-OpcBHV.woff"
+  },
+  {
+    "target": "caveat-cyrillic-ext-700-normal-cwyOhzTX.woff2",
+    "sha256": "a168871a4361874723eb8908296b6428a3058ab4374efdcb1c8af88f8c621b1a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-cyrillic-ext-700-normal-cwyOhzTX-cwyOhzTX.woff2"
+  },
+  {
+    "target": "caveat-latin-400-normal-C_QVhfDC.woff2",
+    "sha256": "fe59064f59041198e862abc740bf8bd187056ebeff024a554cfdcc1a08888b19",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-400-normal-C_QVhfDC-C_QVhfDC.woff2"
+  },
+  {
+    "target": "caveat-latin-400-normal-iYm6rx00.woff",
+    "sha256": "36b5814932d3e115dac6b06117c1e27faef0a5408a13568721dcef1f63542246",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-400-normal-iYm6rx00-iYm6rx00.woff"
+  },
+  {
+    "target": "caveat-latin-700-normal-CQZB3o8M.woff2",
+    "sha256": "8ac2e65ad54d1facf37cc3d3f4b52302a37ca04229dcccf1671abf4ff612f89e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-700-normal-CQZB3o8M-CQZB3o8M.woff2"
+  },
+  {
+    "target": "caveat-latin-700-normal-hw3CreLM.woff",
+    "sha256": "987b2cd7be3c61aa6b597f64eaea50f8424ec7ac36af13539437a758fa9e9249",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-700-normal-hw3CreLM-hw3CreLM.woff"
+  },
+  {
+    "target": "caveat-latin-ext-400-normal-1jP0CKZR.woff2",
+    "sha256": "3ac02ca6be52f4574a73f6be0681d3c642762aa806cac1721b7b70fa5dc10c13",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-ext-400-normal-1jP0CKZR-1jP0CKZR.woff2"
+  },
+  {
+    "target": "caveat-latin-ext-400-normal-DkDwBC7A.woff",
+    "sha256": "370c2af7c8211b0ed5dfd88f829a4069eaeb5ac54948e367ec6252350f53497d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-ext-400-normal-DkDwBC7A-DkDwBC7A.woff"
+  },
+  {
+    "target": "caveat-latin-ext-700-normal-CMKq6Z0r.woff2",
+    "sha256": "eabade2b837164b1ecebd8e7b45df0f880c2b6ec6f465639dc98d9915df3987b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-ext-700-normal-CMKq6Z0r-CMKq6Z0r.woff2"
+  },
+  {
+    "target": "caveat-latin-ext-700-normal-CsVVTREE.woff",
+    "sha256": "1eae87ef3186acea2147bac05e354a071770eee4ca8007095b5b3e6f32de681e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/caveat-latin-ext-700-normal-CsVVTREE-CsVVTREE.woff"
+  },
+  {
+    "target": "changa-arabic-400-normal-6x_1U9FJ.woff",
+    "sha256": "410dcbbe06de49e482c3d16780151d8ebd1458e210cb4abe1b897785fb5a21a7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-arabic-400-normal-6x_1U9FJ-6x_1U9FJ.woff"
+  },
+  {
+    "target": "changa-arabic-400-normal-CZ9EfX6X.woff2",
+    "sha256": "94f8d19e8934652b575b1382b521b053b686a68dcd31b0ec0e84dd60c0f5d38c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-arabic-400-normal-CZ9EfX6X-CZ9EfX6X.woff2"
+  },
+  {
+    "target": "changa-arabic-800-normal-BPNR-vWI.woff2",
+    "sha256": "6ba974c014d922f15eb07e42d1605bba046cd2b36e1a68489a8ed3ac102b1587",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-arabic-800-normal-BPNR-vWI-BPNR-vWI.woff2"
+  },
+  {
+    "target": "changa-arabic-800-normal-CF7thMjm.woff",
+    "sha256": "478ac592b4cb4b68191aacad1b28c996125020e6db32d262aa9572a2145cd481",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-arabic-800-normal-CF7thMjm-CF7thMjm.woff"
+  },
+  {
+    "target": "changa-latin-400-normal-ChZVYCqX.woff",
+    "sha256": "a20f57899fb8d3984ab02f838810e2bd96aa23b179e25be6b15a09b4606c37c9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-400-normal-ChZVYCqX-ChZVYCqX.woff"
+  },
+  {
+    "target": "changa-latin-400-normal-Lo2MCxTR.woff2",
+    "sha256": "7f0ba165df2963164dcb3afcc6b731d5dc0030262f04bbd825c1bf036f9067b9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-400-normal-Lo2MCxTR-Lo2MCxTR.woff2"
+  },
+  {
+    "target": "changa-latin-800-normal-Crg5b7mF.woff2",
+    "sha256": "4aca1bad3a93974952cbd8403694fc84537ec38d15e0311ec21b6e04969c74f9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-800-normal-Crg5b7mF-Crg5b7mF.woff2"
+  },
+  {
+    "target": "changa-latin-800-normal-CUtIWE-p.woff",
+    "sha256": "995769c44ea41a6d5fa0360ae07dd7f95167ff7e9e5fcaa297ba63025e4516eb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-800-normal-CUtIWE-p-CUtIWE-p.woff"
+  },
+  {
+    "target": "changa-latin-ext-400-normal-BzAYB04s.woff2",
+    "sha256": "c43694a2ce0a16b197ec0323a9765430462d17527c4a8276f8ea4cee26eed989",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-ext-400-normal-BzAYB04s-BzAYB04s.woff2"
+  },
+  {
+    "target": "changa-latin-ext-400-normal-KSO4Z0N4.woff",
+    "sha256": "29e121a2d0d8aa817d4e1f2e09800dc78627a2072d8215b7419d93a4790c45c1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-ext-400-normal-KSO4Z0N4-KSO4Z0N4.woff"
+  },
+  {
+    "target": "changa-latin-ext-800-normal-C2o1clQf.woff",
+    "sha256": "3506bbd207e6bf653cab997ad8381deec0067bcba6938150dc752bb5c8dc50f8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-ext-800-normal-C2o1clQf-C2o1clQf.woff"
+  },
+  {
+    "target": "changa-latin-ext-800-normal-CTZthXCC.woff2",
+    "sha256": "1c6fa6869b7074de6f09e081d74028635bc9a399175af8eceec2cc2a9f8f397d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/changa-latin-ext-800-normal-CTZthXCC-CTZthXCC.woff2"
+  },
+  {
+    "target": "chewy-latin-400-normal-BFhrjfYU.woff2",
+    "sha256": "5fb894030e4ade4d9f76ede985bc96d468bcb923fcd4b908a5d8e38178819dc4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/chewy-latin-400-normal-BFhrjfYU-BFhrjfYU.woff2"
+  },
+  {
+    "target": "chewy-latin-400-normal-Bytuav8a.woff",
+    "sha256": "bfe6800c331a26f046a66099c9b97b0ae23251204c1a357c014b919d5e036bca",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/chewy-latin-400-normal-Bytuav8a-Bytuav8a.woff"
+  },
+  {
+    "target": "cinzel-latin-400-normal-C8jUSQqm.woff",
+    "sha256": "99c6477f06f0c717d31f2bb41013582c347be65366179d5726d107ad908ff3b0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-400-normal-C8jUSQqm-C8jUSQqm.woff"
+  },
+  {
+    "target": "cinzel-latin-400-normal-DnUIPmzd.woff2",
+    "sha256": "b873cdd90d6bd9ca4793c805b4175abfae00b3611ee8afccf63067133dcf1217",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-400-normal-DnUIPmzd-DnUIPmzd.woff2"
+  },
+  {
+    "target": "cinzel-latin-900-normal-BI3z7Tow.woff2",
+    "sha256": "87128561fd042f0283e7b852af5d074154779eff37b9ad8600b331ad0ce4a6b7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-900-normal-BI3z7Tow-BI3z7Tow.woff2"
+  },
+  {
+    "target": "cinzel-latin-900-normal-t_fSDEbn.woff",
+    "sha256": "d5d566551cd1e60b0572567c2ed5fd4c24a28d2ee9863cbb58d47bd03afe9d5f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-900-normal-t_fSDEbn-t_fSDEbn.woff"
+  },
+  {
+    "target": "cinzel-latin-ext-400-normal-DJ0Lq8y-.woff",
+    "sha256": "92a7ae1bae4213eff4bd574b5d0161b11fa226b70d299716b1870fdd076ba027",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-ext-400-normal-DJ0Lq8y--DJ0Lq8y-.woff"
+  },
+  {
+    "target": "cinzel-latin-ext-400-normal-XQK_CSAr.woff2",
+    "sha256": "4fc5b16d66f7ec618140abe75294dfb615c34ab2d824bd8a67691af58ddf6640",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-ext-400-normal-XQK_CSAr-XQK_CSAr.woff2"
+  },
+  {
+    "target": "cinzel-latin-ext-900-normal-BlZZvP7K.woff",
+    "sha256": "4073d9bceab34e3de4a6d613cf238a2c2c00f0d9b1c8b9e0e4a772af38b2b7b8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-ext-900-normal-BlZZvP7K-BlZZvP7K.woff"
+  },
+  {
+    "target": "cinzel-latin-ext-900-normal-CWXxiu5r.woff2",
+    "sha256": "96cdb80df96f798e6708ac565112de97adb3b187d94cad8938073f1e249642e0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cinzel-latin-ext-900-normal-CWXxiu5r-CWXxiu5r.woff2"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-400-normal-CVFrM67f.woff",
+    "sha256": "11a86b7cdc25186a0a119cfc4e9269032ae8b11aa9e70acf98e48ac5d05e390d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-400-normal-CVFrM67f-CVFrM67f.woff"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-400-normal-DD2KOZkl.woff2",
+    "sha256": "0d23162e67528fdc5fe1b12bedc525a69bbdc86d5d9f3c2ee9e9ee459934ecd4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-400-normal-DD2KOZkl-DD2KOZkl.woff2"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-700-normal-D3uyJ5DH.woff",
+    "sha256": "4b9e7b466e1830c78d460c2bf78bd6dba26e9b47dd82cb14c30aa064dbb48063",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-700-normal-D3uyJ5DH-D3uyJ5DH.woff"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-700-normal-SLG_-a_c.woff2",
+    "sha256": "a767c1a110fa77514eda50ac2f962e92f99db4b8760c2bea2a6c04cbdf9b02aa",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-700-normal-SLG_-a_c-SLG_-a_c.woff2"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-ext-400-normal-DLdKLAvx.woff",
+    "sha256": "2373fdbd96854b3a6868d3ea36019d0e6f2f48c9990de8f80f0ae867fbaa4a53",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-ext-400-normal-DLdKLAvx-DLdKLAvx.woff"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-ext-400-normal-W3Dto7M0.woff2",
+    "sha256": "02a3bbfd23dfcfac40ad87d8954078cd96f8a85e661fc73617245fe06d2aa4ea",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-ext-400-normal-W3Dto7M0-W3Dto7M0.woff2"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-ext-700-normal-BaW-xaxb.woff",
+    "sha256": "ea3322150817acf8f4d6060770e1d03d386b076101c17a5aef64e10292c37827",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-ext-700-normal-BaW-xaxb-BaW-xaxb.woff"
+  },
+  {
+    "target": "cormorant-garamond-cyrillic-ext-700-normal-Do0rx6yy.woff2",
+    "sha256": "6d9b0d3a9279cbfc9618627fc2cbbbcfd2c61c42c857ff1c9c2e9b66dcc2285f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-cyrillic-ext-700-normal-Do0rx6yy-Do0rx6yy.woff2"
+  },
+  {
+    "target": "cormorant-garamond-latin-400-normal-B-1hWBU7.woff2",
+    "sha256": "8048ac209bec741e1c29cd0cfac5aac1c0c2ba8c3ddbd4a58fa9bd92ef5c63c2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-400-normal-B-1hWBU7-B-1hWBU7.woff2"
+  },
+  {
+    "target": "cormorant-garamond-latin-400-normal-B7YtguxJ.woff",
+    "sha256": "b926f33f9d3d5cb64e639b8fe9ad5380560a63f3e7a29d212f2b80a2d22ec051",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-400-normal-B7YtguxJ-B7YtguxJ.woff"
+  },
+  {
+    "target": "cormorant-garamond-latin-700-normal-DajfzrDU.woff2",
+    "sha256": "21a0fc1c5c22708cf4aa0c147fd32982e25bf9e21efec0ca31a4495ba41753eb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-700-normal-DajfzrDU-DajfzrDU.woff2"
+  },
+  {
+    "target": "cormorant-garamond-latin-700-normal-O25Qpphb.woff",
+    "sha256": "19812cffd2e85fbf08d1b49adf35d3331bff4922d03847922e18e4ce81b3eff8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-700-normal-O25Qpphb-O25Qpphb.woff"
+  },
+  {
+    "target": "cormorant-garamond-latin-ext-400-normal-Drx2k2n9.woff2",
+    "sha256": "375a088756d1cb10eb91a9a7de18ad5e9858689abe76496dd78e560fef0bbebb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-ext-400-normal-Drx2k2n9-Drx2k2n9.woff2"
+  },
+  {
+    "target": "cormorant-garamond-latin-ext-400-normal-uvC0WHQr.woff",
+    "sha256": "751bcaa2bf2f07cb2b03f6c83e548dc254d3161741245fa96b372e78cf4c4055",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-ext-400-normal-uvC0WHQr-uvC0WHQr.woff"
+  },
+  {
+    "target": "cormorant-garamond-latin-ext-700-normal-CNjt5vTB.woff2",
+    "sha256": "f6cf9ae2417875c056a91df3669b14099da0a004ed66460324208d3541e7fa86",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-ext-700-normal-CNjt5vTB-CNjt5vTB.woff2"
+  },
+  {
+    "target": "cormorant-garamond-latin-ext-700-normal-qRbaVVD7.woff",
+    "sha256": "0aef139d390bb53077afd128065c78772b59fa1dde7677d1d6187955e71f4fa6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-latin-ext-700-normal-qRbaVVD7-qRbaVVD7.woff"
+  },
+  {
+    "target": "cormorant-garamond-vietnamese-400-normal-4uxlocMh.woff",
+    "sha256": "d2eac685abd3003ac60c4a208fe1d2febceba397964db73df656b1d2d62e2b24",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-vietnamese-400-normal-4uxlocMh-4uxlocMh.woff"
+  },
+  {
+    "target": "cormorant-garamond-vietnamese-400-normal-6K-YXo6g.woff2",
+    "sha256": "eddcd28ffd8e111c669789b2978019359bb67b2e2696e566364fd37133c20a3b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-vietnamese-400-normal-6K-YXo6g-6K-YXo6g.woff2"
+  },
+  {
+    "target": "cormorant-garamond-vietnamese-700-normal--OtHbi1I.woff2",
+    "sha256": "212275cd3ee9d6a80d8715fc1ac12920b3f328bfc7d1a6bb15442826675e6186",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-vietnamese-700-normal--OtHbi1I--OtHbi1I.woff2"
+  },
+  {
+    "target": "cormorant-garamond-vietnamese-700-normal-GOTdnRS1.woff",
+    "sha256": "fb2ae74e9136f2b0b532f8552e2ee069654e93ce9451f4271ae688c32ef2aa30",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/cormorant-garamond-vietnamese-700-normal-GOTdnRS1-GOTdnRS1.woff"
+  },
+  {
+    "target": "creepster-latin-400-normal-DFidaany.woff",
+    "sha256": "2eafec319c828e477d1fad952893b28d931906349db5f1dc536e4eecc293218b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/creepster-latin-400-normal-DFidaany-DFidaany.woff"
+  },
+  {
+    "target": "creepster-latin-400-normal-DnKpM-ys.woff2",
+    "sha256": "899f0b2dd69f34439731f2726804a9593ba8161294e9b4a1ed4fd9f84e094470",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/creepster-latin-400-normal-DnKpM-ys-DnKpM-ys.woff2"
+  },
+  {
+    "target": "dancing-script-latin-400-normal-BGOkwg1k.woff2",
+    "sha256": "3270680fc889eabfb9c410ee690161071f237679a90171a0a67b09142b8d382c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-400-normal-BGOkwg1k-BGOkwg1k.woff2"
+  },
+  {
+    "target": "dancing-script-latin-400-normal-CBaqTbSQ.woff",
+    "sha256": "d3969b39e0faf48ca531c471405f0f0d50a905e9b885048898122fc0d3038b4d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-400-normal-CBaqTbSQ-CBaqTbSQ.woff"
+  },
+  {
+    "target": "dancing-script-latin-700-normal-DXsvOWmQ.woff2",
+    "sha256": "5d4be9b48daf94c066be36452f1deefac642838b4d837823c609fc2487ea586c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-700-normal-DXsvOWmQ-DXsvOWmQ.woff2"
+  },
+  {
+    "target": "dancing-script-latin-700-normal-psm8frdT.woff",
+    "sha256": "cc4bd02dfe826ef3138c2d6aca0097703ff02b0b1711d8e7d18ecccf79a25949",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-700-normal-psm8frdT-psm8frdT.woff"
+  },
+  {
+    "target": "dancing-script-latin-ext-400-normal-C3ZxgGIm.woff",
+    "sha256": "68814294f0b3507aaa4272cac1998f4150ac8c33ec1b2f7bdc18b616c58fc789",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-ext-400-normal-C3ZxgGIm-C3ZxgGIm.woff"
+  },
+  {
+    "target": "dancing-script-latin-ext-400-normal-CBcYVTwL.woff2",
+    "sha256": "06c36741d381f1c48d450bb54cb25c7721c593e48ef1cac606b6d17f11d84408",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-ext-400-normal-CBcYVTwL-CBcYVTwL.woff2"
+  },
+  {
+    "target": "dancing-script-latin-ext-700-normal-l6-yBFpA.woff2",
+    "sha256": "0b1bc3236a8aa92ac43ae531950f5cc36ac9b78dd8b70774561b1bb6c17048d0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-ext-700-normal-l6-yBFpA-l6-yBFpA.woff2"
+  },
+  {
+    "target": "dancing-script-latin-ext-700-normal-rMcB6F9v.woff",
+    "sha256": "b83ec2630ed577690c983f53776429d7a362fde66c592f4ee4a17994f9805965",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-latin-ext-700-normal-rMcB6F9v-rMcB6F9v.woff"
+  },
+  {
+    "target": "dancing-script-vietnamese-400-normal-CdHIbuER.woff",
+    "sha256": "605babd351e8ca48a5c11fbda4d279656f2077567ad957223e81ca4de54c0c67",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-vietnamese-400-normal-CdHIbuER-CdHIbuER.woff"
+  },
+  {
+    "target": "dancing-script-vietnamese-400-normal-CVC4eMIM.woff2",
+    "sha256": "2b2e3d4cf9ce228899cf0a2c49c4c719d89a1227b1f1ef7ae2e537167658fe31",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-vietnamese-400-normal-CVC4eMIM-CVC4eMIM.woff2"
+  },
+  {
+    "target": "dancing-script-vietnamese-700-normal-CGk6XGgz.woff",
+    "sha256": "ddab4f7edfcfd89414092229dd0c7198c337ca0d2b1232f5b14b8a676675a93d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-vietnamese-700-normal-CGk6XGgz-CGk6XGgz.woff"
+  },
+  {
+    "target": "dancing-script-vietnamese-700-normal-DNyWNdpg.woff2",
+    "sha256": "176d9ebc1521027fb2ec651102caa75bc046a8e64a7684cf34a72cf030afa98c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dancing-script-vietnamese-700-normal-DNyWNdpg-DNyWNdpg.woff2"
+  },
+  {
+    "target": "dm-serif-display-latin-400-normal-C5_t9oOD.woff2",
+    "sha256": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dm-serif-display-latin-400-normal-C5_t9oOD-C5_t9oOD.woff2"
+  },
+  {
+    "target": "dm-serif-display-latin-400-normal-_kVFYEpx.woff",
+    "sha256": "1b81107f3d9a44a99991606475201ac3b97033e4035df2f3b0858433f663cfda",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dm-serif-display-latin-400-normal-_kVFYEpx-_kVFYEpx.woff"
+  },
+  {
+    "target": "dm-serif-display-latin-ext-400-normal-B1toqZab.woff",
+    "sha256": "b8f76796e73a271ad015112701e7c89dfc7f6e68826746170b9e640910cd08ed",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dm-serif-display-latin-ext-400-normal-B1toqZab-B1toqZab.woff"
+  },
+  {
+    "target": "dm-serif-display-latin-ext-400-normal-p18AlW_x.woff2",
+    "sha256": "3af47815d6183efcee27a5717970acfe31153365e9b842e62d30c04e86c0613a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/dm-serif-display-latin-ext-400-normal-p18AlW_x-p18AlW_x.woff2"
+  },
+  {
+    "target": "el-messiri-arabic-400-normal-BsYXcHPE.woff",
+    "sha256": "de27219fbecfb3961eb004c98bc997e153a76282021f735f720bbfff5bdec7da",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-arabic-400-normal-BsYXcHPE-BsYXcHPE.woff"
+  },
+  {
+    "target": "el-messiri-arabic-400-normal-DpRZdUUn.woff2",
+    "sha256": "1132f86f15bd538d7072e4ae4db3a64fe036ad05d6780d9d78b588f127b23d5f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-arabic-400-normal-DpRZdUUn-DpRZdUUn.woff2"
+  },
+  {
+    "target": "el-messiri-arabic-700-normal-D9aO7CWn.woff2",
+    "sha256": "c4e333be8a1cc44153d960d7072d1b07b858f9a63ace05ec314dbfbf6609b1b5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-arabic-700-normal-D9aO7CWn-D9aO7CWn.woff2"
+  },
+  {
+    "target": "el-messiri-arabic-700-normal-wfXImB6W.woff",
+    "sha256": "c5afd95120758c919bbc8ed6baf09ed85ade38aa370d91b7fce470c762d95e9b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-arabic-700-normal-wfXImB6W-wfXImB6W.woff"
+  },
+  {
+    "target": "el-messiri-cyrillic-400-normal-C0rYS2-5.woff2",
+    "sha256": "7ab793ae872c500e91c9dbe63a8847c86e14f142e5f9b1980d69487a5cc4eac1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-cyrillic-400-normal-C0rYS2-5-C0rYS2-5.woff2"
+  },
+  {
+    "target": "el-messiri-cyrillic-400-normal-DLGyMYqi.woff",
+    "sha256": "f6a4f5343ae0dd5f48dc9d772e04b824e094d18ec8c63ff373676ac8b5959ed8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-cyrillic-400-normal-DLGyMYqi-DLGyMYqi.woff"
+  },
+  {
+    "target": "el-messiri-cyrillic-700-normal-bo4GAj-4.woff2",
+    "sha256": "a8f59f8270bdfc7b3da5df580c370f2cbe6a0496fa41e80f0053780bb36a50ee",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-cyrillic-700-normal-bo4GAj-4-bo4GAj-4.woff2"
+  },
+  {
+    "target": "el-messiri-cyrillic-700-normal-Cp2r31ro.woff",
+    "sha256": "00ac1f91c01eaf4d9e79b61ed8ea2923e9a5433e29ce08f14129a9f0582d9893",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-cyrillic-700-normal-Cp2r31ro-Cp2r31ro.woff"
+  },
+  {
+    "target": "el-messiri-latin-400-normal-DnjVM4dS.woff2",
+    "sha256": "cc0f2239cf4f4492915b5c7258c5df12fac5721797803962ffd4ea8e3b369ce5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-latin-400-normal-DnjVM4dS-DnjVM4dS.woff2"
+  },
+  {
+    "target": "el-messiri-latin-400-normal-DObgmxAU.woff",
+    "sha256": "6acf2cacc84bfb05f52acb202ed627bd2a7919f46b2d03ce4ffda416f7d9bd1e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-latin-400-normal-DObgmxAU-DObgmxAU.woff"
+  },
+  {
+    "target": "el-messiri-latin-700-normal-2VyxPaO_.woff2",
+    "sha256": "81db2a64f20f5065f9a684e63de1e55ed140274837b38c8ce4e7c166746e8b59",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-latin-700-normal-2VyxPaO_-2VyxPaO_.woff2"
+  },
+  {
+    "target": "el-messiri-latin-700-normal-CqBzUBvy.woff",
+    "sha256": "4cef4307acf8a71d58e070a22b1146f57334f1547911a8b197112056ac7dbf9d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/el-messiri-latin-700-normal-CqBzUBvy-CqBzUBvy.woff"
+  },
+  {
+    "target": "fredoka-hebrew-400-normal-CT3eDt6U.woff2",
+    "sha256": "be3b2f7beebe6b0b308067dcb8c42d60beeeb3fbdc3b8a1ee358ee2c40cc8369",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-hebrew-400-normal-CT3eDt6U-CT3eDt6U.woff2"
+  },
+  {
+    "target": "fredoka-hebrew-400-normal-S03uWvSu.woff",
+    "sha256": "90ee854c7a3319c01966a6f12d1c84b40877acabd5fc5bc1a46f153fbc946d6b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-hebrew-400-normal-S03uWvSu-S03uWvSu.woff"
+  },
+  {
+    "target": "fredoka-hebrew-700-normal-DBqnFHCe.woff2",
+    "sha256": "8db0c34bbf298aad8c4ddfe6eda5769822c4e15f5633d189d7840af6a5aa4a6a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-hebrew-700-normal-DBqnFHCe-DBqnFHCe.woff2"
+  },
+  {
+    "target": "fredoka-hebrew-700-normal-DiqR04Vd.woff",
+    "sha256": "19c8ad6c644c4a08b7d7fdc271cb9f3f20afbbacbba6ca96c4c6bde3d15b1cd6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-hebrew-700-normal-DiqR04Vd-DiqR04Vd.woff"
+  },
+  {
+    "target": "fredoka-latin-400-normal-17JuUzdy.woff2",
+    "sha256": "9cf74f703532ef61311d6c6dd32a582b6e410727f5fce1dbf5570cbe6b023c2f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-latin-400-normal-17JuUzdy-17JuUzdy.woff2"
+  },
+  {
+    "target": "fredoka-latin-400-normal-DbXSrOeS.woff",
+    "sha256": "fa766c68579a2b7345a706210be3077fc7c3c42846b7d9bfd0d112c8b7340aab",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-latin-400-normal-DbXSrOeS-DbXSrOeS.woff"
+  },
+  {
+    "target": "fredoka-latin-700-normal-BOIZVyIN.woff2",
+    "sha256": "ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-latin-700-normal-BOIZVyIN-BOIZVyIN.woff2"
+  },
+  {
+    "target": "fredoka-latin-700-normal-C8FeHd3X.woff",
+    "sha256": "931dcf080063f94fcf3db314e09a0fa3238fe612cc1ccb6d0af1c2e68ac13b62",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/fredoka-latin-700-normal-C8FeHd3X-C8FeHd3X.woff"
+  },
+  {
+    "target": "great-vibes-cyrillic-400-normal-C-wcqNJs.woff2",
+    "sha256": "80b935e653c6426a8780daca822409f546c8a9bc0ea41fd3c0f98dcf456463f5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-cyrillic-400-normal-C-wcqNJs-C-wcqNJs.woff2"
+  },
+  {
+    "target": "great-vibes-cyrillic-400-normal-DtFXCWjq.woff",
+    "sha256": "d8b2cf448fa79c2ad993fa470099f85fce91fc6ec3dd212b61b9ab0cb67f9629",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-cyrillic-400-normal-DtFXCWjq-DtFXCWjq.woff"
+  },
+  {
+    "target": "great-vibes-cyrillic-ext-400-normal-CKQhgFwn.woff2",
+    "sha256": "6b071406bf0cb2c4a84a01ffbabe275032dca341733fe7f4ece8a1d4a615e44b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-cyrillic-ext-400-normal-CKQhgFwn-CKQhgFwn.woff2"
+  },
+  {
+    "target": "great-vibes-latin-400-normal-BAZ173uY.woff",
+    "sha256": "70db84ec82761fa328d65649439e2f9603ecbdaf0a397863875f62c43158a523",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-latin-400-normal-BAZ173uY-BAZ173uY.woff"
+  },
+  {
+    "target": "great-vibes-latin-400-normal-q5-78SH_.woff2",
+    "sha256": "c59dc73d29daf142ef2431f455d21464172374aa750d793a79d608735db2d856",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-latin-400-normal-q5-78SH_-q5-78SH_.woff2"
+  },
+  {
+    "target": "great-vibes-latin-ext-400-normal-CsjMq8GN.woff2",
+    "sha256": "b63469c752efac950ef0497a345e3823d70211b70f60d61887066a87bc3b62f3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-latin-ext-400-normal-CsjMq8GN-CsjMq8GN.woff2"
+  },
+  {
+    "target": "great-vibes-latin-ext-400-normal-wh4xxCIu.woff",
+    "sha256": "2a9bd45cbab3eafe12b95a526a8dc75320b9c1c2a622dc1abb670fd3e9648c77",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-latin-ext-400-normal-wh4xxCIu-wh4xxCIu.woff"
+  },
+  {
+    "target": "great-vibes-vietnamese-400-normal-a2O3jU53.woff2",
+    "sha256": "9b624180d019ee43faf972e083bf81dfafabf43234ac9e80ba2d93013f25a3d0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-vietnamese-400-normal-a2O3jU53-a2O3jU53.woff2"
+  },
+  {
+    "target": "great-vibes-vietnamese-400-normal-Cxbm9Uac.woff",
+    "sha256": "24ef843b8c339716c2429d0cf9fcea8165a11080ebc613b9f73d5fda911ce3a6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/great-vibes-vietnamese-400-normal-Cxbm9Uac-Cxbm9Uac.woff"
+  },
+  {
+    "target": "inter-cyrillic-ext-wght-normal-B2xhLi22.woff2",
+    "sha256": "c2963dc765a0e80acf26996e9eecae2445f33783d53c615dc014a8be72aac170",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-cyrillic-ext-wght-normal-B2xhLi22-B2xhLi22.woff2"
+  },
+  {
+    "target": "inter-cyrillic-wght-normal-CMZtQduZ.woff2",
+    "sha256": "62cc01daef72c3ea76a258445368d2f4ab8d05a91f91c53fd12f7c42e3325942",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-cyrillic-wght-normal-CMZtQduZ-CMZtQduZ.woff2"
+  },
+  {
+    "target": "inter-greek-ext-wght-normal-CGAr0uHJ.woff2",
+    "sha256": "6a417cfe405a9c889e2fd63a67289b85a688681c0fa64f1215e74ac1471a36fe",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-greek-ext-wght-normal-CGAr0uHJ-CGAr0uHJ.woff2"
+  },
+  {
+    "target": "inter-greek-wght-normal-CaVNZxsx.woff2",
+    "sha256": "e6025d5b92700a6958e774cc8d88927591131bfbbf4bb2d9e39279df2b3a2dac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-greek-wght-normal-CaVNZxsx-CaVNZxsx.woff2"
+  },
+  {
+    "target": "inter-latin-ext-wght-normal-CFHvXkgd.woff2",
+    "sha256": "48f540fb71166bf65a0fe187a71fad500c43143d3e2e42038f527e38c786e90f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-latin-ext-wght-normal-CFHvXkgd-CFHvXkgd.woff2"
+  },
+  {
+    "target": "inter-latin-wght-normal-C2S99t-D.woff2",
+    "sha256": "f052ee44c3728dfd23aba8a4567150bc314d23903026fbb6ad089422c2df56af",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-latin-wght-normal-C2S99t-D-C2S99t-D.woff2"
+  },
+  {
+    "target": "inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+    "sha256": "5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/inter-vietnamese-wght-normal-CBcvBZtf-CBcvBZtf.woff2"
+  },
+  {
+    "target": "kanit-latin-400-normal-BUlsQXH3.woff2",
+    "sha256": "1e856b3a04f93a23ec758ad37750f4dcfbde02334fd30358d02d5d4db3052bf2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-400-normal-BUlsQXH3-BUlsQXH3.woff2"
+  },
+  {
+    "target": "kanit-latin-400-normal-HVZWrfev.woff",
+    "sha256": "774a844a0d2ec96fb8c635105c99194ef5b87d7f68efd79024fe7e02234d451d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-400-normal-HVZWrfev-HVZWrfev.woff"
+  },
+  {
+    "target": "kanit-latin-900-normal-DeJbwkCX.woff",
+    "sha256": "aea42177d49cb230d7cbc1062864879a957b8be64a3a11da5e427d40b4528175",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-900-normal-DeJbwkCX-DeJbwkCX.woff"
+  },
+  {
+    "target": "kanit-latin-900-normal-dN0P3GyR.woff2",
+    "sha256": "f001e4c46c00f65965198ba7547aadd375aa6222feff177c57c943d3bf6794d3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-900-normal-dN0P3GyR-dN0P3GyR.woff2"
+  },
+  {
+    "target": "kanit-latin-ext-400-normal-B2xPf58u.woff2",
+    "sha256": "0bf36bd27ae03a64dfb971cf1adabadc6ebd73592fdf99a218f6b02d0f2f1663",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-ext-400-normal-B2xPf58u-B2xPf58u.woff2"
+  },
+  {
+    "target": "kanit-latin-ext-400-normal-CHvNKHHD.woff",
+    "sha256": "b43011277b5cefa2a5359bbf9ee7db1a2822a65cc12930b96aa842eed5f74e6a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-ext-400-normal-CHvNKHHD-CHvNKHHD.woff"
+  },
+  {
+    "target": "kanit-latin-ext-900-normal-BareYKWk.woff",
+    "sha256": "ea454668ee8da4ed38fac4b751fdad1fc00c0094bf04bec12b178d2f30652782",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-ext-900-normal-BareYKWk-BareYKWk.woff"
+  },
+  {
+    "target": "kanit-latin-ext-900-normal-CZp-acLf.woff2",
+    "sha256": "84f0d42c8e9682ce24d353dec707b1980e14b2b898a102daefa8eb3f1e9fd93a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-latin-ext-900-normal-CZp-acLf-CZp-acLf.woff2"
+  },
+  {
+    "target": "kanit-thai-400-normal-D2nliXKa.woff",
+    "sha256": "0d03c855d402c2bcbf0c92555353bee45d2868473058fa75f13071ff5c65c26e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-thai-400-normal-D2nliXKa-D2nliXKa.woff"
+  },
+  {
+    "target": "kanit-thai-400-normal-D80Pglro.woff2",
+    "sha256": "943218ba72a5e68e3fc58fb6dd43493edeb0c4a05167748b4ee503748a8d8e12",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-thai-400-normal-D80Pglro-D80Pglro.woff2"
+  },
+  {
+    "target": "kanit-thai-900-normal-B7Vqv30j.woff2",
+    "sha256": "dbba1d0492af4079ef818416120351cc325e8a92a852670acc33f1272b584845",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-thai-900-normal-B7Vqv30j-B7Vqv30j.woff2"
+  },
+  {
+    "target": "kanit-thai-900-normal-BtkFPhJ8.woff",
+    "sha256": "446bd7be273d350d787f41438f49bfa3b2dbcec1ed5a691c69a347cd8e3075d5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-thai-900-normal-BtkFPhJ8-BtkFPhJ8.woff"
+  },
+  {
+    "target": "kanit-vietnamese-400-normal-dow6Bnto.woff",
+    "sha256": "b2d7a0167716be62b7eaf45477943e06a437ccc25984e8b6b9f4beaee8d4c6fb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-vietnamese-400-normal-dow6Bnto-dow6Bnto.woff"
+  },
+  {
+    "target": "kanit-vietnamese-400-normal-DRI8YWyb.woff2",
+    "sha256": "facbea8e3fea22cdd965441368b61f15b1e486c5b28d533bce5bd2ce1a785cb8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-vietnamese-400-normal-DRI8YWyb-DRI8YWyb.woff2"
+  },
+  {
+    "target": "kanit-vietnamese-900-normal-DLHlf4mS.woff",
+    "sha256": "e23a91486bcd6793899de19adb0cd61f594a3771e9450cbcfd8a3ff91785ec75",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-vietnamese-900-normal-DLHlf4mS-DLHlf4mS.woff"
+  },
+  {
+    "target": "kanit-vietnamese-900-normal-DowLzG_E.woff2",
+    "sha256": "695f7c44c3f852591499b87f373705096131d80ddaaeaf6d5640922e9bf0a786",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kanit-vietnamese-900-normal-DowLzG_E-DowLzG_E.woff2"
+  },
+  {
+    "target": "kaushan-script-latin-400-normal-DtTcRpVb.woff2",
+    "sha256": "addcc80ddcc170ff8c97140ab37ac380ac4e6d0b8fd14e5d107b4cb87ffd778f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kaushan-script-latin-400-normal-DtTcRpVb-DtTcRpVb.woff2"
+  },
+  {
+    "target": "kaushan-script-latin-400-normal-DZZZR3n8.woff",
+    "sha256": "e260cf8ef0dc9c5b277ea8f600f909710f96ab641325e401460da205fdd92ae1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kaushan-script-latin-400-normal-DZZZR3n8-DZZZR3n8.woff"
+  },
+  {
+    "target": "kaushan-script-latin-ext-400-normal-CW-Pyyvv.woff2",
+    "sha256": "342d7c72ac64631f8df9687721b63473a77b8bc66481844fb95b67c7153f3613",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kaushan-script-latin-ext-400-normal-CW-Pyyvv-CW-Pyyvv.woff2"
+  },
+  {
+    "target": "kaushan-script-latin-ext-400-normal-Dmz6mG63.woff",
+    "sha256": "b0d30ce6878a566a714b96f450c452df23a6180891347f8a03bde44a09cdf87f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/kaushan-script-latin-ext-400-normal-Dmz6mG63-Dmz6mG63.woff"
+  },
+  {
+    "target": "lalezar-arabic-400-normal-C1u539R_.woff2",
+    "sha256": "222f4d74bcead1b44a0a6f55725f1c83cb1063b82fc627807403352f761d5b32",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-arabic-400-normal-C1u539R_-C1u539R_.woff2"
+  },
+  {
+    "target": "lalezar-arabic-400-normal-CTRXnTJD.woff",
+    "sha256": "9cc086b6ed2bea834e10b37e9068bdd0d0d30b1205a9bed89aa7d97301e2cb91",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-arabic-400-normal-CTRXnTJD-CTRXnTJD.woff"
+  },
+  {
+    "target": "lalezar-latin-400-normal-9Q9KJ0ga.woff2",
+    "sha256": "a67dd4f99cfe24f05ef19c19950fc448c79653f22aa79ff95c2ab779ed9a6a61",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-latin-400-normal-9Q9KJ0ga-9Q9KJ0ga.woff2"
+  },
+  {
+    "target": "lalezar-latin-400-normal-CWnWz253.woff",
+    "sha256": "9e25cf8527c41989555ed4ba02aa9f6e276debbdb44322aea8075b7b4f8367db",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-latin-400-normal-CWnWz253-CWnWz253.woff"
+  },
+  {
+    "target": "lalezar-latin-ext-400-normal-B3LL4kfh.woff",
+    "sha256": "1fc23d1b7b17fea69e75459d3e4656b58744f5f9c8b03163eeb98798925a0986",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-latin-ext-400-normal-B3LL4kfh-B3LL4kfh.woff"
+  },
+  {
+    "target": "lalezar-latin-ext-400-normal-CvUFnWG6.woff2",
+    "sha256": "1ecc12f9e68a31c2f0376b85c3ad02c3e66e2aa880fe9046905210c7a49cfee3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-latin-ext-400-normal-CvUFnWG6-CvUFnWG6.woff2"
+  },
+  {
+    "target": "lalezar-vietnamese-400-normal-DI_ExVn6.woff2",
+    "sha256": "6cd279ecafbfd895d51326b98a6e9c265b47ed145817a76f5241ae68fd9b9a76",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-vietnamese-400-normal-DI_ExVn6-DI_ExVn6.woff2"
+  },
+  {
+    "target": "lalezar-vietnamese-400-normal-YDoDpK9y.woff",
+    "sha256": "d1c07a7ccb7a51492d15001a5460eabeaf911aa7c836029c6c6e2a9cf8e90493",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lalezar-vietnamese-400-normal-YDoDpK9y-YDoDpK9y.woff"
+  },
+  {
+    "target": "lemonada-arabic-400-normal-CZyyVGAa.woff",
+    "sha256": "6cb72487f0ded09bfdd8fa19e7f99904795ebdf11f353d7aec5907552fdcc5af",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-arabic-400-normal-CZyyVGAa-CZyyVGAa.woff"
+  },
+  {
+    "target": "lemonada-arabic-400-normal-w7xoLTFn.woff2",
+    "sha256": "75b90e8257a111f85105f8a74f1eae894093d8bc5dae488b5242a5e5f0115c32",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-arabic-400-normal-w7xoLTFn-w7xoLTFn.woff2"
+  },
+  {
+    "target": "lemonada-arabic-700-normal-BLxDy-ee.woff2",
+    "sha256": "506a65d8c70f6b2ae3e620a254e84317c5ce809d2519cb941a19bb802162845d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-arabic-700-normal-BLxDy-ee-BLxDy-ee.woff2"
+  },
+  {
+    "target": "lemonada-arabic-700-normal-Cs264PDM.woff",
+    "sha256": "693c5f946a78ff2ca4457c4d4e8deee62ab67b90f5485eb6cfa6d41b8c045bcd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-arabic-700-normal-Cs264PDM-Cs264PDM.woff"
+  },
+  {
+    "target": "lemonada-latin-400-normal-Ca96xa3e.woff",
+    "sha256": "c7220f002c64f977779a05b8e8f5734971e8ff82f7a2f0e234a43fed83797eb7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-400-normal-Ca96xa3e-Ca96xa3e.woff"
+  },
+  {
+    "target": "lemonada-latin-400-normal-DUvPZbOV.woff2",
+    "sha256": "aa7873fc53f686462598e185697a3fa71fc1fb8fcec8de4806b5818cbbcbde1e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-400-normal-DUvPZbOV-DUvPZbOV.woff2"
+  },
+  {
+    "target": "lemonada-latin-700-normal-D-V-bhh0.woff",
+    "sha256": "97fe0d109f7d8758e0d68e0a0d8dfca94a0594fe17ea34635d7e347678cd14c9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-700-normal-D-V-bhh0-D-V-bhh0.woff"
+  },
+  {
+    "target": "lemonada-latin-700-normal-o81mPNau.woff2",
+    "sha256": "1c082f4467528d014f7f1d353c4be29c4364d4559c41817a1a3760ba8220a1ee",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-700-normal-o81mPNau-o81mPNau.woff2"
+  },
+  {
+    "target": "lemonada-latin-ext-400-normal-C7udAu2i.woff",
+    "sha256": "deb5c3c1e1660aed445557c364b69463744d5aa056d22370c4e9b8678688b1b8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-ext-400-normal-C7udAu2i-C7udAu2i.woff"
+  },
+  {
+    "target": "lemonada-latin-ext-400-normal-DwDGAkVj.woff2",
+    "sha256": "8987dabcb1c3849826b559a91905b477408667b003680e5a76a35a450edb73d7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-ext-400-normal-DwDGAkVj-DwDGAkVj.woff2"
+  },
+  {
+    "target": "lemonada-latin-ext-700-normal-5eQ_j4Y1.woff2",
+    "sha256": "b17240e6e8c267093c9155c7bfb1feda6510e4899eb07a72b0b70536f76b6638",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-ext-700-normal-5eQ_j4Y1-5eQ_j4Y1.woff2"
+  },
+  {
+    "target": "lemonada-latin-ext-700-normal-DMd8H9P8.woff",
+    "sha256": "03f055325673205922b2aa1a280e77d6f51205b7b3085953227870dc6dde38d7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-latin-ext-700-normal-DMd8H9P8-DMd8H9P8.woff"
+  },
+  {
+    "target": "lemonada-vietnamese-400-normal-BdAsZdR_.woff2",
+    "sha256": "8e3e1fff101dcee24c22fd26c05663881f4d4e0e035e50042a5598d922e22ca7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-vietnamese-400-normal-BdAsZdR_-BdAsZdR_.woff2"
+  },
+  {
+    "target": "lemonada-vietnamese-400-normal-dxgCwKVW.woff",
+    "sha256": "50294406cad702079f308b71b2851d8c1c33c46cc3e51801ccae80360fb6a701",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-vietnamese-400-normal-dxgCwKVW-dxgCwKVW.woff"
+  },
+  {
+    "target": "lemonada-vietnamese-700-normal-31Rv3sIN.woff2",
+    "sha256": "6690dd0bbbc660f0c96b84ea8c41314e42d4d6c25168f2543d2239c9c3b7fce7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-vietnamese-700-normal-31Rv3sIN-31Rv3sIN.woff2"
+  },
+  {
+    "target": "lemonada-vietnamese-700-normal-Bu0GjjFj.woff",
+    "sha256": "8d8620a95cf2b45fabf7f8f86fa503351eb40144eb8b1a58e27ca3231d5c2ef8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lemonada-vietnamese-700-normal-Bu0GjjFj-Bu0GjjFj.woff"
+  },
+  {
+    "target": "lilita-one-latin-400-normal-87r-Z-Re.woff2",
+    "sha256": "d2575d4fa3632580aafcbcdf6978b3b57e144b90cf5bd9c2c98194f28b869704",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lilita-one-latin-400-normal-87r-Z-Re-87r-Z-Re.woff2"
+  },
+  {
+    "target": "lilita-one-latin-400-normal-DXkechA3.woff",
+    "sha256": "029b74f2487e0daee58a161103173c0deec879d0b6375cc536c03cbaab46d11b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lilita-one-latin-400-normal-DXkechA3-DXkechA3.woff"
+  },
+  {
+    "target": "lobster-cyrillic-400-normal-C5aZhDRY.woff2",
+    "sha256": "6fc420c1b5d16f45cbb5e0c5c769ece54d5db4d4e59738d1bd6780b3d3bc2fae",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-cyrillic-400-normal-C5aZhDRY-C5aZhDRY.woff2"
+  },
+  {
+    "target": "lobster-cyrillic-400-normal-CUFgGW1y.woff",
+    "sha256": "6f1d2d1f0fddecea7806bfd3bebdbae758e46af3d315d13987bb9d713aefd671",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-cyrillic-400-normal-CUFgGW1y-CUFgGW1y.woff"
+  },
+  {
+    "target": "lobster-cyrillic-ext-400-normal-B-Rp4OXu.woff",
+    "sha256": "6a9d4ca6d07a0a7676f7654e68df1e973e184a658bbdee7adce8857e6408a74a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-cyrillic-ext-400-normal-B-Rp4OXu-B-Rp4OXu.woff"
+  },
+  {
+    "target": "lobster-cyrillic-ext-400-normal-C2niP8WY.woff2",
+    "sha256": "dae45c0b72d59dd7bc888243a4827cfa424f6f6a8b178804d15452f12bd30be2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-cyrillic-ext-400-normal-C2niP8WY-C2niP8WY.woff2"
+  },
+  {
+    "target": "lobster-latin-400-normal-BJtHEyLy.woff2",
+    "sha256": "997e7f6c4136b962cec732d922735900aaa874e3e19b7a8ddd277ada23605451",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-latin-400-normal-BJtHEyLy-BJtHEyLy.woff2"
+  },
+  {
+    "target": "lobster-latin-400-normal-BRKvPk3X.woff",
+    "sha256": "86ebd05479be12a51f273ddaa11b8f318387f0cd0fa28f2b6482112bb91b1fe8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-latin-400-normal-BRKvPk3X-BRKvPk3X.woff"
+  },
+  {
+    "target": "lobster-latin-ext-400-normal-DV2j-Y34.woff",
+    "sha256": "b83d450c6be087251d3362073b124c045feb85ef6eb3524c1eb4ee1bb70a5872",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-latin-ext-400-normal-DV2j-Y34-DV2j-Y34.woff"
+  },
+  {
+    "target": "lobster-latin-ext-400-normal-FkHn3947.woff2",
+    "sha256": "f471a24973faf5739c69962a64ca108322f7ea34f641d9ade813ed5e71374a2b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-latin-ext-400-normal-FkHn3947-FkHn3947.woff2"
+  },
+  {
+    "target": "lobster-vietnamese-400-normal-CvWS79a1.woff2",
+    "sha256": "c48b34d0c3653455b7305a97b87f82e6209ef43dd2ebcf32639b21d6eede1642",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-vietnamese-400-normal-CvWS79a1-CvWS79a1.woff2"
+  },
+  {
+    "target": "lobster-vietnamese-400-normal-Dl4SdoJQ.woff",
+    "sha256": "a4f8a7a575ce8d716bc18b35a2da146ff22b389f62f4c858d260a4f3e15cf2dc",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/lobster-vietnamese-400-normal-Dl4SdoJQ-Dl4SdoJQ.woff"
+  },
+  {
+    "target": "luckiest-guy-latin-400-normal-dJClyBWO.woff2",
+    "sha256": "3877b522181765adf66ba89bd68d288ecb9f2483b441baab3424646b0c7aaa0a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/luckiest-guy-latin-400-normal-dJClyBWO-dJClyBWO.woff2"
+  },
+  {
+    "target": "luckiest-guy-latin-400-normal-f5b8-b44.woff",
+    "sha256": "1eb91422a9bc502067c4e342ce945bb809cabd94fe68cb5ce0e1a75550b21a9d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/luckiest-guy-latin-400-normal-f5b8-b44-f5b8-b44.woff"
+  },
+  {
+    "target": "marhey-arabic-400-normal-DckrCfB6.woff",
+    "sha256": "d8f0de51b39e6701e83b7fc19cb24eeecf63f2c2962eb1ebc1eccd8b6b49fe65",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-arabic-400-normal-DckrCfB6-DckrCfB6.woff"
+  },
+  {
+    "target": "marhey-arabic-400-normal-HJfF_rdB.woff2",
+    "sha256": "242aa67c2afc68a67c33d78a970bdef8efbe50ef905f86b3562ef2edd4367309",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-arabic-400-normal-HJfF_rdB-HJfF_rdB.woff2"
+  },
+  {
+    "target": "marhey-arabic-700-normal-P-u78VqR.woff",
+    "sha256": "ea5c8b76325a3ea36404106c886c1a493cbc97ae74bac83bce79201fbc1561ef",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-arabic-700-normal-P-u78VqR-P-u78VqR.woff"
+  },
+  {
+    "target": "marhey-arabic-700-normal-VmOol5Ox.woff2",
+    "sha256": "4bfd783519a3e301c50595a1f207a1a8457592a3f27016b6fe33cdc1d2f963da",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-arabic-700-normal-VmOol5Ox-VmOol5Ox.woff2"
+  },
+  {
+    "target": "marhey-latin-400-normal-7Lr8VqIP.woff",
+    "sha256": "2cd27dcfae6947aecde89612748afc8a1e26e870c0c29a91b5aafb846c3d0b94",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-400-normal-7Lr8VqIP-7Lr8VqIP.woff"
+  },
+  {
+    "target": "marhey-latin-400-normal-Bhywxc1S.woff2",
+    "sha256": "4978185a2b00dd335978ebc7068c9525aaad66eb34bcce4bd3049bbfdbbe29e1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-400-normal-Bhywxc1S-Bhywxc1S.woff2"
+  },
+  {
+    "target": "marhey-latin-700-normal-BH4nuP2c.woff2",
+    "sha256": "433a954a301690046fd7f507653195677fe2684ac6f48916ddb1677eb13d372a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-700-normal-BH4nuP2c-BH4nuP2c.woff2"
+  },
+  {
+    "target": "marhey-latin-700-normal-BVFBrP2l.woff",
+    "sha256": "b09276ece95c5548943dc96f0e16a8dd85dc25056f3211f577a21556fe98c2ee",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-700-normal-BVFBrP2l-BVFBrP2l.woff"
+  },
+  {
+    "target": "marhey-latin-ext-400-normal-DbdGNsn-.woff2",
+    "sha256": "5ad8cbfdac5e303f291322d53a63aaf20a90d1c78e7e9c0917659798d2ad4002",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-ext-400-normal-DbdGNsn--DbdGNsn-.woff2"
+  },
+  {
+    "target": "marhey-latin-ext-400-normal-w1Q4jiAd.woff",
+    "sha256": "b88663adac75b9adb18f6c71432b9b4978d9b4b9e8de8488ad50d8be1b2d4664",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-ext-400-normal-w1Q4jiAd-w1Q4jiAd.woff"
+  },
+  {
+    "target": "marhey-latin-ext-700-normal-CcnyM7wU.woff",
+    "sha256": "f7a6d6cb7600fd93aa65a7c4ff01d3ee2061c6279aa84cc25d207a63b1074976",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-ext-700-normal-CcnyM7wU-CcnyM7wU.woff"
+  },
+  {
+    "target": "marhey-latin-ext-700-normal-DdBPDs_6.woff2",
+    "sha256": "8f44d7d56955f27a6b079a9d8b82f7965bcedc52c79ac77d8bb0bc00b39239db",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/marhey-latin-ext-700-normal-DdBPDs_6-DdBPDs_6.woff2"
+  },
+  {
+    "target": "monoton-latin-400-normal--Xn4BnFH.woff2",
+    "sha256": "54dd0ac1cf6c02e094ad114d3cc038baddc42e5d6ba1c0b74566cedaed765c4c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/monoton-latin-400-normal--Xn4BnFH--Xn4BnFH.woff2"
+  },
+  {
+    "target": "monoton-latin-400-normal-CgrPpToo.woff",
+    "sha256": "816fa23bab03f31414f3467cc2f64dfd7fbf744ad7eadd5815e65f1617dc9ae6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/monoton-latin-400-normal-CgrPpToo-CgrPpToo.woff"
+  },
+  {
+    "target": "monoton-latin-ext-400-normal-CgkMCLzF.woff2",
+    "sha256": "d6f53ac76febcc62e23552a2046c291fd6613b189de104c697ea110fd77a33a0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/monoton-latin-ext-400-normal-CgkMCLzF-CgkMCLzF.woff2"
+  },
+  {
+    "target": "monoton-latin-ext-400-normal-D9FcGIS5.woff",
+    "sha256": "3da7f7f059aee8418859717703a3551f27721956399d7a0a3959eb135c67bf03",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/monoton-latin-ext-400-normal-D9FcGIS5-D9FcGIS5.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-400-normal-95VoEncJ.woff",
+    "sha256": "432f824e114815a99304d0b49bc653305c91e31b65cc01c6f9981cc7e5be7fd4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-400-normal-95VoEncJ-95VoEncJ.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-400-normal-9OhHGxkQ.woff2",
+    "sha256": "3a86ec5d513def02afa9ea87e94e5961d9d88688ae807d4c3d5ff55639bfbb54",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-400-normal-9OhHGxkQ-9OhHGxkQ.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-700-normal-Blzg39qC.woff",
+    "sha256": "98a8d81b4163acb262706f21e44733bc3101667dd083ee697d9d69aa460a7389",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-700-normal-Blzg39qC-Blzg39qC.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-700-normal-BNhhQdQz.woff2",
+    "sha256": "abd67cc5105d1faaacf0e5095af39c02f7ca45a5314845538b092bc4959466b3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-700-normal-BNhhQdQz-BNhhQdQz.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-900-normal-nJ51SYsr.woff2",
+    "sha256": "0e4fa7b3c83697dd9a9e4223a3318abf84e55077c272510692c4e27d27748ebf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-900-normal-nJ51SYsr-nJ51SYsr.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-900-normal-WIKyzRVX.woff",
+    "sha256": "c908c2168eeb3c6e961b3b6626dce5d9684d55b7b191ac1c31d5f983c64834e9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-900-normal-WIKyzRVX-WIKyzRVX.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-400-normal-4z3sNOWE.woff",
+    "sha256": "c735c6be74c2259b116b06f885b7ae9a6d71d24a65b9ac3bf63237e760c79440",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-400-normal-4z3sNOWE-4z3sNOWE.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-400-normal-vOaqz9CW.woff2",
+    "sha256": "c0af559e9aa8710e12c440c3368d2578b9419a871789d5fd8ad9f13fbaeb726d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-400-normal-vOaqz9CW-vOaqz9CW.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-700-normal-BFjdwtlN.woff",
+    "sha256": "477d0a28ca58c8d30ba3d70043167f2b0c9e904c6b0e40dc92b6d032d31d2310",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-700-normal-BFjdwtlN-BFjdwtlN.woff"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-700-normal-x-aBxbRb.woff2",
+    "sha256": "ba7b02c3b42dbb1b64b82095c1b9adf08d6a9dc0564363d4d7250b98ae281379",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-700-normal-x-aBxbRb-x-aBxbRb.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-900-normal-Cmg6eycG.woff2",
+    "sha256": "80da67a86e41405f894dea8ca8646a50ef3456d56bf80f14539c1197cabae8be",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-900-normal-Cmg6eycG-Cmg6eycG.woff2"
+  },
+  {
+    "target": "montserrat-cyrillic-ext-900-normal-CTcm2eb_.woff",
+    "sha256": "e5d8c1f564e9767cdadaa79e6f9a32a8430020af8d001742ec665fca5dbc49e5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-cyrillic-ext-900-normal-CTcm2eb_-CTcm2eb_.woff"
+  },
+  {
+    "target": "montserrat-latin-400-normal-BfmCfwfZ.woff2",
+    "sha256": "4b5816bbfc52587979139951355fe4048da02ce60e40cef8e4a1efb6cd396281",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-400-normal-BfmCfwfZ-BfmCfwfZ.woff2"
+  },
+  {
+    "target": "montserrat-latin-400-normal-BhTl8mZv.woff",
+    "sha256": "295cd0035c91d63eef355e99387a5279bd3f50c391dda048729c856b8189614c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-400-normal-BhTl8mZv-BhTl8mZv.woff"
+  },
+  {
+    "target": "montserrat-latin-700-normal-Dkxlx_w4.woff2",
+    "sha256": "a60b1ba9daa11468bf1b846e8515e51b97023f341f2962a9623b9d8aaa7904ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-700-normal-Dkxlx_w4-Dkxlx_w4.woff2"
+  },
+  {
+    "target": "montserrat-latin-700-normal-o5q9xX7W.woff",
+    "sha256": "61c04ed094f6de63be6b153423608ed266e23ea935ba3d7f829f07244d29b3f6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-700-normal-o5q9xX7W-o5q9xX7W.woff"
+  },
+  {
+    "target": "montserrat-latin-900-normal-B8YluUfy.woff",
+    "sha256": "a16b07a2da18703ed241605823262e019a90a43239c4ed7a9b1fc3f8aaffc96f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-900-normal-B8YluUfy-B8YluUfy.woff"
+  },
+  {
+    "target": "montserrat-latin-900-normal-HIE66ZyV.woff2",
+    "sha256": "09d39f49d4cdbed981f59d7c21ce058f68777b7b25f6d60e2f07a0ad1d8b68ac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-900-normal-HIE66ZyV-HIE66ZyV.woff2"
+  },
+  {
+    "target": "montserrat-latin-ext-400-normal-DE2qOTV3.woff",
+    "sha256": "d3d8032c5bf25e4494c3d4eb2f9522270ebaf0c730ed0ac3fe397ee7fda3f094",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-400-normal-DE2qOTV3-DE2qOTV3.woff"
+  },
+  {
+    "target": "montserrat-latin-ext-400-normal-omNc5MGi.woff2",
+    "sha256": "ccedeb15229c7ab31bce59bcb5627e96de284749521d29bac517b947f3b0fcf6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-400-normal-omNc5MGi-omNc5MGi.woff2"
+  },
+  {
+    "target": "montserrat-latin-ext-700-normal-98nzzMf9.woff2",
+    "sha256": "d1acaf21dbcf20a10a1638489f511c1031a198e0a0c4031099b9c1791fc534ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-700-normal-98nzzMf9-98nzzMf9.woff2"
+  },
+  {
+    "target": "montserrat-latin-ext-700-normal-CF2bYQiV.woff",
+    "sha256": "f3faebdc3ee816c23bbf8e338a72634a62e2d6989f8faaa5e25d32d3d6f16381",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-700-normal-CF2bYQiV-CF2bYQiV.woff"
+  },
+  {
+    "target": "montserrat-latin-ext-900-normal-B2fljPr4.woff",
+    "sha256": "997d9f0439ac1e574c2e4eef5061fc7270d603ea5f391f547397796f3357754e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-900-normal-B2fljPr4-B2fljPr4.woff"
+  },
+  {
+    "target": "montserrat-latin-ext-900-normal-DexfrwAZ.woff2",
+    "sha256": "2b35edc953394551ae52431f2ded183a7c583d67f0fffbbc5e01fe7120812ffe",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-latin-ext-900-normal-DexfrwAZ-DexfrwAZ.woff2"
+  },
+  {
+    "target": "montserrat-vietnamese-400-normal-BWKK40rE.woff2",
+    "sha256": "907f82b61e3e199f9a85d2cc2cb64ff642b0ffafb586eae2a773e4543641a521",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-400-normal-BWKK40rE-BWKK40rE.woff2"
+  },
+  {
+    "target": "montserrat-vietnamese-400-normal-DoB8ClNE.woff",
+    "sha256": "ecd30f9a0a907b4894a5c6b5aea61fb005b62e92a4bbbd7e5501d8f6bcad403b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-400-normal-DoB8ClNE-DoB8ClNE.woff"
+  },
+  {
+    "target": "montserrat-vietnamese-700-normal-C_ub6cv3.woff",
+    "sha256": "3024334b584532a32d7e5d00b282f3d11375eeb2b8370c393619369c5eb16a35",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-700-normal-C_ub6cv3-C_ub6cv3.woff"
+  },
+  {
+    "target": "montserrat-vietnamese-700-normal-DKDLz5fg.woff2",
+    "sha256": "fd3b9c7b9720f57e76ac8bc732ecade1ea58cf2211b5635db20fc016bc15911d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-700-normal-DKDLz5fg-DKDLz5fg.woff2"
+  },
+  {
+    "target": "montserrat-vietnamese-900-normal-B9Uu00QP.woff",
+    "sha256": "10db9ceb036b82e72993e3d8dfa0c9462e9eb9c0d651d27217a199049c22830e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-900-normal-B9Uu00QP-B9Uu00QP.woff"
+  },
+  {
+    "target": "montserrat-vietnamese-900-normal-DaIz9oLq.woff2",
+    "sha256": "c30ff43158429014b117b4f681dc94d5e3d3216d877ca887893dede280950b28",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/montserrat-vietnamese-900-normal-DaIz9oLq-DaIz9oLq.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-arabic-400-normal-BvgpXdLf.woff2",
+    "sha256": "d287128ffedd6cab026665c63e580d6fa397fbc47286fa47edd446482cffc5e5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-arabic-400-normal-BvgpXdLf-BvgpXdLf.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-arabic-400-normal-PyVzz14P.woff",
+    "sha256": "6a5af74c0a834d362fbe6afa8dc36bd69443cf2f0f830a3cf2afeb8dcffb6321",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-arabic-400-normal-PyVzz14P-PyVzz14P.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-arabic-900-normal-566Awqmm.woff",
+    "sha256": "0305c74ddeab92f46558e26ca16a1e684be15f9bd57424e86877a876bd8f7b71",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-arabic-900-normal-566Awqmm-566Awqmm.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-arabic-900-normal-CYiJSE9M.woff2",
+    "sha256": "0ab79ff91a8caef89b9b2dd5a0e047faafd28178124a9de60324b50137107ba8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-arabic-900-normal-CYiJSE9M-CYiJSE9M.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-400-normal-9DDibutD.woff",
+    "sha256": "b7534b3ccecf602dde77611b4d639d5b78df8119283d4b4c78e8769c2238f512",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-400-normal-9DDibutD-9DDibutD.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-400-normal-BIMeMYep.woff2",
+    "sha256": "fc19e68a1020e106099eb6d53a5adcee74329043b42c755c0d1c0f78a96a21a1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-400-normal-BIMeMYep-BIMeMYep.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-900-normal-5ZgjRTeK.woff2",
+    "sha256": "357bd6f3225ef217a5827cc72eac85b72e749226f06f4abeec1241e4ef5cebe7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-900-normal-5ZgjRTeK-5ZgjRTeK.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-900-normal-Bnz41jkH.woff",
+    "sha256": "a44acb1d0f8bc3408ac3dde9b63f8a898bffd23862e8ec99d587de904c9a2af2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-900-normal-Bnz41jkH-Bnz41jkH.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-ext-400-normal-Bf0h9UEw.woff2",
+    "sha256": "a26cc4e694b96c020a78108454aa29003069d5af34b41e175e5aff34675e41dd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-ext-400-normal-Bf0h9UEw-Bf0h9UEw.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-ext-400-normal-dk0qCnZv.woff",
+    "sha256": "0ccbfc33cf82edaf8126ef4436184028497e8f8ae71b56ac0aeb9493a9f5ac01",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-ext-400-normal-dk0qCnZv-dk0qCnZv.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-ext-900-normal-KBVGlADx.woff",
+    "sha256": "5446f760ce4e21bb708636fb0ac5a8196c31f090c2dd08d3a52c2ac895b06840",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-ext-900-normal-KBVGlADx-KBVGlADx.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-latin-ext-900-normal-TBrKYGnk.woff2",
+    "sha256": "11ec0a078720569052307f991bc1fbb3b9ea1e43f9cd596f091fcf6035e68aac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-latin-ext-900-normal-TBrKYGnk-TBrKYGnk.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-math-400-normal-C58RzX6y.woff2",
+    "sha256": "1b5888967ad1360b5da102e86373dccb973fbde72e7e22b33179af913ff5ce73",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-math-400-normal-C58RzX6y-C58RzX6y.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-math-400-normal-COEL3rX1.woff",
+    "sha256": "0193e495d7df42062a1e4d87e4896962ac12645c64e71ac34e7f589e5f1365bb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-math-400-normal-COEL3rX1-COEL3rX1.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-math-900-normal-BSMvjbEj.woff",
+    "sha256": "562e9ac7b812f762ff39a14d2eb0a4dffa984c34badda530922ce982b5cfe366",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-math-900-normal-BSMvjbEj-BSMvjbEj.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-math-900-normal-D-6dSh2_.woff2",
+    "sha256": "34940e20a17583d871c3df6ba5b42ba48496c97c8a66a4a146b3f04060d06634",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-math-900-normal-D-6dSh2_-D-6dSh2_.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-symbols-400-normal-vs2Us--s.woff",
+    "sha256": "b83b6ca02f35f5e643791cfeedcdfc100e80a0379efbca4510064f15968e5e67",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-symbols-400-normal-vs2Us--s-vs2Us--s.woff"
+  },
+  {
+    "target": "noto-kufi-arabic-symbols-400-normal-XE42xKys.woff2",
+    "sha256": "866f8b67f8f75bad3cf26733d339702b64a01704e9c5d530877765a8d5b75155",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-symbols-400-normal-XE42xKys-XE42xKys.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-symbols-900-normal-BJm6NSDX.woff2",
+    "sha256": "4bc134e469d143e81189dc61595a80ed7d9988c6f2688a9c3fd5558d02d1cb64",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-symbols-900-normal-BJm6NSDX-BJm6NSDX.woff2"
+  },
+  {
+    "target": "noto-kufi-arabic-symbols-900-normal-B_Ht_fTC.woff",
+    "sha256": "948e7e6328eeb453bf04a6615e28e6e8c9791f5bb42b64afb40057981ae2ea29",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-kufi-arabic-symbols-900-normal-B_Ht_fTC-B_Ht_fTC.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-arabic-400-normal-1AoZhAAW.woff",
+    "sha256": "3f3d49ef3202e3fe1ce4501bb194b9480b937fe4375da826b816b1dab0650ce2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-arabic-400-normal-1AoZhAAW-1AoZhAAW.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-arabic-400-normal-U_i0HMfG.woff2",
+    "sha256": "9cc2d2e90f7b51904468558b4ed529de8a8206497c8edb5e33122bd077e0158c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-arabic-400-normal-U_i0HMfG-U_i0HMfG.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-arabic-700-normal-BdBAMxnO.woff2",
+    "sha256": "d2d8e6b155248d6706e2e9c6019e88d435873801efe3d5a3ed6f0ab69aa1511e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-arabic-700-normal-BdBAMxnO-BdBAMxnO.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-arabic-700-normal-fm10sHOa.woff",
+    "sha256": "a7e5b5c77c88d46f629547b5320392cce5b5a728337c53e90d80d831790fa0fd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-arabic-700-normal-fm10sHOa-fm10sHOa.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-400-normal-Dajb6q3W.woff2",
+    "sha256": "ec2056faaad2aef6250c32bd0295f9917f719769e4e6d070edcf101bf64a53bb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-400-normal-Dajb6q3W-Dajb6q3W.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-400-normal-pwOnwvFs.woff",
+    "sha256": "34ae2acae1c7a585a59f277232e4008736fc34ee1ed81f777f156dbf18f842fa",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-400-normal-pwOnwvFs-pwOnwvFs.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-700-normal-CG_vrPqD.woff2",
+    "sha256": "f493b218ed5b638e69addaa4c48821acf36271a37d6e0fa8374708ac4afee833",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-700-normal-CG_vrPqD-CG_vrPqD.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-700-normal-DP4-Rtre.woff",
+    "sha256": "8af903e9aacb62e266a1e56c5d09e5cde0e301d58eb30070ff7e4157924bd785",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-700-normal-DP4-Rtre-DP4-Rtre.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-ext-400-normal-BbeOg8Tq.woff2",
+    "sha256": "38bb7eedd5cd8d03638cbddfedb2962e04f7fed0b95f9860a5a2e9daf8f672e9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-ext-400-normal-BbeOg8Tq-BbeOg8Tq.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-ext-400-normal-Er5jWGmQ.woff",
+    "sha256": "7579b9e31c699ee589588f585ce4757fbd9e4e5898779a736895dc1dadda135e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-ext-400-normal-Er5jWGmQ-Er5jWGmQ.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-ext-700-normal-BdpHOyev.woff2",
+    "sha256": "c2344782390b7323e40f7329bbd62ccddd34010e5b36dc317bdec1ec6f2b7743",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-ext-700-normal-BdpHOyev-BdpHOyev.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-latin-ext-700-normal-kZwI4aZI.woff",
+    "sha256": "3786cd5780e4f5e431962c5b90533cc9a4294abd586fe56710ae9d70a7319b06",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-latin-ext-700-normal-kZwI4aZI-kZwI4aZI.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-math-400-normal-C570QcAC.woff",
+    "sha256": "756314468dcfa5a8b796ca28b636c57fbeeed2a8d6608a125d8b2737175ffa67",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-math-400-normal-C570QcAC-C570QcAC.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-math-400-normal-tNY49amj.woff2",
+    "sha256": "b078f908b026a677aa7a4b346a3458657e4dc99a59b9a6f3d7f2bdf4247235e7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-math-400-normal-tNY49amj-tNY49amj.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-math-700-normal-BP-LajJh.woff2",
+    "sha256": "fb1eff04a508404e9240b9e6969c4e774eabc6e095350527ff1582cded9e535b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-math-700-normal-BP-LajJh-BP-LajJh.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-math-700-normal-CDAZVDWY.woff",
+    "sha256": "5e26572865abce3470ad0c5b90ab0d9d2599327077990e6014a2d21e2ec720e5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-math-700-normal-CDAZVDWY-CDAZVDWY.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-symbols-400-normal-BoBMuTRv.woff2",
+    "sha256": "1d99fdf44976ff33b58178f72aae380c6453a35c34d5229f1a15d73e7547cb71",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-symbols-400-normal-BoBMuTRv-BoBMuTRv.woff2"
+  },
+  {
+    "target": "noto-naskh-arabic-symbols-400-normal-Dyan2v4O.woff",
+    "sha256": "5a5fd7bd4b31e679979834ea89da51613fcf4dbc6fd81fcb6f9f33921596b879",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-symbols-400-normal-Dyan2v4O-Dyan2v4O.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-symbols-700-normal-BzCgKmvF.woff",
+    "sha256": "20c0839b19c9f2745ff35b0a557babf00e4282de60f835ccc36cf804fdd04d4f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-symbols-700-normal-BzCgKmvF-BzCgKmvF.woff"
+  },
+  {
+    "target": "noto-naskh-arabic-symbols-700-normal-s-Hxeun5.woff2",
+    "sha256": "41547e8f2c4231a68bf52f97df51a4ce108a5f1efef001825813eb114b053e3b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/noto-naskh-arabic-symbols-700-normal-s-Hxeun5-s-Hxeun5.woff2"
+  },
+  {
+    "target": "orbitron-latin-400-normal-DBk4Dmer.woff",
+    "sha256": "ed24ba80492abd2432aad674ea939909e31f54953f73da029cc73fe20f8f8ae6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/orbitron-latin-400-normal-DBk4Dmer-DBk4Dmer.woff"
+  },
+  {
+    "target": "orbitron-latin-400-normal-U6xZUhur.woff2",
+    "sha256": "9320ca80be2f4275e7aaa009bc058b9ea46264d4f92b06f0b822c3405cf45841",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/orbitron-latin-400-normal-U6xZUhur-U6xZUhur.woff2"
+  },
+  {
+    "target": "orbitron-latin-900-normal-BbJatbhp.woff",
+    "sha256": "d85a2d2e0c8eb3badf419f27b29e8ac8517d84999bcecd609774a421de26b938",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/orbitron-latin-900-normal-BbJatbhp-BbJatbhp.woff"
+  },
+  {
+    "target": "orbitron-latin-900-normal-DrIi7unX.woff2",
+    "sha256": "ce87e6a1b1955bbc7b1d2d1c30fb5b53af5e34edb5b93a33e28068054892ef74",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/orbitron-latin-900-normal-DrIi7unX-DrIi7unX.woff2"
+  },
+  {
+    "target": "oswald-cyrillic-400-normal-BddeLCf0.woff",
+    "sha256": "25b1b923331100f4904b1064e89f7c1cf52e221e116606be2b50f0d3f251e4f9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-400-normal-BddeLCf0-BddeLCf0.woff"
+  },
+  {
+    "target": "oswald-cyrillic-400-normal-CLBBZnv7.woff2",
+    "sha256": "4ce5a0d95758d9c17282264426c1f0118a1e987b3f7c2e495f594db79f8dbca6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-400-normal-CLBBZnv7-CLBBZnv7.woff2"
+  },
+  {
+    "target": "oswald-cyrillic-700-normal-BPLbXgpZ.woff2",
+    "sha256": "5c8f202d4a7e30d4345ec3b768e8b5076933d3c8abcac956b3fa6c6ee4b994bf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-700-normal-BPLbXgpZ-BPLbXgpZ.woff2"
+  },
+  {
+    "target": "oswald-cyrillic-700-normal-Dfq9-WDU.woff",
+    "sha256": "8df476eb33c3812cef7159fbb199df92bf731ef4c30b4b9f380cce5496340781",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-700-normal-Dfq9-WDU-Dfq9-WDU.woff"
+  },
+  {
+    "target": "oswald-cyrillic-ext-400-normal-Bc5bs8v8.woff2",
+    "sha256": "ec0a5bcd7ee722f7510665eb038a3a75580fcf4b858660e789b5868907979ff6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-ext-400-normal-Bc5bs8v8-Bc5bs8v8.woff2"
+  },
+  {
+    "target": "oswald-cyrillic-ext-400-normal-FTXT4h3D.woff",
+    "sha256": "e7c0f6bf3fcffb04c8f8d649c60ec0487939fe5e751bb8fa1e072c93f42c7d5d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-ext-400-normal-FTXT4h3D-FTXT4h3D.woff"
+  },
+  {
+    "target": "oswald-cyrillic-ext-700-normal-DDJ6pzTt.woff",
+    "sha256": "cb520ffc7033d0a195fbf56138a7fe34e88fe832500f9bb30f13af20296a5ac5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-ext-700-normal-DDJ6pzTt-DDJ6pzTt.woff"
+  },
+  {
+    "target": "oswald-cyrillic-ext-700-normal-DmydrG3-.woff2",
+    "sha256": "b5dc1709839c54709f1c7dcebedfa4b3e7de112c7ead75dc1a4b9d00c38b852c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-cyrillic-ext-700-normal-DmydrG3--DmydrG3-.woff2"
+  },
+  {
+    "target": "oswald-latin-400-normal-CBuJXccw.woff",
+    "sha256": "dc14c2222b367bf8e11b975b3e2ed428a801121c6c5eac6da42d8c6818ad4981",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-400-normal-CBuJXccw-CBuJXccw.woff"
+  },
+  {
+    "target": "oswald-latin-400-normal-CGTolig5.woff2",
+    "sha256": "24df88e7e15c4b0b11eccc139235e04384513c803b5221485375b7acee755bac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-400-normal-CGTolig5-CGTolig5.woff2"
+  },
+  {
+    "target": "oswald-latin-700-normal-D0t3JG0g.woff2",
+    "sha256": "6ecd2a103a7260474c3239da5f32a2f7cb999765d9ab12161f3e4abe3906316f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-700-normal-D0t3JG0g-D0t3JG0g.woff2"
+  },
+  {
+    "target": "oswald-latin-700-normal-t-ui8eSZ.woff",
+    "sha256": "620db7146b6e8d11c51265df132d53a51f1e2dbc9dfde3cd2f114327277f4cbf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-700-normal-t-ui8eSZ-t-ui8eSZ.woff"
+  },
+  {
+    "target": "oswald-latin-ext-400-normal-Bi-igYEf.woff2",
+    "sha256": "eabceec41a192b62aeb4b4db724a8fa28c667bb2284e45873827bbbe610ad053",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-ext-400-normal-Bi-igYEf-Bi-igYEf.woff2"
+  },
+  {
+    "target": "oswald-latin-ext-400-normal-C_p8cvLm.woff",
+    "sha256": "85910403591dcc4b559987cd445b51f097b3ef8c63b74eaf65061f14576eca0f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-ext-400-normal-C_p8cvLm-C_p8cvLm.woff"
+  },
+  {
+    "target": "oswald-latin-ext-700-normal-aaQe-5JP.woff2",
+    "sha256": "91358c51e5449cd5dc8d9b30abbc88596844fbcadc7e51aff6f3b120e8eab86d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-ext-700-normal-aaQe-5JP-aaQe-5JP.woff2"
+  },
+  {
+    "target": "oswald-latin-ext-700-normal-CBzjBxt7.woff",
+    "sha256": "f5f5d89aaf897cb5f21564f7ae1214d6d5bc7d8cfcc22f89a53f714a8be44e81",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-latin-ext-700-normal-CBzjBxt7-CBzjBxt7.woff"
+  },
+  {
+    "target": "oswald-vietnamese-400-normal-BH-tGbkE.woff",
+    "sha256": "37ef0713407426cdf0a539b03151c555da4d0f2433e36cce80e15fff21b990dc",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-vietnamese-400-normal-BH-tGbkE-BH-tGbkE.woff"
+  },
+  {
+    "target": "oswald-vietnamese-700-normal-B7GizNhf.woff2",
+    "sha256": "5935a5e43f95e4e1f555001bc319f75ebcfc2d9569463610b131850637737ecd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-vietnamese-700-normal-B7GizNhf-B7GizNhf.woff2"
+  },
+  {
+    "target": "oswald-vietnamese-700-normal-C3myoyaO.woff",
+    "sha256": "9b45a90b876a28ec84464562e943f55362cdeb4c61d75ffea05da0e2f05cc907",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/oswald-vietnamese-700-normal-C3myoyaO-C3myoyaO.woff"
+  },
+  {
+    "target": "pacifico-cyrillic-400-normal-CJf0Jxar.woff2",
+    "sha256": "0070e6e2eb8fa878ee38c2dfef0ae55582dd09a621176be653567ed309919eda",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-cyrillic-400-normal-CJf0Jxar-CJf0Jxar.woff2"
+  },
+  {
+    "target": "pacifico-cyrillic-400-normal-Cwxi8p7Q.woff",
+    "sha256": "a07b6fbff58f8d0669e07c780b77288c1dd4c65ad5bbad0fa34f4e0b06b7240b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-cyrillic-400-normal-Cwxi8p7Q-Cwxi8p7Q.woff"
+  },
+  {
+    "target": "pacifico-cyrillic-ext-400-normal-CTHQa_n4.woff2",
+    "sha256": "68e642b04654180012cabf5f641c85b7cafa675b0effb794a6934c1ba8a802ab",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-cyrillic-ext-400-normal-CTHQa_n4-CTHQa_n4.woff2"
+  },
+  {
+    "target": "pacifico-cyrillic-ext-400-normal-DvXMQEvV.woff",
+    "sha256": "b6faea8a9dffc72277258d88d4a84d6b502fab27c1fa18137ad3565f6274162e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-cyrillic-ext-400-normal-DvXMQEvV-DvXMQEvV.woff"
+  },
+  {
+    "target": "pacifico-latin-400-normal-4dwv_g8l.woff2",
+    "sha256": "50488656aeea003d0042da0979cd15675c0bc1c028a21dddfafd7656d54c709e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-latin-400-normal-4dwv_g8l-4dwv_g8l.woff2"
+  },
+  {
+    "target": "pacifico-latin-400-normal-CKlM6VMs.woff",
+    "sha256": "b14e4b1ff9619a17d7f045dbacbf20f2f841b28a1fe3ddd636e1b873a093662c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-latin-400-normal-CKlM6VMs-CKlM6VMs.woff"
+  },
+  {
+    "target": "pacifico-latin-ext-400-normal-BYOggDsp.woff2",
+    "sha256": "3b01c2a1c6d8990d8bd9a1ee4ae335272bd3bbc5800ba395763e302c8308be72",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-latin-ext-400-normal-BYOggDsp-BYOggDsp.woff2"
+  },
+  {
+    "target": "pacifico-latin-ext-400-normal-drPFWrrg.woff",
+    "sha256": "4e416b0c0e54036394a1a8698654bac7adf503310106dc0ed4fecfc803aff844",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-latin-ext-400-normal-drPFWrrg-drPFWrrg.woff"
+  },
+  {
+    "target": "pacifico-vietnamese-400-normal-Dfx27qSm.woff",
+    "sha256": "f127812e99b6f29cbf648649579461fe942f6027b48e7a60f6c06d1ea5b916b5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-vietnamese-400-normal-Dfx27qSm-Dfx27qSm.woff"
+  },
+  {
+    "target": "pacifico-vietnamese-400-normal-DNbEHGlI.woff2",
+    "sha256": "4e0ecdfb0464e00f71f034f6580ff57bfdd0c982dd8eb404670fe238d492ba9c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/pacifico-vietnamese-400-normal-DNbEHGlI-DNbEHGlI.woff2"
+  },
+  {
+    "target": "permanent-marker-latin-400-normal-BF23djCy.woff2",
+    "sha256": "4884fec2c73aa52a2461073c1b87d1ceb80f400520391b43f97ca7d3c39eeb24",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/permanent-marker-latin-400-normal-BF23djCy-BF23djCy.woff2"
+  },
+  {
+    "target": "permanent-marker-latin-400-normal-BnZj5c41.woff",
+    "sha256": "ab8ac2bb72d48e089e37d8eefbacdfe2d74ccd48ae786d952fce9874837d2b2b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/permanent-marker-latin-400-normal-BnZj5c41-BnZj5c41.woff"
+  },
+  {
+    "target": "playfair-display-cyrillic-400-normal-Bw4gXCin.woff2",
+    "sha256": "ff2caa84300ed0eafc98de15d1865f4897abfcaf33c88967e7c033996e6e6fa8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-400-normal-Bw4gXCin-Bw4gXCin.woff2"
+  },
+  {
+    "target": "playfair-display-cyrillic-400-normal-DIDQ5qyx.woff",
+    "sha256": "6ac9c2ec096ef7f596753625567a0d27f89d7f9e21b2ce82448695978b1059a6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-400-normal-DIDQ5qyx-DIDQ5qyx.woff"
+  },
+  {
+    "target": "playfair-display-cyrillic-700-normal-B28oB410.woff",
+    "sha256": "0a3e917496672f81f35b883e201a13f0afb4a90ce151efc614369bd855d4d4ce",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-700-normal-B28oB410-B28oB410.woff"
+  },
+  {
+    "target": "playfair-display-cyrillic-700-normal-_YsDviUp.woff2",
+    "sha256": "6709885a73cf027c189e39ba85a1de37a74e447454819d97e0902a898c598d18",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-700-normal-_YsDviUp-_YsDviUp.woff2"
+  },
+  {
+    "target": "playfair-display-cyrillic-900-normal-D-AFGreE.woff2",
+    "sha256": "3bdd71e31508c8d8c6e6a9e9869eadd0dd8257c22a3b3e06e9d1094ad67e69ff",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-900-normal-D-AFGreE-D-AFGreE.woff2"
+  },
+  {
+    "target": "playfair-display-cyrillic-900-normal-Dsw_RgmH.woff",
+    "sha256": "eb1ec5cfc26c4eb52031fe44d7fe30edea2423cc48a27a3a813e2b6a445b0839",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-cyrillic-900-normal-Dsw_RgmH-Dsw_RgmH.woff"
+  },
+  {
+    "target": "playfair-display-latin-400-normal-B74d1IHM.woff2",
+    "sha256": "51c8eae79bf05bbcc1811da8cb56ff69d87d40bafdce8282fea8a43259b4afcb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-400-normal-B74d1IHM-B74d1IHM.woff2"
+  },
+  {
+    "target": "playfair-display-latin-400-normal-DC9_0-8q.woff",
+    "sha256": "9bafdf1787a91e75fb9826b425c345933b506f72b16f3d7cba210aec9c4d6cd6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-400-normal-DC9_0-8q-DC9_0-8q.woff"
+  },
+  {
+    "target": "playfair-display-latin-700-normal-CtHl6EpB.woff2",
+    "sha256": "1b84e1dfe5a2e44e2252547b665a68b2c6d2b9108e06a4937c3afb5f3090ba9a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-700-normal-CtHl6EpB-CtHl6EpB.woff2"
+  },
+  {
+    "target": "playfair-display-latin-700-normal-De4fKUK-.woff",
+    "sha256": "1396df205a476c99e815cb699c4de0db2751de59572f53895c79f94bedf8134d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-700-normal-De4fKUK--De4fKUK-.woff"
+  },
+  {
+    "target": "playfair-display-latin-900-normal-GuHKTh__.woff",
+    "sha256": "d0692de341387a5759fa8ee8c582669fae79fd8c0407a6aa7cb87505ef4dd586",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-900-normal-GuHKTh__-GuHKTh__.woff"
+  },
+  {
+    "target": "playfair-display-latin-900-normal-H1FH9KVz.woff2",
+    "sha256": "10795faaa4bd86f12f542b9451ed24b2948f7a4117328adcd068fcd8190f48b4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-900-normal-H1FH9KVz-H1FH9KVz.woff2"
+  },
+  {
+    "target": "playfair-display-latin-ext-400-normal-BpHmUUWd.woff",
+    "sha256": "9e2448a342be7b731e4cebe0c735803b01878b49b8244dc233c370bf3d35f93b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-400-normal-BpHmUUWd-BpHmUUWd.woff"
+  },
+  {
+    "target": "playfair-display-latin-ext-400-normal-CDP9IHBB.woff2",
+    "sha256": "aa02e16620f4ec43893c5a54c91a6b1b87d42fa5110022a312cf5b91690d657b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-400-normal-CDP9IHBB-CDP9IHBB.woff2"
+  },
+  {
+    "target": "playfair-display-latin-ext-700-normal-9ryajgun.woff",
+    "sha256": "30f5570ecf7d298b1602ec4d67c49e0453f90a207738899a9c8fb9ba262d970d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-700-normal-9ryajgun-9ryajgun.woff"
+  },
+  {
+    "target": "playfair-display-latin-ext-700-normal-DfIbajr-.woff2",
+    "sha256": "39406b80fa4d6827d3b8dc875251e8d385e95bc12766f7b1cda820224cce684e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-700-normal-DfIbajr--DfIbajr-.woff2"
+  },
+  {
+    "target": "playfair-display-latin-ext-900-normal-Ch3xp4pa.woff2",
+    "sha256": "dccdf45b828277d66053d4f9b327e5ed6121cd9bbafd634540a849d01ea63dae",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-900-normal-Ch3xp4pa-Ch3xp4pa.woff2"
+  },
+  {
+    "target": "playfair-display-latin-ext-900-normal-DfTln-3o.woff",
+    "sha256": "d38120c65ca33b0b6d1426d56f2e957700ae68a070a6030fddb05a0c023f6a90",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-latin-ext-900-normal-DfTln-3o-DfTln-3o.woff"
+  },
+  {
+    "target": "playfair-display-vietnamese-400-normal-0Xrw1F2p.woff",
+    "sha256": "30d325615e22ba17c2b800bcb2cd74b6913c898ca81ae94463b96ea2967afe6c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-400-normal-0Xrw1F2p-0Xrw1F2p.woff"
+  },
+  {
+    "target": "playfair-display-vietnamese-400-normal-DP5NnYLI.woff2",
+    "sha256": "af724838ce19557045c33e31942c7e274ac7cb640a87aa302b7ec7c844cd13f2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-400-normal-DP5NnYLI-DP5NnYLI.woff2"
+  },
+  {
+    "target": "playfair-display-vietnamese-700-normal-BpZ9368L.woff",
+    "sha256": "3007336ec78816af9046846d8a22af21fc94bdb5549244fcb68e899bcb6cba72",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-700-normal-BpZ9368L-BpZ9368L.woff"
+  },
+  {
+    "target": "playfair-display-vietnamese-700-normal-l9o9Xvfd.woff2",
+    "sha256": "4b2fc9070f802f7efccfc3fc80a722f55555a160bcdf51975d0e24bfdde7cfd6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-700-normal-l9o9Xvfd-l9o9Xvfd.woff2"
+  },
+  {
+    "target": "playfair-display-vietnamese-900-normal-DKD4XhfM.woff2",
+    "sha256": "908b3a020d0e4cc293f23dae763621d26a1e2dbb81912493d6394b1f096f83bf",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-900-normal-DKD4XhfM-DKD4XhfM.woff2"
+  },
+  {
+    "target": "playfair-display-vietnamese-900-normal-i9i3QOXE.woff",
+    "sha256": "d4f7546752b8b6e23eda8a4b1e2dbcbab1bb576bf60191a4d75f61f729003823",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/playfair-display-vietnamese-900-normal-i9i3QOXE-i9i3QOXE.woff"
+  },
+  {
+    "target": "poppins-latin-400-normal-BOb3E3N0.woff",
+    "sha256": "6076b418803564833cde2aece96c51b29927ab0a98dfbe727774d1a6c6e6c445",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-400-normal-BOb3E3N0-BOb3E3N0.woff"
+  },
+  {
+    "target": "poppins-latin-400-normal-cpxAROuN.woff2",
+    "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-400-normal-cpxAROuN-cpxAROuN.woff2"
+  },
+  {
+    "target": "poppins-latin-700-normal-BVuQR_eA.woff",
+    "sha256": "927ba66258ea405f06205be694080f1126d186633c3c69cb839cfd0cfc5ee8ff",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-700-normal-BVuQR_eA-BVuQR_eA.woff"
+  },
+  {
+    "target": "poppins-latin-700-normal-Qrb0O0WB.woff2",
+    "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-700-normal-Qrb0O0WB-Qrb0O0WB.woff2"
+  },
+  {
+    "target": "poppins-latin-900-normal-BmL1zqjw.woff2",
+    "sha256": "17ea10196a490a8d3b8da162c7d4af9c301c5229f70af90dad6fa33eb951d83f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-900-normal-BmL1zqjw-BmL1zqjw.woff2"
+  },
+  {
+    "target": "poppins-latin-900-normal-By5LX1Cr.woff",
+    "sha256": "c2b038463ba2b365c31b25e060a395c494f85bee0bce5b6dc87a8abc08489fa9",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-900-normal-By5LX1Cr-By5LX1Cr.woff"
+  },
+  {
+    "target": "poppins-latin-ext-400-normal-Ce_uWq1Z.woff",
+    "sha256": "44ce546c4f727db0a3cabfad48f16143422caf9ee5ee1b9c35d24eba7bbbcdeb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-400-normal-Ce_uWq1Z-Ce_uWq1Z.woff"
+  },
+  {
+    "target": "poppins-latin-ext-400-normal-CIpeJEZw.woff2",
+    "sha256": "a526dac26fcc645d428764b07fd6ae2ad3399129b75c22c8e149278157291189",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-400-normal-CIpeJEZw-CIpeJEZw.woff2"
+  },
+  {
+    "target": "poppins-latin-ext-700-normal-CE2WFKmF.woff",
+    "sha256": "b4e998bb1ac8c47aeb428fc1621f2af24444454b552056cf1fb53b777822c287",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-700-normal-CE2WFKmF-CE2WFKmF.woff"
+  },
+  {
+    "target": "poppins-latin-ext-700-normal-DDaViAzG.woff2",
+    "sha256": "3d52320b7513a9e20df42e02b61709b91a5c2c2a25708225c664eb4639f3b0fd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-700-normal-DDaViAzG-DDaViAzG.woff2"
+  },
+  {
+    "target": "poppins-latin-ext-900-normal-Bz6n_4o4.woff2",
+    "sha256": "94f706a38ecb139fa32732b2462bb69e7c9af4745fe3a23a6196fc5657076d11",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-900-normal-Bz6n_4o4-Bz6n_4o4.woff2"
+  },
+  {
+    "target": "poppins-latin-ext-900-normal-CdmgbwZ2.woff",
+    "sha256": "094b43adfbc95c18da57c703d8b889adf1efe0cdfa8e1a3ad4d3c06567587a36",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/poppins-latin-ext-900-normal-CdmgbwZ2-CdmgbwZ2.woff"
+  },
+  {
+    "target": "press-start-2p-cyrillic-400-normal-oElOGqNf.woff2",
+    "sha256": "b811ef5b9f7a21c7de0ee11378cb5e056930143eb3de9e7823664179a89933e3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-cyrillic-400-normal-oElOGqNf-oElOGqNf.woff2"
+  },
+  {
+    "target": "press-start-2p-cyrillic-ext-400-normal-COIQET2s.woff2",
+    "sha256": "820a0a7437d2a17ad6213a5d36a2f26d2857aa9ff090c758c2e25c4084842816",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-cyrillic-ext-400-normal-COIQET2s-COIQET2s.woff2"
+  },
+  {
+    "target": "press-start-2p-greek-400-normal-DUIT0YPZ.woff2",
+    "sha256": "85ae84cb9f8d6e4c4274545527ef25ef83ac7c8b8de2df9d7f1da5a7087c8a76",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-greek-400-normal-DUIT0YPZ-DUIT0YPZ.woff2"
+  },
+  {
+    "target": "press-start-2p-latin-400-normal-BKfmdmKK.woff",
+    "sha256": "58e2a9e545690f313b14155f09f42045cebd3ade92ba9946ee05c992e52c016b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-latin-400-normal-BKfmdmKK-BKfmdmKK.woff"
+  },
+  {
+    "target": "press-start-2p-latin-400-normal-xj9lRvVs.woff2",
+    "sha256": "5bd44fee71c38c481d5b546bf29a65b6a6e69dd4ab89acd8de2d49baeebb8317",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-latin-400-normal-xj9lRvVs-xj9lRvVs.woff2"
+  },
+  {
+    "target": "press-start-2p-latin-ext-400-normal-B18ub5-k.woff",
+    "sha256": "2216bbdc46b1af6786f2829899d8bdca1e2a16f65d39a32c13251a022ec8cb18",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-latin-ext-400-normal-B18ub5-k-B18ub5-k.woff"
+  },
+  {
+    "target": "press-start-2p-latin-ext-400-normal-DDIa4im3.woff2",
+    "sha256": "ed1da7df75c5f9d97502d5318b408f4bb1edb6366aeba395878e827290019477",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/press-start-2p-latin-ext-400-normal-DDIa4im3-DDIa4im3.woff2"
+  },
+  {
+    "target": "rakkas-arabic-400-normal-C5nnCKkV.woff",
+    "sha256": "0f6a1713b9b76946fedcd9d72682ce7c6188418d6e8dd03c6f28da6669039900",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-arabic-400-normal-C5nnCKkV-C5nnCKkV.woff"
+  },
+  {
+    "target": "rakkas-arabic-400-normal-DyQT8nLG.woff2",
+    "sha256": "354251f75eda18091a804223dfbff08dd349988e2f1254d65580538a9703b873",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-arabic-400-normal-DyQT8nLG-DyQT8nLG.woff2"
+  },
+  {
+    "target": "rakkas-latin-400-normal-CMAisdpZ.woff2",
+    "sha256": "d86046d160b738cdfd5e1c52a69cd636f8b29e1c14f16342db836437cde3347b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-latin-400-normal-CMAisdpZ-CMAisdpZ.woff2"
+  },
+  {
+    "target": "rakkas-latin-400-normal-Csl54tvw.woff",
+    "sha256": "688b6c5f7282bbacd46423ab38114483d0a83c8d2f962c6eef5fbcb8452b9962",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-latin-400-normal-Csl54tvw-Csl54tvw.woff"
+  },
+  {
+    "target": "rakkas-latin-ext-400-normal-BNHKPiJN.woff2",
+    "sha256": "f59ef43e1ec040678bcf5680348d6b25e9b214c64e8990877b1418ce57fddc2b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-latin-ext-400-normal-BNHKPiJN-BNHKPiJN.woff2"
+  },
+  {
+    "target": "rakkas-latin-ext-400-normal-OiQAavae.woff",
+    "sha256": "34ed95635ccddb8e8546117dbac6cef25afa94866211f5a134b08f760725111c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rakkas-latin-ext-400-normal-OiQAavae-OiQAavae.woff"
+  },
+  {
+    "target": "readex-pro-arabic-400-normal-BzB5iZVu.woff2",
+    "sha256": "2c23706a72ee0b7d4624679dbfb0dde263638c307e2a1a5280b0bfcb985ac691",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-arabic-400-normal-BzB5iZVu-BzB5iZVu.woff2"
+  },
+  {
+    "target": "readex-pro-arabic-400-normal-CRluTl2A.woff",
+    "sha256": "21e6050a42a46245a2e6c2f011aeef6bbd0294265e056dcf31032df1e82f4112",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-arabic-400-normal-CRluTl2A-CRluTl2A.woff"
+  },
+  {
+    "target": "readex-pro-arabic-700-normal-CrhlwrkQ.woff",
+    "sha256": "6cc783ebf599c6c6dbf18b1aee19406f9b342af4e9326a8077047c44ec33c922",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-arabic-700-normal-CrhlwrkQ-CrhlwrkQ.woff"
+  },
+  {
+    "target": "readex-pro-arabic-700-normal-EXBdNfUG.woff2",
+    "sha256": "eb35ca966ffdecae54bfa1216bc4b0611e2939e66cb551924d24d9747e0d7283",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-arabic-700-normal-EXBdNfUG-EXBdNfUG.woff2"
+  },
+  {
+    "target": "readex-pro-latin-400-normal-BZtYQVaG.woff2",
+    "sha256": "e846a3aa9fd67bbc09e2ecef4e3f74577fae05053815636a21eb77d06533f062",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-400-normal-BZtYQVaG-BZtYQVaG.woff2"
+  },
+  {
+    "target": "readex-pro-latin-400-normal-SP_jEUAw.woff",
+    "sha256": "a41610dc97ed8ed887ba741f1dab0aa84d8e4b0f1aef485106c6684a81c00c55",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-400-normal-SP_jEUAw-SP_jEUAw.woff"
+  },
+  {
+    "target": "readex-pro-latin-700-normal-L_HvUYJT.woff",
+    "sha256": "f1822a8b23db5e83d479d5c4b2c0d67ebac8e3ea1c15a2d1acf03f6a8ed9fb5a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-700-normal-L_HvUYJT-L_HvUYJT.woff"
+  },
+  {
+    "target": "readex-pro-latin-700-normal-oqSerPEB.woff2",
+    "sha256": "35fe80e4cad469d60ed5b63485556b2719143e09cfdecc1f247f5fb2215c336f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-700-normal-oqSerPEB-oqSerPEB.woff2"
+  },
+  {
+    "target": "readex-pro-latin-ext-400-normal-CDeDBhe3.woff2",
+    "sha256": "0ffdd020a3c9891fbba819937275f1f02e80635b326238b8b7f2ce0f015555ab",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-ext-400-normal-CDeDBhe3-CDeDBhe3.woff2"
+  },
+  {
+    "target": "readex-pro-latin-ext-400-normal-DzeKRH4q.woff",
+    "sha256": "7fa4cdc495075198d0882a71bd56abf4e271288568a1d1e78cf8463c7fe0fe66",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-ext-400-normal-DzeKRH4q-DzeKRH4q.woff"
+  },
+  {
+    "target": "readex-pro-latin-ext-700-normal-Bpf-iva7.woff2",
+    "sha256": "eedef8535ae987b9de7d3ba6f8c9f50af4036f19d21cbffe04719c1538f8d418",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-ext-700-normal-Bpf-iva7-Bpf-iva7.woff2"
+  },
+  {
+    "target": "readex-pro-latin-ext-700-normal-C1QSodUR.woff",
+    "sha256": "79e8bb56409e8d99403efdae820f87c4ecfcea0d46cf7409cfcd4187c7b16b41",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-latin-ext-700-normal-C1QSodUR-C1QSodUR.woff"
+  },
+  {
+    "target": "readex-pro-vietnamese-400-normal-DAQS1QRE.woff2",
+    "sha256": "c9748afe638b594f6391151ca7940ec2656ce109a5104d1da74da0ecedc43de8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-vietnamese-400-normal-DAQS1QRE-DAQS1QRE.woff2"
+  },
+  {
+    "target": "readex-pro-vietnamese-400-normal-DRTbt2AX.woff",
+    "sha256": "a4f3dd2d0d2159566ff29038b1a7edb5ada56cb2632092f7c4624c6802f8ebf7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-vietnamese-400-normal-DRTbt2AX-DRTbt2AX.woff"
+  },
+  {
+    "target": "readex-pro-vietnamese-700-normal-BOdn1JB1.woff2",
+    "sha256": "a3ad109ecb6a93eecb6c74dc416ed1d6b7eec620105433ec3fac5128fe66a46c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-vietnamese-700-normal-BOdn1JB1-BOdn1JB1.woff2"
+  },
+  {
+    "target": "readex-pro-vietnamese-700-normal-DWiQMDrn.woff",
+    "sha256": "993a2026aea67bd3d2db6908e287ab5b3cc9f7fd4e1771171ec12df4ed25bb13",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/readex-pro-vietnamese-700-normal-DWiQMDrn-DWiQMDrn.woff"
+  },
+  {
+    "target": "reem-kufi-arabic-400-normal-BBJU0Qav.woff",
+    "sha256": "5d83e803c13414ba3df0975f5f8e1601b30d64ad1236306b3f5b3911f520c76b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-arabic-400-normal-BBJU0Qav-BBJU0Qav.woff"
+  },
+  {
+    "target": "reem-kufi-arabic-400-normal-DtbpzZsC.woff2",
+    "sha256": "eae8038d7ebbe29d4a6e2bb1942e8b7e1688767dcf6d8af4f1474f5c73f47e08",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-arabic-400-normal-DtbpzZsC-DtbpzZsC.woff2"
+  },
+  {
+    "target": "reem-kufi-arabic-700-normal-2X0LRV6P.woff",
+    "sha256": "0212e7cb72feafa51093792907207c85a412ea491bc26eb408ac222691252062",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-arabic-700-normal-2X0LRV6P-2X0LRV6P.woff"
+  },
+  {
+    "target": "reem-kufi-arabic-700-normal-D4RhYlR1.woff2",
+    "sha256": "83476ed9efbae512f34a50166f9b992584674e14045bea4d1da698e4ae64a661",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-arabic-700-normal-D4RhYlR1-D4RhYlR1.woff2"
+  },
+  {
+    "target": "reem-kufi-latin-400-normal-dNVWXZsY.woff",
+    "sha256": "341706204b24cd5fccf48b459d62c8c7089b32073fc8904b22332e6261c505e2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-400-normal-dNVWXZsY-dNVWXZsY.woff"
+  },
+  {
+    "target": "reem-kufi-latin-400-normal-Za7ilK7N.woff2",
+    "sha256": "289b5fb554af190c8f7ace7dabff4c54d4e88a51a92f798ee30f8c1e25fc68e2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-400-normal-Za7ilK7N-Za7ilK7N.woff2"
+  },
+  {
+    "target": "reem-kufi-latin-700-normal-CFkdsF2J.woff",
+    "sha256": "b7086c00b8b6471da1a495d87bccb3cb6d95648d6185c01d961eb1eec38674e6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-700-normal-CFkdsF2J-CFkdsF2J.woff"
+  },
+  {
+    "target": "reem-kufi-latin-700-normal-D4MLSEVm.woff2",
+    "sha256": "ac8ec5e8f22704ec3d441440bc00b5ee7cc3b6ac39d5d433df9b434d66e08533",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-700-normal-D4MLSEVm-D4MLSEVm.woff2"
+  },
+  {
+    "target": "reem-kufi-latin-ext-400-normal-CkEL2vhd.woff",
+    "sha256": "a6efc6739f4d0cb30c257253326c503518b8b780c75b9bbdffedc0577baca028",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-ext-400-normal-CkEL2vhd-CkEL2vhd.woff"
+  },
+  {
+    "target": "reem-kufi-latin-ext-400-normal-CtrjvQUY.woff2",
+    "sha256": "a369beeb0f0979f493b8465408d0a00457a877c810ec299b572de65232c4e0ed",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-ext-400-normal-CtrjvQUY-CtrjvQUY.woff2"
+  },
+  {
+    "target": "reem-kufi-latin-ext-700-normal-BVODnn_J.woff",
+    "sha256": "63593902c6ff55b322736d4896d89ea265350b4bcc1de4c0a082bc130e721bf8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-ext-700-normal-BVODnn_J-BVODnn_J.woff"
+  },
+  {
+    "target": "reem-kufi-latin-ext-700-normal-CbxOURXW.woff2",
+    "sha256": "d91f841a53df21cdd825410bdfb9b3c896bf0e647817ace5bbfa473bb2f04f52",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-latin-ext-700-normal-CbxOURXW-CbxOURXW.woff2"
+  },
+  {
+    "target": "reem-kufi-vietnamese-400-normal-CC1rmUNx.woff",
+    "sha256": "d46295383436fcf180fad4b2cf57ec2f1608fe4af3a5e699f74f62d81f034fa0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-vietnamese-400-normal-CC1rmUNx-CC1rmUNx.woff"
+  },
+  {
+    "target": "reem-kufi-vietnamese-400-normal-mVApVoLm.woff2",
+    "sha256": "15fc661cc7a31e16d02ec5a95f64b0db74544388bbc4c59e7d07fff756237fd4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-vietnamese-400-normal-mVApVoLm-mVApVoLm.woff2"
+  },
+  {
+    "target": "reem-kufi-vietnamese-700-normal-CwRvvSSB.woff2",
+    "sha256": "573d9685d799f9a3fdcd2be1edc42ab86037ae574dc6c93707c9aafebea13afd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-vietnamese-700-normal-CwRvvSSB-CwRvvSSB.woff2"
+  },
+  {
+    "target": "reem-kufi-vietnamese-700-normal-C_zHpWh6.woff",
+    "sha256": "37428899c3e67da84f68d23157b621db6079b6358c1054a750ad5984b525c268",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/reem-kufi-vietnamese-700-normal-C_zHpWh6-C_zHpWh6.woff"
+  },
+  {
+    "target": "righteous-latin-400-normal-CzgVLciW.woff2",
+    "sha256": "99ac2accca3d9670c1fd8f197db636fec37cecfa403150f78cc1107c047e1ef6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/righteous-latin-400-normal-CzgVLciW-CzgVLciW.woff2"
+  },
+  {
+    "target": "righteous-latin-400-normal-DaLYvSWM.woff",
+    "sha256": "3a515378ed572b6999391ce157cb986a13bcc1541f27956b30a21aa6b5ab358e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/righteous-latin-400-normal-DaLYvSWM-DaLYvSWM.woff"
+  },
+  {
+    "target": "righteous-latin-ext-400-normal-DSrrAzUf.woff",
+    "sha256": "26d223e753877d85f6655bc2bbc557cb1d49e0d949e3d763a234f252a7aa8d02",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/righteous-latin-ext-400-normal-DSrrAzUf-DSrrAzUf.woff"
+  },
+  {
+    "target": "righteous-latin-ext-400-normal-V307DkzR.woff2",
+    "sha256": "5663e2c376ceefe15ec5d194c34490f760ee5af2c9ee00c6892299007d753da2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/righteous-latin-ext-400-normal-V307DkzR-V307DkzR.woff2"
+  },
+  {
+    "target": "roboto-cyrillic-400-normal-BepgbcUK.woff",
+    "sha256": "383c105bb30e149e8f2603918cbbf3e2f1051bb170a16ad3e329f695c136128c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-400-normal-BepgbcUK-BepgbcUK.woff"
+  },
+  {
+    "target": "roboto-cyrillic-400-normal-CBPI_iaY.woff2",
+    "sha256": "fe349e5377e88095a1b04b615bf5e745f1899556545383c348a007aab628815e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-400-normal-CBPI_iaY-CBPI_iaY.woff2"
+  },
+  {
+    "target": "roboto-cyrillic-900-normal-BVOxCBIE.woff2",
+    "sha256": "d617f59ab68b0f1d1b9052f248ea6ab3a9f4a169e1e4bb80e11eecf98d416bc6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-900-normal-BVOxCBIE-BVOxCBIE.woff2"
+  },
+  {
+    "target": "roboto-cyrillic-900-normal-COsRC5Ij.woff",
+    "sha256": "41b6f6ffe2b07cb8ea66610f4bbf729ee695572e63b69d5739c0c581b5817b98",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-900-normal-COsRC5Ij-COsRC5Ij.woff"
+  },
+  {
+    "target": "roboto-cyrillic-ext-400-normal-DhDk0Xwi.woff",
+    "sha256": "8a8ac89e32a6f299be8fe353e7303f3b281ebe127ce6aa7ee2670e9c11e1e251",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-ext-400-normal-DhDk0Xwi-DhDk0Xwi.woff"
+  },
+  {
+    "target": "roboto-cyrillic-ext-400-normal-qHufge6k.woff2",
+    "sha256": "6d6be3a7d40feb9b785e62c4b629a0e5949e50cbbbad06eea4800a4c311e9898",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-ext-400-normal-qHufge6k-qHufge6k.woff2"
+  },
+  {
+    "target": "roboto-cyrillic-ext-900-normal-CbVwWt8S.woff",
+    "sha256": "2aaab69f1cf6d514cd13f5f7b3d52df5fdc8f7e19ba9d666c5c2083b6b27e7de",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-ext-900-normal-CbVwWt8S-CbVwWt8S.woff"
+  },
+  {
+    "target": "roboto-cyrillic-ext-900-normal-IZ2B0aiV.woff2",
+    "sha256": "297d8ec23216497dff7cde23f9650393defabe1e0aa973c6931f3843090271a8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-cyrillic-ext-900-normal-IZ2B0aiV-IZ2B0aiV.woff2"
+  },
+  {
+    "target": "roboto-greek-400-normal-ai2Z1K3C.woff2",
+    "sha256": "1567c22e954336d26ec306a0dd756d19bb5e62c67e597ce0b778fc312dc68176",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-greek-400-normal-ai2Z1K3C-ai2Z1K3C.woff2"
+  },
+  {
+    "target": "roboto-greek-400-normal-D904r64h.woff",
+    "sha256": "e0b4a9370bb928018ef63412974b32e32c3392bc2a33bd02961a10307ea59b67",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-greek-400-normal-D904r64h-D904r64h.woff"
+  },
+  {
+    "target": "roboto-greek-900-normal-B5AAzeOC.woff2",
+    "sha256": "8730fbb2bd23f078d299c923a31f6544dc8e9d7a0d7d517ae47e790338355159",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-greek-900-normal-B5AAzeOC-B5AAzeOC.woff2"
+  },
+  {
+    "target": "roboto-greek-900-normal-Diu2uD8v.woff",
+    "sha256": "760f7f85653423e512e8dedeef19e8d941ebbe5d38b2586f3d6fab1188d86223",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-greek-900-normal-Diu2uD8v-Diu2uD8v.woff"
+  },
+  {
+    "target": "roboto-latin-400-normal-BqEyEoaF.woff2",
+    "sha256": "425c0713a8176f92273d378599c7eac57de7fafabd4bd0ed457b70eb8f80d371",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-400-normal-BqEyEoaF-BqEyEoaF.woff2"
+  },
+  {
+    "target": "roboto-latin-400-normal-D27F5sTu.woff",
+    "sha256": "6cff12116b83321230347db75d0721e70c27c6ec69eccca93ca4b1556eaaf67f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-400-normal-D27F5sTu-D27F5sTu.woff"
+  },
+  {
+    "target": "roboto-latin-900-normal-BB3clvIY.woff",
+    "sha256": "f3ff670406da20257bcfe3abef86963c10efd3047a8cc7c0f6bc27a2f605ac89",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-900-normal-BB3clvIY-BB3clvIY.woff"
+  },
+  {
+    "target": "roboto-latin-900-normal-lk0O8k6m.woff2",
+    "sha256": "7523c0cc7f5c088ab663be51e111b9429a4f15681802a7e027eb658f497a26a8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-900-normal-lk0O8k6m-lk0O8k6m.woff2"
+  },
+  {
+    "target": "roboto-latin-ext-400-normal-C3tdtHj3.woff2",
+    "sha256": "5725eacca97303d8bce26f76cfcaee4393295bbf93c1eb6c3e5e4f260b2da189",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-ext-400-normal-C3tdtHj3-C3tdtHj3.woff2"
+  },
+  {
+    "target": "roboto-latin-ext-400-normal-CIveymTr.woff",
+    "sha256": "7468d3e77a4cbffab32ba29ef0201f6b6b6865ac5465964a7fbb973dbb7ff580",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-ext-400-normal-CIveymTr-CIveymTr.woff"
+  },
+  {
+    "target": "roboto-latin-ext-900-normal-B3Jkpbxk.woff",
+    "sha256": "c449e3bb38286ea92d71c4a07c518540143cb31084d847ed4d7f7cbeb65f3992",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-ext-900-normal-B3Jkpbxk-B3Jkpbxk.woff"
+  },
+  {
+    "target": "roboto-latin-ext-900-normal-Bg1HnWxG.woff2",
+    "sha256": "5b432d767f3d5f8ff225506caf67bfea71da46f0219c054b43914fbefd11556f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-latin-ext-900-normal-Bg1HnWxG-Bg1HnWxG.woff2"
+  },
+  {
+    "target": "roboto-math-400-normal-BEFej5gc.woff2",
+    "sha256": "6fb289fea179641579de5b208600d490ee52177b347f83e92cf673afc419704e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-math-400-normal-BEFej5gc-BEFej5gc.woff2"
+  },
+  {
+    "target": "roboto-math-400-normal-D6sS4O5l.woff",
+    "sha256": "a7232b8539b1050fcaa3ba8495b7d8af7d4a4e8ce66d44606b7de8c50618844a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-math-400-normal-D6sS4O5l-D6sS4O5l.woff"
+  },
+  {
+    "target": "roboto-math-900-normal-DQ66ivDi.woff2",
+    "sha256": "587949fe8209a576beb1e92ac52ed1885ae037027e40d13570c1777e6999e3bd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-math-900-normal-DQ66ivDi-DQ66ivDi.woff2"
+  },
+  {
+    "target": "roboto-math-900-normal-DzF3Upkx.woff",
+    "sha256": "06b697d354998a838a022283dcb80b268fc0b9874aafb380ad232c77286f7547",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-math-900-normal-DzF3Upkx-DzF3Upkx.woff"
+  },
+  {
+    "target": "roboto-symbols-400-normal-C7tGlxgb.woff",
+    "sha256": "6c12462f33b711c773d282902ac26246f18c86dab70bca508372e9ca49efef03",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-symbols-400-normal-C7tGlxgb-C7tGlxgb.woff"
+  },
+  {
+    "target": "roboto-symbols-400-normal-CB1Ce4Gk.woff2",
+    "sha256": "a50e7f2d64f85c2d81fe7be1da5c943fde45c4ac47d3147f9b5a56b705b97824",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-symbols-400-normal-CB1Ce4Gk-CB1Ce4Gk.woff2"
+  },
+  {
+    "target": "roboto-symbols-900-normal-1vlkxR2C.woff2",
+    "sha256": "a238290c7acf11b49c15aabda00c264dfe343f79aab9d7c69a662a9d1a158fc7",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-symbols-900-normal-1vlkxR2C-1vlkxR2C.woff2"
+  },
+  {
+    "target": "roboto-symbols-900-normal-DjNrJV8T.woff",
+    "sha256": "8c46e4fa31d1b1f0862d71be6e2bcc7040d1df043565faaac63ef7290a17089b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-symbols-900-normal-DjNrJV8T-DjNrJV8T.woff"
+  },
+  {
+    "target": "roboto-vietnamese-400-normal-Bf76hAzZ.woff",
+    "sha256": "8881cd907e8f10a4fe6b5ad9bbb37088dc421bc58285d3f7c6e789611f0f6c81",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-vietnamese-400-normal-Bf76hAzZ-Bf76hAzZ.woff"
+  },
+  {
+    "target": "roboto-vietnamese-400-normal-D2PTxGxD.woff2",
+    "sha256": "76afb0e482ab569c50a1ca35dfd052daa3d0f6d54d1b30865f6fea4c35c2b350",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-vietnamese-400-normal-D2PTxGxD-D2PTxGxD.woff2"
+  },
+  {
+    "target": "roboto-vietnamese-900-normal-D-H2ldSl.woff2",
+    "sha256": "ebd19fdcf203b5fc2a40581184ed9fb168ceb2cf118a9d853f3e8feab89fb26b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-vietnamese-900-normal-D-H2ldSl-D-H2ldSl.woff2"
+  },
+  {
+    "target": "roboto-vietnamese-900-normal-DRNX7k05.woff",
+    "sha256": "f49c09afa1f83dfc85171cbaa55689f370c15f662f7f8f7a2e08246fb226915a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/roboto-vietnamese-900-normal-DRNX7k05-DRNX7k05.woff"
+  },
+  {
+    "target": "rubik-arabic-400-normal-B6c_9tGI.woff2",
+    "sha256": "1e1a701be3e361cc048e788a09cf16ac7e051f15e2dcd43c45433ab1e5e03d10",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-arabic-400-normal-B6c_9tGI-B6c_9tGI.woff2"
+  },
+  {
+    "target": "rubik-arabic-400-normal-Dci85dQr.woff",
+    "sha256": "c61e2f6d3459d54e757fc5bdc3f4b651670c5152b72b25a13650197cfd381801",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-arabic-400-normal-Dci85dQr-Dci85dQr.woff"
+  },
+  {
+    "target": "rubik-arabic-900-normal-BlFPXU8J.woff2",
+    "sha256": "bd8c4ce6b60dc7eb25ed8050b079fa529fe8f337a5ed4c0f141404e3197d725b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-arabic-900-normal-BlFPXU8J-BlFPXU8J.woff2"
+  },
+  {
+    "target": "rubik-arabic-900-normal-CxeOOYLy.woff",
+    "sha256": "c125fde9db010fc392fdcb2d8623045719c49640fe1436bc6303c19ce7053de6",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-arabic-900-normal-CxeOOYLy-CxeOOYLy.woff"
+  },
+  {
+    "target": "rubik-cyrillic-400-normal-C5G8_8ug.woff2",
+    "sha256": "4f4b1a2159b1f9fb224e1718f14a4c8777eb34b46e9f54c5f1a03e462338bb6e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-400-normal-C5G8_8ug-C5G8_8ug.woff2"
+  },
+  {
+    "target": "rubik-cyrillic-400-normal-D5R8xuhl.woff",
+    "sha256": "51c5e81ba4e36736c1df51be5032e91c2820ce4c501fadfb0d4191ded411f2ed",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-400-normal-D5R8xuhl-D5R8xuhl.woff"
+  },
+  {
+    "target": "rubik-cyrillic-900-normal-DPF03d39.woff",
+    "sha256": "b6db3c592c380dda9c518d02ae36eb666331f943ae777dc32a6c988f353af193",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-900-normal-DPF03d39-DPF03d39.woff"
+  },
+  {
+    "target": "rubik-cyrillic-900-normal-jlxVC9Lu.woff2",
+    "sha256": "1143a0269bc9fa3b2dc098814db69924f8b95f674d5c2e2232a8201b9fe376ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-900-normal-jlxVC9Lu-jlxVC9Lu.woff2"
+  },
+  {
+    "target": "rubik-cyrillic-ext-400-normal-CTkTGo13.woff",
+    "sha256": "8d3b330e052e488f02a1141e266c47a5855af943237d0c31f6bff56d9daa023d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-ext-400-normal-CTkTGo13-CTkTGo13.woff"
+  },
+  {
+    "target": "rubik-cyrillic-ext-400-normal-D-KNTwvG.woff2",
+    "sha256": "ca873d183673b4349689662c5b0f160f8b30b021b2f3585091407bd9b16c32a1",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-ext-400-normal-D-KNTwvG-D-KNTwvG.woff2"
+  },
+  {
+    "target": "rubik-cyrillic-ext-900-normal-BFM5e2Tz.woff2",
+    "sha256": "3e6979f3a6b4e10451273278ed2c854b441e8c87575f06f88ff9c2fe72680166",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-ext-900-normal-BFM5e2Tz-BFM5e2Tz.woff2"
+  },
+  {
+    "target": "rubik-cyrillic-ext-900-normal-BRWTfurl.woff",
+    "sha256": "67bf4acdb499e403eea4ae5bce2d182e3f7edc377c276fec104940eb32a06e0c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-cyrillic-ext-900-normal-BRWTfurl-BRWTfurl.woff"
+  },
+  {
+    "target": "rubik-hebrew-400-normal-BQDoxs6C.woff",
+    "sha256": "128444c16a181f3623096484ca319c8f85d80b1d10c066fde354f4daddefddbd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-hebrew-400-normal-BQDoxs6C-BQDoxs6C.woff"
+  },
+  {
+    "target": "rubik-hebrew-400-normal-Dp0lvSRB.woff2",
+    "sha256": "3935ad735065861b3a349c2b33d702c34f27a46a0b64d76c8e39d82d208853f8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-hebrew-400-normal-Dp0lvSRB-Dp0lvSRB.woff2"
+  },
+  {
+    "target": "rubik-hebrew-900-normal-B3V9FX5z.woff",
+    "sha256": "e6884ab7bfe4195a82f02bb6e34b8fe663de2b6e49137d844feec6d90d392fae",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-hebrew-900-normal-B3V9FX5z-B3V9FX5z.woff"
+  },
+  {
+    "target": "rubik-hebrew-900-normal-CNJSgxQA.woff2",
+    "sha256": "676363f6ac3948d014fdf22618fa7274afed9fc5589ac113ee9266ede87d194c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-hebrew-900-normal-CNJSgxQA-CNJSgxQA.woff2"
+  },
+  {
+    "target": "rubik-latin-400-normal-BV1Ho3GG.woff",
+    "sha256": "35b62884d9d020826e43a9f04af69a58939e58297dabe454e9bd54c0c852d19b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-400-normal-BV1Ho3GG-BV1Ho3GG.woff"
+  },
+  {
+    "target": "rubik-latin-400-normal-j0pmKyiQ.woff2",
+    "sha256": "82ac0e78285c43d0cd203427c57ab30fb07b18f8e6166045f729442eb1abfa26",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-400-normal-j0pmKyiQ-j0pmKyiQ.woff2"
+  },
+  {
+    "target": "rubik-latin-900-normal-CBojinpD.woff",
+    "sha256": "ee5ed00c7895908761501241b2dfbe30cf75d31bdaabd6c0196dc2e9c6c8c9ee",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-900-normal-CBojinpD-CBojinpD.woff"
+  },
+  {
+    "target": "rubik-latin-900-normal-Cz6GdZLE.woff2",
+    "sha256": "9ab80489aea97335ef86ea6d7386e5ffbf57a2abeeaea8da6f84c694c87792ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-900-normal-Cz6GdZLE-Cz6GdZLE.woff2"
+  },
+  {
+    "target": "rubik-latin-ext-400-normal-BtzQ7olK.woff2",
+    "sha256": "2dc903d8c5a354c71f7d2837627272f939eb10a5efdf74e1c981489fb8015cf3",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-ext-400-normal-BtzQ7olK-BtzQ7olK.woff2"
+  },
+  {
+    "target": "rubik-latin-ext-400-normal-E7wwwcV8.woff",
+    "sha256": "046ce1202d15d4a8ca8dcd795b1182a45ec038016650d420fc4e21cb77705982",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-ext-400-normal-E7wwwcV8-E7wwwcV8.woff"
+  },
+  {
+    "target": "rubik-latin-ext-900-normal-BWOH2NxH.woff",
+    "sha256": "6470cdfddf6298c94ef6d0e5ff0a22a7a300fea49ea2d2719a08d1f4efb86dfd",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-ext-900-normal-BWOH2NxH-BWOH2NxH.woff"
+  },
+  {
+    "target": "rubik-latin-ext-900-normal-D9eDGkk2.woff2",
+    "sha256": "1d0c00203c9552f81f77133d159ad53fcd4e121cd4e4e72df82e6f61beb367d8",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/rubik-latin-ext-900-normal-D9eDGkk2-D9eDGkk2.woff2"
+  },
+  {
+    "target": "russo-one-cyrillic-400-normal-BXZIn0h3.woff2",
+    "sha256": "ae0eadf1b084ac50848e104486c8e929b4b702d8103a1ee064aa3d223dca7ed5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-cyrillic-400-normal-BXZIn0h3-BXZIn0h3.woff2"
+  },
+  {
+    "target": "russo-one-cyrillic-400-normal-rRbrNFRA.woff",
+    "sha256": "9569a3afd5cc2ac1fd3d62c582dd8324702bef4799791b081860c22ad35628fb",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-cyrillic-400-normal-rRbrNFRA-rRbrNFRA.woff"
+  },
+  {
+    "target": "russo-one-latin-400-normal-BfOuQF9V.woff2",
+    "sha256": "8a6b754cd3bc5ad2bf0d0308bbd9c1b7f6b4ecdd915982ffedf50ed18fed4a46",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-latin-400-normal-BfOuQF9V-BfOuQF9V.woff2"
+  },
+  {
+    "target": "russo-one-latin-400-normal-CosRecV9.woff",
+    "sha256": "e71371cdf766e09640a98917550c8b1517236ea897ac6b0fbbf5d30886344100",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-latin-400-normal-CosRecV9-CosRecV9.woff"
+  },
+  {
+    "target": "russo-one-latin-ext-400-normal-BssN3Pxm.woff",
+    "sha256": "3119763085b7a6377aa25d42aa7bee98a2693e1a2d6bd1a0f1779d4b2e9cc4aa",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-latin-ext-400-normal-BssN3Pxm-BssN3Pxm.woff"
+  },
+  {
+    "target": "russo-one-latin-ext-400-normal-CezFp_e4.woff2",
+    "sha256": "de16bb1d4eded3c541fd42f5ca251e71799d388745ecb0c388c227a504d6e64f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/russo-one-latin-ext-400-normal-CezFp_e4-CezFp_e4.woff2"
+  },
+  {
+    "target": "sacramento-latin-400-normal-D-mHOmJi.woff",
+    "sha256": "d3522a9bd9a636911205d65f8031b2baf2c1b1e91fc35070029dbf887364bd29",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/sacramento-latin-400-normal-D-mHOmJi-D-mHOmJi.woff"
+  },
+  {
+    "target": "sacramento-latin-400-normal-mRAQrhvZ.woff2",
+    "sha256": "2fcd867d2812578d001b0eca921848e24de91d01986f26e038be374ec7c5cfd2",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/sacramento-latin-400-normal-mRAQrhvZ-mRAQrhvZ.woff2"
+  },
+  {
+    "target": "sacramento-latin-ext-400-normal-CJ-VJynE.woff",
+    "sha256": "89741ba463ad3a413276ce03527ecabd2ce399df1c584f40c29c5003f464aea5",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/sacramento-latin-ext-400-normal-CJ-VJynE-CJ-VJynE.woff"
+  },
+  {
+    "target": "sacramento-latin-ext-400-normal-CKF0Zc5Q.woff2",
+    "sha256": "3b06ffc2dd2edc31fd3f8e301c92a91557c9d8846594486507c5f31b05cf781e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/sacramento-latin-ext-400-normal-CKF0Zc5Q-CKF0Zc5Q.woff2"
+  },
+  {
+    "target": "satisfy-latin-400-normal-CIU_tGU7.woff2",
+    "sha256": "efed75fb59ebfac3006c1a815cef791a300d1a4f7e75b0bf0654fa4f6884098e",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/satisfy-latin-400-normal-CIU_tGU7-CIU_tGU7.woff2"
+  },
+  {
+    "target": "satisfy-latin-400-normal-ez4YC6jz.woff",
+    "sha256": "5d08f3999955e4cc4eb26cc27496751a9b15f9cd47d69332d2c7f8902ced3f49",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/satisfy-latin-400-normal-ez4YC6jz-ez4YC6jz.woff"
+  },
+  {
+    "target": "shadows-into-light-latin-400-normal-C6MG6Ljx.woff",
+    "sha256": "93cff8110a18bb3e1fb0179c95f706ed1e8037e2e527c4cb425b46deaddbd975",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/shadows-into-light-latin-400-normal-C6MG6Ljx-C6MG6Ljx.woff"
+  },
+  {
+    "target": "shadows-into-light-latin-400-normal-DLUEKdH9.woff2",
+    "sha256": "2498c027559c4ae9a920e18e30031193148983e7ea195416d62c5d0ea2eaa3ac",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/shadows-into-light-latin-400-normal-DLUEKdH9-DLUEKdH9.woff2"
+  },
+  {
+    "target": "shadows-into-light-latin-ext-400-normal-DUnxq3T3.woff",
+    "sha256": "d8b144b2f2b248811276b1801a23505ab3876267cac0bdc013106c9d4c13ae0f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/shadows-into-light-latin-ext-400-normal-DUnxq3T3-DUnxq3T3.woff"
+  },
+  {
+    "target": "shadows-into-light-latin-ext-400-normal-DvTWCOp9.woff2",
+    "sha256": "592d879c8e58cdc44b7f9c484d45ba5d238ce6c80d650fb51243b2362b546ed4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/shadows-into-light-latin-ext-400-normal-DvTWCOp9-DvTWCOp9.woff2"
+  },
+  {
+    "target": "tajawal-arabic-400-normal-DCQxawbB.woff",
+    "sha256": "011a34e9bce80078231d12f8603721d0f99963b7104df560970fb754306ac359",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-400-normal-DCQxawbB-DCQxawbB.woff"
+  },
+  {
+    "target": "tajawal-arabic-400-normal-DIMBuZnN.woff2",
+    "sha256": "23b83b14d389fe939ef93df560ce5da3a992daa34ef4236ab4738bdf47b27855",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-400-normal-DIMBuZnN-DIMBuZnN.woff2"
+  },
+  {
+    "target": "tajawal-arabic-700-normal-9L7Zusdl.woff",
+    "sha256": "cd644505aa492ff2d5664dfa384ab52e0df757b7b927a7ab59b836c1713c077f",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-700-normal-9L7Zusdl-9L7Zusdl.woff"
+  },
+  {
+    "target": "tajawal-arabic-700-normal-c-WwFYr-.woff2",
+    "sha256": "00faae007e32de07f97656ea0e51020c682e1e9010f3c2a46869d9eff33fa1ee",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-700-normal-c-WwFYr--c-WwFYr-.woff2"
+  },
+  {
+    "target": "tajawal-arabic-900-normal-CEM_j6kP.woff2",
+    "sha256": "6645ff32e249aa869dcdf3c2b5431f18408078f68da151efd496f4711422ae1a",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-900-normal-CEM_j6kP-CEM_j6kP.woff2"
+  },
+  {
+    "target": "tajawal-arabic-900-normal-CHO_pm7-.woff",
+    "sha256": "716c66c42854274b432b40fd0acec2bc29d34a17985e98a9c44f4cc623a0cf48",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-arabic-900-normal-CHO_pm7--CHO_pm7-.woff"
+  },
+  {
+    "target": "tajawal-latin-400-normal-BdYcZznU.woff",
+    "sha256": "31a473958608f90fdb257e924b554f67359c8f5f797f1b9cd0b69518b965d25c",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-400-normal-BdYcZznU-BdYcZznU.woff"
+  },
+  {
+    "target": "tajawal-latin-400-normal-BVNSOH3d.woff2",
+    "sha256": "b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-400-normal-BVNSOH3d-BVNSOH3d.woff2"
+  },
+  {
+    "target": "tajawal-latin-700-normal-BypgxfGb.woff2",
+    "sha256": "de8f431c146ab1feb612cb7ced0842ae5c4e2f12067d13db0badeca73977200b",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-700-normal-BypgxfGb-BypgxfGb.woff2"
+  },
+  {
+    "target": "tajawal-latin-700-normal-CV3bxpHe.woff",
+    "sha256": "19a07fcda06178e441b7a71064a86cd7dc63e76c3059dcef342c2902e147cf34",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-700-normal-CV3bxpHe-CV3bxpHe.woff"
+  },
+  {
+    "target": "tajawal-latin-900-normal-BsVXXeFR.woff",
+    "sha256": "e3457fabf58ea6a1db2dfff20e4ff2988035a80b1965ccd49cf70cde3ac39513",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-900-normal-BsVXXeFR-BsVXXeFR.woff"
+  },
+  {
+    "target": "tajawal-latin-900-normal-DURQZvFY.woff2",
+    "sha256": "518d9efed800bdd33e0b5b09b2fe59debfff6656e5ea6e3b7169b26cbad269bc",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/tajawal-latin-900-normal-DURQZvFY-DURQZvFY.woff2"
+  },
+  {
+    "target": "titan-one-latin-400-normal-DwVbh4mi.woff2",
+    "sha256": "2f15f138af309ad659b62246999cccc2da21759ec8619d7e6ea759e8eb5a7a53",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/titan-one-latin-400-normal-DwVbh4mi-DwVbh4mi.woff2"
+  },
+  {
+    "target": "titan-one-latin-400-normal-VZVzRR2h.woff",
+    "sha256": "f3e62f9f1e57861faabb3108a76cf79214c5bbe78e443fc659252597e6e3e0ad",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/titan-one-latin-400-normal-VZVzRR2h-VZVzRR2h.woff"
+  },
+  {
+    "target": "titan-one-latin-ext-400-normal-BW7cdQ38.woff2",
+    "sha256": "6980ee0dacf5865d3666004bb30174c4e028a1bfccbb752d98c11b7fa8a0ad1d",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/titan-one-latin-ext-400-normal-BW7cdQ38-BW7cdQ38.woff2"
+  },
+  {
+    "target": "titan-one-latin-ext-400-normal-CiNNQIOC.woff",
+    "sha256": "e52919194b4679eab9fd3969ef7bf586f5a136f220c75a15583fcd9fd0e28938",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/titan-one-latin-ext-400-normal-CiNNQIOC-CiNNQIOC.woff"
+  },
+  {
+    "target": "yellowtail-latin-400-normal-BfFX3xIh.woff2",
+    "sha256": "78f5413a0d04f3331122d49f10507a6c290afe4d441fc49a968c7779331aedb4",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/yellowtail-latin-400-normal-BfFX3xIh-BfFX3xIh.woff2"
+  },
+  {
+    "target": "yellowtail-latin-400-normal-qKkxeRph.woff",
+    "sha256": "caa2223ebdbb6b17a03563785cc8c3781d682695ff095ab3d08490ccece998ef",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/yellowtail-latin-400-normal-qKkxeRph-qKkxeRph.woff"
+  },
+  {
+    "target": "yellowtail-latin-ext-400-normal-BmJ29hGN.woff",
+    "sha256": "f62e01674e8486d6c09cd24e633c39cdf4b05dab465070bba6fcc73cfcf39000",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/yellowtail-latin-ext-400-normal-BmJ29hGN-BmJ29hGN.woff"
+  },
+  {
+    "target": "yellowtail-latin-ext-400-normal-sEGoB7yK.woff2",
+    "sha256": "39218cd1b5f245d702c4984332c87fd0eae4ec2ba973a83d7ceec7d879b953e0",
+    "baseline_path": "resources/CapRocket/resources/app/dist/assets/yellowtail-latin-ext-400-normal-sEGoB7yK-sEGoB7yK.woff2"
+  }
+]

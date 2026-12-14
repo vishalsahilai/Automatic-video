@@ -1,0 +1,19 @@
+{
+  "studio": "https://github.com/medhachim/CapRocket",
+  "studio_base_commit": "1cab5263768180526b751ce44eb39308ccd10ffe",
+  "python_origin": "https://github.com/vishalsahilai/money-atlas-editor",
+  "modern_editor": "studio/modern-caprocket",
+  "legacy_flow_provider": {
+    "upstream": "https://github.com/ParkSangGwon/google-flow-mcp",
+    "base_commit": "9d651b702b59625982e2f0b4c06230ed553ac18a",
+    "license": "MIT",
+    "changes": "Money Atlas direct-mode, checkpoint and provider-error customizations"
+  },
+  "gflow_cli": {
+    "upstream": "https://github.com/ffroliva/gflow-cli",
+    "version": "0.118.0",
+    "commit": "dc6fc86474bfb27c4579ae40cbd821dc131acf66",
+    "license": "MIT",
+    "redistribution": "Dependency installed from PyPI; upstream checkout and dependencies excluded."
+  }
+}

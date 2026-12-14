@@ -85,6 +85,8 @@ The pinned gflow environment is separate from the engine, the legacy SDK and any
 
 For the existing native camera editor, `studio/modern-caprocket/package.json` and its MIT license are preserved. Its independent rebuild dependencies are not installed or upgraded by this integration; existing verified editor binaries are reused in the tested Windows build.
 
+Before rebuilding the Modern editor from source, restore its exact native font dependencies with `python scripts\restore_native_fonts.py --baseline C:\Existing\MoneyAtlasStudio-Standalone`. The 582 binary font dependencies are excluded from Git; their CSS, original paths and SHA-256 manifest are included. The restorer verifies every asset and never modifies the existing application.
+
 Start development with `npm --prefix studio start` after installing the engine environment. The dashboard locates the sibling `engine` checkout. RTK is optional for other developers; where installed, use `rtk git status`, `rtk git diff`, `rtk npm run build`, and `rtk pytest` explicitly. Terminal compression is unrelated to API token usage.
 
 ## Settings and authentication

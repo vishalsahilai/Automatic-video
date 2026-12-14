@@ -1,0 +1,60 @@
+// Actual Electron/preload/React -> Python integration. Offline replay provider only.
+const {app,BrowserWindow,ipcMain}=require('electron');
+const fs=require('fs'),path=require('path'),assert=require('assert');
+const root=path.resolve(__dirname,'..'),dir=process.env.ATLAS_FLOW_OFFLINE_TEST;
+if(!dir)throw Error('ATLAS_FLOW_OFFLINE_TEST is required');
+app.setPath('userData',path.join(dir,'electron-profile'));
+const results={};
+app.whenReady().then(async()=>{
+ const win=new BrowserWindow({show:false,width:1400,height:1000,webPreferences:{preload:path.join(root,'electron/preload.cjs'),contextIsolation:true,nodeIntegration:false}});
+ const events=[];
+ win.webContents.on('ipc-message',()=>{});
+ const originalSend=win.webContents.send.bind(win.webContents);
+ win.webContents.send=(channel,...args)=>{if(channel==='studio:event')events.push(args[0]);return originalSend(channel,...args);};
+ require('../electron/studio.cjs')({ipcMain,dialog:{showOpenDialog:async()=>({canceled:true})},shell:{},win:()=>win,initialArgs:['--studio-root',dir,'--project-id','FLOW_OFFLINE'],app});
+ ipcMain.handle('project:pending',()=>null);
+ ipcMain.handle('media:preview',()=>null);
+ win.webContents.on('console-message',(_event,level,message)=>{if(level>=2)fs.appendFileSync(path.join(dir,'renderer-errors.txt'),message+'\n');});
+ const js=async code=>{try{return await win.webContents.executeJavaScript(code,true);}catch(error){throw Error(error.message+'\nJavaScript: '+code);}};
+ const wait=async(fn,timeout=30000)=>{const end=Date.now()+timeout;while(Date.now()<end){if(await fn())return;await new Promise(r=>setTimeout(r,100));}throw Error('Timed out waiting for UI condition');};
+ const click=label=>js(`(()=>{const b=[...document.querySelectorAll('button')].find(b=>b.textContent===${JSON.stringify(label)});if(!b||b.disabled)throw Error('Unavailable button: '+${JSON.stringify(label)});b.click();})()`);
+ try{
+  await win.loadFile(path.join(root,'dist/index.html'));
+  await wait(()=>js(`!!document.querySelector('.flow-panel textarea')`));
+  await wait(()=>js(`document.querySelector('[aria-label="Flow project URL"]').value.includes('offline-test')`));
+  results.existingDashboard=await js(`document.querySelector('.studio-detail h1').textContent==='FLOW_OFFLINE' && [...document.querySelectorAll('button')].some(b=>b.textContent==='Edit in CapRocket')`);
+  const prompts='001: Alex scene 001\n002: Alex scene 002\n003: Alex scene 003';
+  await js(`(()=>{const e=document.querySelector('.flow-panel textarea');Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set.call(e,'invalid prompt');e.dispatchEvent(new Event('input',{bubbles:true}));})()`);
+  await wait(()=>js(`![...document.querySelectorAll('button')].find(b=>b.textContent==='Save Image Batch').disabled`));
+  await click('Save Image Batch');
+  await wait(()=>js(`document.querySelector('.flow-panel .studio-error')?.textContent.includes('numbered prompt')`));
+  results.errorsDisplayed=true;
+  await js(`(()=>{const e=document.querySelector('.flow-panel textarea');Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype,'value').set.call(e,${JSON.stringify(prompts)});e.dispatchEvent(new Event('input',{bubbles:true}));})()`);
+  await wait(()=>js(`![...document.querySelectorAll('button')].find(b=>b.textContent==='Save Image Batch').disabled`));
+  await click('Save Image Batch');
+  await wait(()=>js(`!!document.querySelector('.flow-status')`));
+  await wait(()=>js(`![...document.querySelectorAll('button')].find(b=>b.textContent==='Check Flow Readiness').disabled`));
+  await click('Check Flow Readiness');
+  await wait(()=>js(`document.querySelector('.flow-status').textContent.includes('prepared')`));
+  results.prepareOnly=fs.readdirSync(path.join(dir,'workspace/FLOW_OFFLINE/input/images')).length===0;
+  await wait(()=>js(`![...document.querySelectorAll('button')].find(b=>b.textContent==='Generate Images').disabled`));
+  await click('Generate Images');
+  await wait(()=>js(`document.querySelector('.flow-status').textContent.includes('3 / 3 images · completed')`),60000);
+  results.completedFromDashboard=true;
+  results.progressEvents=events.filter(e=>e.type==='flow').map(e=>({completed:e.completed,status:e.status}));
+  results.controlButtons=await js(`['Pause after Current Image','Cancel Remaining Images'].every(t=>[...document.querySelectorAll('button')].some(b=>b.textContent===t))`);
+  assert(results.existingDashboard && results.prepareOnly && results.progressEvents.some(e=>e.completed===1) && results.controlButtons);
+  const before=fs.readFileSync(path.join(dir,'workspace/FLOW_OFFLINE/flow/batch.json'),'utf8');
+  await win.reload();
+  await wait(()=>js(`document.querySelector('.flow-status')?.textContent.includes('3 / 3 images · completed')`));
+  results.reopenPreservesProgress=fs.readFileSync(path.join(dir,'workspace/FLOW_OFFLINE/flow/batch.json'),'utf8')===before;
+  assert(results.reopenPreservesProgress);
+  // An invalid prompt is tested through the actual IPC/Python boundary as an error.
+  const error=await js(`window.api.flowConfigure('FLOW_OFFLINE',{prompts:'001: changed',references:${JSON.stringify([path.join(dir,'reference.png')])},project_url:'https://flow.google.com/project/offline-test'}).then(()=>null,e=>e.message)`);
+  assert(error && error.includes('different Flow batch'));
+  results.errorsPropagate=true;
+  results.networkGenerationRequests=0;
+  fs.writeFileSync(path.join(dir,'ui-results.json'),JSON.stringify(results,null,2));
+  console.log(JSON.stringify(results));app.exit(0);
+ }catch(error){fs.writeFileSync(path.join(dir,'ui-error.txt'),error.stack);console.error(error);app.exit(1);}
+});

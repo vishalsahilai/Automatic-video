@@ -1,0 +1,31 @@
+{
+  "name": "free-video-editor",
+  "version": "0.1.0",
+  "description": "Free, open-source desktop video editor (Electron + React + FFmpeg)",
+  "main": "electron/main.cjs",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "test:export": "node scripts/test-export.cjs",
+    "build:portable": "vite build && node scripts/build-portable.cjs",
+    "test:studio": "node scripts/test-studio.cjs",
+    "test:large": "node scripts/test-large-export.cjs",
+    "build:modern": "node scripts/build-modern-caprocket.cjs",
+    "test:camera": "node test-effects-model.cjs && node test-effects-migration.cjs && node test-effects-edited-keys.cjs"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "ws": "^8.22.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "lucide-react": "^1.70.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.7"
+  }
+}
