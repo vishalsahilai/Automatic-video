@@ -18,7 +18,10 @@ _registry_guard=threading.Lock()
 
 
 def _transient(exc):
-    return getattr(exc,'winerror',None) in {5,32,33} or exc.errno in {errno.EACCES,errno.EAGAIN,errno.EDEADLK,errno.EBUSY}
+    # ReplaceFileW's ERROR_UNABLE_TO_REMOVE_REPLACED retains BOTH original names.
+    # Readers/AV can cause this sharing failure after its initial open succeeds.
+    # 1176/1177 have different, potentially partial outcomes and must NOT retry.
+    return getattr(exc,'winerror',None) in {5,32,33,1175} or exc.errno in {errno.EACCES,errno.EAGAIN,errno.EDEADLK,errno.EBUSY}
 
 
 def _retry(operation,deadline,retry_missing=False):

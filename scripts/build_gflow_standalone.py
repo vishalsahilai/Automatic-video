@@ -28,8 +28,11 @@ def main():
     env={k:v for k,v in os.environ.items() if not k.startswith(('CODEX','GFLOW_','FLOW_CLI_')) and k not in {'PYTHONHOME','PYTHONPATH','VIRTUAL_ENV'}}
     result=subprocess.run([str(runtime/'python.exe'),'-I','-c','import importlib.metadata; print(importlib.metadata.version("gflow-cli"))'],capture_output=True,text=True,env=env,check=True)
     if result.stdout.strip()!='0.118.0':raise SystemExit('Bundled gflow version mismatch.')
+    guard=engine/'src/money_atlas/flow/gflow_guard.py'
+    result=subprocess.run([str(runtime/'python.exe'),'-I',str(guard),'--money-atlas-guard-check'],capture_output=True,text=True,env=env,check=True)
+    if json.loads(result.stdout)!={'guard':1,'version':'0.118.0'}:raise SystemExit('Bundled zero-credit quote guard failed verification.')
     files={str(p.relative_to(engine/'src')):hashlib.sha256(p.read_bytes()).hexdigest() for p in (engine/'src').rglob('*.py')}
-    proof={'provider':'gflow-cli','version':'0.118.0','generation_enabled':False,'baseline_preserved':str(baseline),'engine_source_sha256':files,'isolated_provider_runtime':str(runtime)}
+    proof={'provider':'gflow-cli','version':'0.118.0','generation_enabled':False,'zero_credit_guard':True,'baseline_preserved':str(baseline),'engine_source_sha256':files,'isolated_provider_runtime':str(runtime)}
     (out/'GFLOW_BUILD_VERIFIED.json').write_text(json.dumps(proof,indent=2))
     print(json.dumps({'executable':str(out/'MoneyAtlasStudio.exe'),'gflow':'0.118.0','generation_enabled':False}))
 

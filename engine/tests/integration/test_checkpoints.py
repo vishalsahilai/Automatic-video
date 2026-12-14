@@ -176,3 +176,38 @@ def test_non_lock_failure_does_not_retry_or_delete_destination(tmp_path,monkeypa
     monkeypatch.setattr(cp,'_replace',disk_full)
     with pytest.raises(OSError):cp.atomic(file,{'completed':'retained'})
     assert len(calls)==1 and cp.read(file)=={'original':True} and list(tmp_path.glob('*.pending'))
+
+
+def test_1175_is_retried_with_both_names_retained(tmp_path,monkeypatch):
+    file=tmp_path/'batch.json';cp.atomic(file,{'completed':['001']});original=cp._replace;calls=[]
+    def sharing(src,dst):
+        calls.append(1)
+        if len(calls)<4:
+            assert cp.read(dst)=={'completed':['001']} and src.exists()
+            error=OSError('ERROR_UNABLE_TO_REMOVE_REPLACED');error.winerror=1175
+            raise error
+        return original(src,dst)
+    monkeypatch.setattr(cp,'_replace',sharing)
+    cp.atomic(file,{'completed':['001'],'paused':True})
+    assert len(calls)==4 and cp.read(file)=={'completed':['001'],'paused':True}
+
+
+def test_persistent_1175_preserves_completed_checkpoint_and_durable_candidate(tmp_path,monkeypatch):
+    file=tmp_path/'batch.json';cp.atomic(file,{'completed':['001']})
+    def sharing(*args):
+        error=OSError('ERROR_UNABLE_TO_REMOVE_REPLACED');error.winerror=1175;raise error
+    monkeypatch.setattr(cp,'_replace',sharing);monkeypatch.setattr(cp,'RETRY_TIMEOUT',.1)
+    start=time.monotonic()
+    with pytest.raises(OSError):cp.atomic(file,{'completed':['001','002']})
+    assert time.monotonic()-start<1 and cp.read(file)=={'completed':['001']}
+    assert cp.read(next(tmp_path.glob('*.pending')))=={'completed':['001','002']}
+
+
+@pytest.mark.parametrize('code',[1176,1177])
+def test_partial_replace_errors_are_not_blindly_retried(tmp_path,monkeypatch,code):
+    file=tmp_path/'job.json';cp.atomic(file,{'saved':True});calls=[]
+    def partial(*args):
+        calls.append(1);error=OSError('partial Windows replace outcome');error.winerror=code;raise error
+    monkeypatch.setattr(cp,'_replace',partial)
+    with pytest.raises(OSError):cp.atomic(file,{'next':True})
+    assert len(calls)==1

@@ -1,6 +1,7 @@
 import json
 import shutil
 import subprocess
+import time
 from pathlib import Path
 import pytest
 from money_atlas.flow.batch import FlowBatch, atomic, read
@@ -16,6 +17,7 @@ class CLI:
     def __call__(self,cmd,**kwargs):
         self.commands.append((cmd,kwargs))
         if '-c' in cmd:return subprocess.CompletedProcess(cmd,0,'0.118.0\n','')
+        if '--money-atlas-guard-check' in cmd:return subprocess.CompletedProcess(cmd,0,json.dumps({'guard':1,'version':'0.118.0'}),'')
         if 'capabilities' in cmd:return subprocess.CompletedProcess(cmd,0,json.dumps({'capabilities':{'generate.image':'partial','idempotent_submit':'no'}}),'')
         if 'auth' in cmd:return subprocess.CompletedProcess(cmd,0,'Authenticated','')
         self.generated.append(cmd)
@@ -23,7 +25,8 @@ class CLI:
         folder=Path(cmd[cmd.index('--out')+1]);folder.mkdir(parents=True,exist_ok=True)
         number=len(self.generated);target=folder/'download.png';shutil.copy2(FIXTURES/f'{number:03d}.png',target)
         data=dict(status='ok',project_id='offline',count=1,route='ui_automation',retried=False,ref_count=cmd.count('--ref'),images=[dict(media_name=f'media-{number}',local_path=str(target),aspect_ratio='IMAGE_ASPECT_RATIO_LANDSCAPE')])
-        return subprocess.CompletedProcess(cmd,0,json.dumps(data),'sensitive stderr must never be persisted')
+        proof=dict(quoted_credits=0,checked_at=time.time(),request_id=kwargs['env']['MONEY_ATLAS_FLOW_REQUEST_ID'])
+        return subprocess.CompletedProcess(cmd,0,json.dumps(data),'sensitive stderr must never be persisted\nMA_FLOW_ZERO_QUOTE '+json.dumps(proof))
 
 
 def provider(tmp_path, cli, enabled=True):
@@ -48,6 +51,7 @@ def test_public_cli_exact_arguments_and_clean_environment(tmp_path,monkeypatch):
     assert env['GFLOW_CLI_TRANSPORT']=='ui_automation' and env['GFLOW_CLI_BROWSER_ENGINE']=='playwright'
     assert env['GFLOW_CLI_MAX_CREDITS']=='0' and env['GFLOW_CLI_EXPERIMENTAL_TRANSPORTS']=='0'
     assert r['references_attached']==1 and Path(r['files'][0]).is_file()
+    assert 'gflow_guard.py' in cmd[2] and r['quote']['quoted_credits']==0
     p.generate(q);p.recover(q);assert len(cli.generated)==1
 
 
@@ -83,6 +87,23 @@ def test_interrupted_process_preserves_intent(tmp_path):
     fresh=GflowCLIProvider(p.config_file,p.project,runner=cli)
     with pytest.raises(FlowFailure):fresh.recover(q)
     with pytest.raises(FlowFailure):fresh.generate(q)
+    assert len(cli.generated)==1 and read(p.record_path(q))['status']=='needs_review'
+
+
+@pytest.mark.parametrize('proof', ['absent','stale','wrong_request','nonzero','multiple'])
+def test_success_without_unique_fresh_zero_quote_is_uncertain_not_resubmitted(tmp_path,proof):
+    cli=CLI()
+    def result(cmd):
+        folder=Path(cmd[cmd.index('--out')+1]);folder.mkdir(parents=True,exist_ok=True)
+        target=folder/'download.png';shutil.copy2(FIXTURES/'001.png',target)
+        body=dict(status='ok',project_id='offline',count=1,route='ui',ref_count=1,images=[dict(media_name='saved',local_path=str(target),aspect_ratio='IMAGE_ASPECT_RATIO_LANDSCAPE')])
+        record=dict(quoted_credits=1 if proof=='nonzero' else 0,checked_at=0 if proof=='stale' else time.time(),request_id='f'*64 if proof=='wrong_request' else p.identity(q))
+        stderr='' if proof=='absent' else 'MA_FLOW_ZERO_QUOTE '+json.dumps(record)
+        if proof=='multiple':stderr+='\n'+stderr
+        return subprocess.CompletedProcess(cmd,0,json.dumps(body),stderr)
+    cli.result=result;p=provider(tmp_path,cli);q=request(tmp_path)
+    with pytest.raises(FlowFailure,match='quote receipt'):p.generate(q)
+    with pytest.raises(FlowFailure):p.generate(q)
     assert len(cli.generated)==1 and read(p.record_path(q))['status']=='needs_review'
 
 

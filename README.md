@@ -6,7 +6,7 @@ The intended daily workflow is **video title + complete script + optional charac
 
 ## Current delivery status
 
-The gflow-cli adapter is installed and pinned to **0.118.0**, with offline integration and authentication-only testing. **No image has been generated through this new adapter.** Its isolated profile requires normal manual sign-in. Live generation is deliberately disabled pending resolution of Google's existing unusual-activity restriction and explicit approval of one reference-conditioned acceptance test. An updated repository does not remove Google's restrictions or prove live compatibility.
+The gflow-cli adapter is pinned to **0.118.0**. One approved reference-conditioned image was generated and downloaded successfully after the user confirmed normal manual generation worked in the same profile. This establishes one-image compatibility, not full-batch reliability or immunity from Google's restrictions. Production generation remains disabled until explicitly enabled for an approved batch. Every new image submission must read a fresh, explicit zero-credit quote from the Direct Generation settings; missing, changed or nonzero quotes stop production.
 
 The existing AI planners, Deepgram narration, timestamp alignment, FFmpeg rendering, native camera effects, captions, Modern CapRocket export, review and Slack components are retained. An offline cached-audio end-to-end test covers rendering and editable export. Existing uncertain provider jobs remain owned by their original provider and are never transferred or blindly retried.
 

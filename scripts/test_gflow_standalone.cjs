@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path'),assert=require('assert'),{spawn}=require('child_process');
-const root=path.resolve(__dirname,'..'),bundle=path.join(root,'studio/release/MoneyAtlasStudio-Standalone');
+const root=path.resolve(__dirname,'..'),bundle=process.env.MONEY_ATLAS_TEST_BUNDLE||path.join(root,'studio/release/MoneyAtlasStudio-Standalone');
 const CDP=require(path.join(bundle,'resources/app/electron/cdp-client.cjs'));
 const out=path.join(root,'test-results','gflow-standalone-'+Date.now());fs.mkdirSync(out,{recursive:true});
 const env={...process.env,MONEY_ATLAS_USER_DATA:path.join(out,'app-data'),MONEY_ATLAS_SETTINGS_PATH:path.join(out,'settings.dpapi'),MONEY_ATLAS_WORKSPACE:path.join(out,'workspace'),HF_HUB_OFFLINE:'1'};
@@ -21,7 +21,7 @@ let main,renderer,child;
  assert(await renderer.evaluate(`document.querySelector('select[aria-label="Image provider"]').value==='gflow-cli'`));
  const settings={provider:'openai',openai_key:'offline-test-not-a-real-key',openai_model:'offline-model',deepgram_key:'offline-test-not-a-real-key',flow_project_url:'https://flow.google.com/project/offline-test',gflow_home:path.join(out,'provider-data'),character_reference:''};
  await renderer.evaluate(`window.api.settingsSave(${JSON.stringify(settings)})`);
- const health=await renderer.evaluate('window.api.gflowHealth()',{timeout:180000});assert.equal(health.gflow.version,'0.118.0');assert.equal(health.gflow.authenticated,false);assert.equal(health.gflow.generation_enabled,false);result.authOnly=health.gflow.message;
+ const health=await renderer.evaluate('window.api.gflowHealth()',{timeout:180000});assert.equal(health.gflow.version,'0.118.0');assert.equal(health.gflow.authenticated,false);assert.equal(health.gflow.generation_enabled,false);assert.equal(health.gflow.zero_credit_guard,true);result.zeroCreditGuard=true;result.authOnly=health.gflow.message;
  const created=await renderer.evaluate(`window.api.autoCreate({title:'Offline gflow integration',script:'Exact saved source words. Another sentence.',character_reference:''})`);const id=created.project.id;
  let error='';try{await renderer.evaluate(`window.api.autoRun(${JSON.stringify(id)})`,{timeout:60000});}catch(e){error=e.message;}
  assert.match(error,/POLICY_BLOCKED.*disabled/);const p=path.join(env.MONEY_ATLAS_WORKSPACE,id);assert.equal(fs.readFileSync(path.join(p,'input/script.txt'),'utf8'),'Exact saved source words. Another sentence.');assert(!fs.existsSync(path.join(p,'automation/planning')));assert(!fs.existsSync(path.join(p,'flow/gflow-jobs')));

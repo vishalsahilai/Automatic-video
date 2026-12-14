@@ -25,7 +25,7 @@ def classify_error(body, exit_code):
     identity = str(error.get('class', '')) + ' ' + str(error.get('type', '')) + ' ' + str(error.get('detail', ''))
     blocked = bool(re.search(r'policy|waf|unusual.activity|restriction|recaptcha', identity, re.I))
     action = error.get('next_action', 'reconcile')
-    kind = 'POLICY_BLOCKED' if blocked else 'RATE_LIMITED' if action == 'retry_after' or error.get('status') == 429 else 'AUTH_REQUIRED' if action == 'reauth' else 'NEEDS_REVIEW'
+    kind = 'ZERO_CREDIT_QUOTE_REQUIRED' if 'ZERO_CREDIT_QUOTE_REQUIRED' in identity else 'POLICY_BLOCKED' if blocked else 'RATE_LIMITED' if action == 'retry_after' or error.get('status') == 429 else 'AUTH_REQUIRED' if action == 'reauth' else 'NEEDS_REVIEW'
     try: cooldown = max(0, float(error.get('retry_after', 0)))
     except (ValueError, TypeError): cooldown = 0
     return dict(code=kind, title=redact(error.get('title', 'gflow stopped')), detail=redact(error.get('detail', 'No confirmed complete result; inspect the saved operation before retrying.')),
@@ -60,10 +60,18 @@ class GflowCLIProvider:
                    GFLOW_CLI_BROWSER_PROXY='', PYTHONUTF8='1')
         return env
 
-    def invoke(self, arguments, timeout=180, *, version=False):
+    def invoke(self, arguments, timeout=180, *, version=False, quote_identity=None, guard_check=False):
         self.home.mkdir(parents=True, exist_ok=True)
-        command = [str(self.python), '-I'] + (['-c', 'import importlib.metadata;print(importlib.metadata.version("gflow-cli"))'] if version else ['-m', 'gflow_cli', *arguments])
-        return self.run_process(command, cwd=self.home, env=self.environment(), capture_output=True,
+        generation = bool(arguments and arguments[0] == 'image')
+        entry = [str(Path(__file__).with_name('gflow_guard.py'))] if generation or guard_check else ['-m', 'gflow_cli']
+        command = [str(self.python), '-I'] + (['-c', 'import importlib.metadata;print(importlib.metadata.version("gflow-cli"))'] if version else [*entry, *arguments])
+        env = self.environment()
+        env.pop('MONEY_ATLAS_FLOW_REQUEST_ID', None)
+        if generation:
+            if not re.fullmatch(r'[a-f0-9]{64}', quote_identity or ''):
+                raise FlowFailure('Missing durable quote request identity; nothing submitted.')
+            env['MONEY_ATLAS_FLOW_REQUEST_ID'] = quote_identity
+        return self.run_process(command, cwd=self.home, env=env, capture_output=True,
                                 text=True, encoding='utf-8', errors='replace', timeout=timeout,
                                 creationflags=subprocess.CREATE_NO_WINDOW if os.name == 'nt' else 0)
 
@@ -73,6 +81,11 @@ class GflowCLIProvider:
         result = self.invoke([], version=True)
         if result.returncode or result.stdout.strip() != VERSION:
             raise FlowFailure('Expected isolated gflow-cli '+VERSION+'; dependencies were not changed automatically.')
+        check = self.invoke(['--money-atlas-guard-check'], guard_check=True)
+        try: proof = json.loads(check.stdout)
+        except ValueError: proof = {}
+        if check.returncode or proof != {'guard': 1, 'version': VERSION}:
+            raise FlowFailure('Pinned zero-credit image guard is unavailable/incompatible; generation refused.')
         self.verified = True
 
     def health(self):
@@ -91,7 +104,7 @@ class GflowCLIProvider:
         status = self.invoke(['auth', 'status', '--profile', self.profile])
         return dict(provider='gflow-cli', version=VERSION, authenticated=status.returncode == 0,
                     authentication_exit_code=status.returncode, generation_enabled=bool(self.options.get('generation_enabled', False)),
-                    live_compatibility='unverified', transport='ui_automation', browser='headed/playwright',
+                    live_compatibility='unverified', transport='ui_automation', browser='headed/playwright', zero_credit_guard=True,
                     capabilities=capabilities, message='Authentication verified; image generation remains untested.' if status.returncode == 0 else 'No verified session in the isolated profile. Sign in manually; no existing profile was copied.')
 
     def generation_gate(self):
@@ -128,7 +141,7 @@ class GflowCLIProvider:
         self.generation_gate()
         return dict(status='ready_for_confirmation', provider='gflow-cli', version=VERSION, references_attached=len(request.references),
                     model='Nano Banana 2.1', ratio='16:9', composer_verified=False,
-                    message='Local inputs/auth checked. CLI enforces the zero-credit cap during the actual command; no composer or generation was opened.')
+                    message='Local inputs/auth checked. The pinned Direct Image guard must read a fresh zero-credit UI quote before every submit; no composer or generation was opened.')
 
     def generate(self, request):
         self.generation_gate(); self.verify()
@@ -145,13 +158,22 @@ class GflowCLIProvider:
             intent = dict(status='submitting', scene_id=request.scene_id, request_sha256=self.identity(request), created=time.time(), provider='gflow-cli', version=VERSION)
             atomic(file, intent)  # OS/thread-safe checkpoint before starting a blocking CLI.
             try:
-                process = self.invoke(self.arguments(request), timeout=600)
+                process = self.invoke(self.arguments(request), timeout=600, quote_identity=self.identity(request))
+                proofs = []
+                for line in process.stderr.splitlines():
+                    if line.startswith('MA_FLOW_ZERO_QUOTE '):
+                        try: proofs.append(json.loads(line[len('MA_FLOW_ZERO_QUOTE '):]))
+                        except ValueError: pass
+                if proofs:
+                    intent['quote_evidence'] = proofs
                 try: body = json.loads(process.stdout)
                 except ValueError: raise FlowFailure('NEEDS_REVIEW: gflow returned no valid JSON result; the request will not be repeated.') from None
                 if process.returncode or body.get('status') != 'ok':
                     failure = classify_error(body, process.returncode)
                     intent.update(status='stopped', failure=failure); atomic(file, intent)
                     raise FlowFailure(failure['code']+': '+failure['title']+' — '+failure['detail']+'; next action: '+str(failure['next_action'])+'. No automatic retry.')
+                if len(proofs) != 1 or proofs[0].get('request_id') != self.identity(request) or proofs[0].get('quoted_credits') != 0 or not isinstance(proofs[0].get('checked_at'), (int,float)) or not intent['created']-1 <= proofs[0]['checked_at'] <= time.time():
+                    raise FlowFailure('NEEDS_REVIEW: no unique fresh zero-credit quote receipt; do not resubmit this request.')
                 images = body.get('images', [])
                 if len(images) != 1 or body.get('count') != 1 or body.get('missing_media_ids'):
                     raise FlowFailure('NEEDS_REVIEW: gflow did not return exactly one fully downloaded image.')
@@ -165,7 +187,8 @@ class GflowCLIProvider:
                 if body.get('route') not in {None, 'ui_automation', 'ui'} or body.get('retried'):
                     raise FlowFailure('NEEDS_REVIEW: unexpected transport/retry reported; no further images will be submitted.')
                 result = dict(status='completed', files=[str(target)], media_ids=[item['media_name']], job_id=file.stem,
-                              references_attached=len(request.references), model='Nano Banana 2.1', ratio='16:9', provider='gflow-cli', version=VERSION)
+                              references_attached=len(request.references), model='Nano Banana 2.1', ratio='16:9', provider='gflow-cli', version=VERSION,
+                              quote=proofs[0])
                 intent.update(status='completed', result=result, source_sha256=digest(target)); atomic(file, intent)
                 return result
             except BaseException:
