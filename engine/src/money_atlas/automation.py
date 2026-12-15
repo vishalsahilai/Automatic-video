@@ -57,6 +57,9 @@ class VideoWorkflow:
         if not state:
             raise ValueError('This is not a title-and-script video project.')
         view={k:state.get(k) for k in ('id','title','status','stage','progress','error','approved','notification','images_completed','images_total','updated','active_ai','api_usage','gemini_keys','gemini_interruption','gemini_retry')}
+        if state.get('manual_images_enabled') or (self.folder/'manual-images.json').is_file():
+            from .manual_images import ManualImages
+            view['manual_images']=ManualImages(self.root).status()
         view['active']=False
         try:
             with exclusive(self.lock):
@@ -118,6 +121,7 @@ class VideoWorkflow:
                 if not Path(state['final']).is_file() or not Path(state['editable']).is_file():
                     raise ValueError('Completed video/project is missing; restore it instead of automatically regenerating it.')
                 return self.status()
+            if (self.folder/'manual-images.json').is_file():state['manual_images_enabled']=True
             saved=self.store.load();prefs=dict(saved);prefs.update(state['preferences'])
             # Creative project inputs stay frozen; unfinished AI requests use current saved configuration.
             for key in ('provider','openai_model','qwen_model','qwen_base_url','openai_key','qwen_key','gemini_model','gemini_pause_slack_enabled',*[f'gemini_key_{n}' for n in range(1,7)]):
@@ -139,44 +143,66 @@ class VideoWorkflow:
                 if hashlib.sha256(script.encode()).hexdigest()!=state['script_sha256']:raise ValueError('The original script changed; create a new project to preserve existing checkpoints.')
                 if prefs.get('character_reference') and digest(Path(prefs['character_reference']))!=state['reference_sha256']:raise ValueError('Character reference changed; restore its saved copy.')
                 settings=self.settings(prefs)
-                from .flow.configuration import selected_config
-                flow_options=selected_config(self.engine,prefs,self.root)
-                if not flow_options:raise ValueError('Local Google Flow runtime is not configured.')
-                if not re.fullmatch(r'https://flow\.google\.com/project/[A-Za-z0-9-]+',prefs['flow_project_url']):
-                    raise ValueError('Configure the Google Flow project URL before starting billable planning.')
-                if self.provider_factory is make_provider and flow_options.get('provider')!='gflow-cli':
-                    raise ValueError('LEGACY_PROVIDER_RETIRED: Historical batch/checkpoints preserved. Review uncertain jobs; no planning or image resubmission was started.')
-                if flow_options.get('provider')=='gflow-cli' and self.provider_factory is make_provider:
-                    from .flow.gflow_cli import GflowCLIProvider
-                    preflight=self.folder/'gflow-config.json';atomic(preflight,flow_options)
-                    check=GflowCLIProvider(preflight,self.root);check.verify();check.generation_gate()
-                    if not check.health()['authenticated']:raise ValueError('Sign in to the isolated gflow profile before starting billable planning.')
-                stage('Planning scenes',2)
-                api=self.planner_factory(prefs)
-                def usage_event(summary):state['api_usage']=summary;self.save(state)
-                if isinstance(api,PlannerAPI):api.usage_event=usage_event
-                if hasattr(api,'keys'):
-                    def key_event(status):
-                        state['gemini_keys']=status;state['active_ai']['active_key']=status['active_key'];self.save(state)
-                    api.key_event=key_event
-                    def retry_event(info):
-                        if info and info['status']=='waiting':self.check()
-                        state['gemini_retry']=info;self.save(state)
-                    api.retry_event=retry_event
-                    key_event(api.keys.public())
-                planner=ScriptPlanner(api,self.folder/'planning',event=lambda name:stage(name,5),check=self.check)
-                lines,prompts=planner.plan(script,state['title'])
+                manual=bool(state.get('manual_images_enabled'))
+                if not manual:
+                    from .flow.configuration import selected_config
+                    flow_options=selected_config(self.engine,prefs,self.root)
+                    if not flow_options:raise ValueError('Local Google Flow runtime is not configured.')
+                    if not re.fullmatch(r'https://flow\.google\.com/project/[A-Za-z0-9-]+',prefs['flow_project_url']):
+                        raise ValueError('Configure the Google Flow project URL before starting billable planning.')
+                    if self.provider_factory is make_provider and flow_options.get('provider')!='gflow-cli':
+                        raise ValueError('LEGACY_PROVIDER_RETIRED: Historical batch/checkpoints preserved. Review uncertain jobs; no planning or image resubmission was started.')
+                    if flow_options.get('provider')=='gflow-cli' and self.provider_factory is make_provider:
+                        from .flow.gflow_cli import GflowCLIProvider
+                        preflight=self.folder/'gflow-config.json';atomic(preflight,flow_options)
+                        check=GflowCLIProvider(preflight,self.root);check.verify();check.generation_gate()
+                        if not check.health()['authenticated']:raise ValueError('Sign in to the isolated gflow profile before starting billable planning.')
+                planned=None
+                if manual and (self.folder/'planning/segments.json').exists() and (self.folder/'planning/prompts.json').exists():
+                    from .manual_images import cached_plan
+                    planned=cached_plan(self.root)
+                    stage('Reusing saved scenes and prompts',8)
+                if planned is None:
+                    stage('Planning scenes',2)
+                    api=self.planner_factory(prefs)
+                    def usage_event(summary):state['api_usage']=summary;self.save(state)
+                    if isinstance(api,PlannerAPI):api.usage_event=usage_event
+                    if hasattr(api,'keys'):
+                        def key_event(status):
+                            state['gemini_keys']=status;state['active_ai']['active_key']=status['active_key'];self.save(state)
+                        api.key_event=key_event
+                        def retry_event(info):
+                            if info and info['status']=='waiting':self.check()
+                            state['gemini_retry']=info;self.save(state)
+                        api.retry_event=retry_event
+                        key_event(api.keys.public())
+                    planner=ScriptPlanner(api,self.folder/'planning',event=lambda name:stage(name,5),check=self.check)
+                    lines,prompts=planner.plan(script,state['title'])
+                else:lines,prompts=planned
                 # Narration reads the untouched script; captions only normalize display whitespace.
-                (self.root/'input/lines.txt').write_text('\n'.join(f'LINE {i:03d}: "{row["text"]}"' for i,row in enumerate(lines,1)),encoding='utf8')
-                stage('Generating scene images',10)
-                config=self.folder/'flow-provider.json';atomic(config,flow_options)
-                def image_event(info):
-                    state.update(images_completed=info['completed'],images_total=info['total'],progress=max(state.get('progress',0),10+35*info['completed']/max(1,info['total'])))
-                    self.save(state)
-                batch=FlowBatch(self.root,ffmpeg=settings.ffmpeg,ffprobe=settings.ffprobe,event=image_event)
-                batch.configure(prompts,[prefs['character_reference']] if prefs.get('character_reference') else [],prefs['flow_project_url'],self.root/'input/images')
-                image_result=batch.run(self.provider_factory(config,self.root))
-                if image_result['status']!='completed':raise WorkflowStopped('cancel' if image_result['status']=='canceled' else 'pause')
+                line_text='\n'.join(f'LINE {i:03d}: "{row["text"]}"' for i,row in enumerate(lines,1))
+                line_file=self.root/'input/lines.txt'
+                if line_file.exists():
+                    if line_file.read_text(encoding='utf8')!=line_text:raise ValueError('Saved caption lines differ; existing work was preserved.')
+                else:line_file.write_text(line_text,encoding='utf8')
+                if manual:
+                    from .manual_images import ManualImages
+                    assets=ManualImages(self.root).recover()
+                    state.update(images_completed=assets['completed'],images_total=assets['total'])
+                    if not assets['ready']:
+                        state.update(status='awaiting_images',stage='Import numbered images to continue',error=None)
+                        self.save(state);return self.status()
+                    stage('Using imported local images',45)
+                else:
+                    stage('Generating scene images',10)
+                    config=self.folder/'flow-provider.json';atomic(config,flow_options)
+                    def image_event(info):
+                        state.update(images_completed=info['completed'],images_total=info['total'],progress=max(state.get('progress',0),10+35*info['completed']/max(1,info['total'])))
+                        self.save(state)
+                    batch=FlowBatch(self.root,ffmpeg=settings.ffmpeg,ffprobe=settings.ffprobe,event=image_event)
+                    batch.configure(prompts,[prefs['character_reference']] if prefs.get('character_reference') else [],prefs['flow_project_url'],self.root/'input/images')
+                    image_result=batch.run(self.provider_factory(config,self.root))
+                    if image_result['status']!='completed':raise WorkflowStopped('cancel' if image_result['status']=='canceled' else 'pause')
                 self.check();stage('Narration and synchronization',48)
                 from .pipeline import Pipeline
                 factory=self.pipeline_factory or Pipeline
@@ -193,7 +219,9 @@ class VideoWorkflow:
                                 raise ValueError('Alignment coverage is below the safety threshold; rendering stopped for review.')
                         self.check();return result
                     setattr(pipeline,method,wrapped)
-                final=pipeline.run(force=False,captions=True,skip_upload=True)
+                cached_audio=getattr(getattr(pipeline,'paths',None),'tts_audio',None)
+                reuse_audio=bool(getattr(getattr(pipeline,'settings',None),'tts_enabled',False) and cached_audio and cached_audio.is_file())
+                final=pipeline.run(force=False,captions=True,skip_upload=True,**({'skip_narration':True} if reuse_audio else {}))
                 stage('Exporting Modern CapRocket project',95)
                 from .caprocket_export import export_caprocket,export_caprocket_modern
                 export_caprocket(self.root,width=settings.width,height=settings.height,modes=('images',),settings=settings)

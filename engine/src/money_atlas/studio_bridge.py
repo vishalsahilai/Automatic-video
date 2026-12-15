@@ -58,7 +58,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["list", "generate", "editable", "modern", "create", "logs",
                                            "flow-defaults", "flow-configure", "flow-status", "flow-prepare", "flow-run", "flow-control",
-                                           "settings-get", "settings-save", "settings-test", "gflow-health", "gflow-login", "gflow-updates", "auto-create", "auto-run", "auto-retry", "auto-status", "auto-control", "auto-approve"])
+                                           "settings-get", "settings-save", "settings-test", "gflow-health", "gflow-login", "gflow-updates", "auto-manual-enable", "auto-manual-import", "auto-prompts", "auto-create", "auto-run", "auto-retry", "auto-status", "auto-control", "auto-approve"])
     parser.add_argument("project_id", nargs="?")
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
@@ -125,7 +125,17 @@ def main():
         if auto:
             from .automation import VideoWorkflow
             workflow=VideoWorkflow(root,Path.cwd(),settings,store,event=lambda state:emit('automation',**state))
-            if args.action=='auto-status':result=workflow.status()
+            if args.action in {'auto-manual-enable','auto-manual-import'}:
+                from .manual_images import ManualImages
+                assets=ManualImages(root)
+                if args.action=='auto-manual-enable':assets.enable()
+                else:assets.import_files(json.load(sys.stdin)['files'])
+                result=workflow.status()
+            elif args.action=='auto-prompts':
+                from .manual_images import cached_plan
+                _,prompts=cached_plan(root)
+                emit('result',prompts='\n\n'.join(row['scene_id']+': '+row['prompt'] for row in prompts));return
+            elif args.action=='auto-status':result=workflow.status()
             elif args.action=='auto-retry':
                 payload=json.load(sys.stdin);workflow.retry_request(payload['request_id'],payload.get('acknowledge_duplicate_charge'));result=workflow.status()
             elif args.action=='auto-control':result=workflow.control(json.load(sys.stdin)['action'])

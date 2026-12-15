@@ -1,4 +1,4 @@
-const fs=require('fs'),path=require('path'),assert=require('assert'),{spawn}=require('child_process');
+const fs=require('fs'),path=require('path'),assert=require('assert'),crypto=require('crypto'),{spawn,execFileSync}=require('child_process');
 const root=path.resolve(__dirname,'..'),bundle=process.env.MONEY_ATLAS_TEST_BUNDLE||path.join(root,'studio/release/MoneyAtlasStudio-Standalone');
 const CDP=require(path.join(bundle,'resources/app/electron/cdp-client.cjs'));
 const out=path.join(root,'test-results','gflow-standalone-'+Date.now());fs.mkdirSync(out,{recursive:true});
@@ -27,6 +27,39 @@ let main,renderer,child;
  let error='';try{await renderer.evaluate(`window.api.autoRun(${JSON.stringify(id)})`,{timeout:60000});}catch(e){error=e.message;}
  assert.match(error,/POLICY_BLOCKED.*disabled/);const p=path.join(env.MONEY_ATLAS_WORKSPACE,id);assert.equal(fs.readFileSync(path.join(p,'input/script.txt'),'utf8'),'Exact saved source words. Another sentence.');assert(!fs.existsSync(path.join(p,'automation/planning')));assert(!fs.existsSync(path.join(p,'flow/gflow-jobs')));
  assert(!fs.readFileSync(env.MONEY_ATLAS_SETTINGS_PATH).includes(Buffer.from('offline-test-not-a-real-key')));
- result.optionalCharacter=true;result.generationBlockedBeforePlanning=true;result.generationRequests=0;result.aiRequests=0;result.encryptedSettings=true;result.noCodexEnvironment=true;result.ok=true;
+ result.optionalCharacter=true;result.generationBlockedBeforePlanning=true;result.generationRequests=0;result.aiRequests=0;result.encryptedSettings=true;result.noCodexEnvironment=true;
+ if(process.env.MONEY_ATLAS_TEST_MANUAL==='1'){
+  assert(await renderer.evaluate('!!window.api.manualImagesImport && !!window.api.manualImagesEnable'));
+  await renderer.evaluate(`window.api.settingsSave({width:320,height:180,slack_enabled:false})`);
+  const script=fs.readFileSync('C:/Users/sahil/MoneyAtlasTests/accept-20261213-134228/workspace/FLOW_COMPAT/input/script.txt','utf8');
+  const made=await renderer.evaluate(`window.api.autoCreate(${JSON.stringify({title:'Manual acceptance',script,character_reference:''})})`);const videoId=made.project.id,project=made.project.root;
+  const engine=path.join(bundle,'resources/engine');
+  const fixture=JSON.parse(execFileSync(path.join(engine,'runtime/python.exe'),['-B','-X','utf8',path.join(root,'scripts/make_manual_test_fixture.py'),'--engine',engine,'--project',project,'--output',path.join(out,'numbered-assets')],{env:{...env,PYTHONPATH:path.join(engine,'src')},encoding:'utf8',windowsHide:true}));
+  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Close Settings').click()`);
+  await main.evaluate(`process.mainModule.require('electron').BrowserWindow.getAllWindows()[0].webContents.send('studio:requested',${JSON.stringify({projectId:videoId,generate:false})});true`);
+  await wait(()=>renderer.evaluate(`!!document.querySelector('[aria-label="Manual image import"]') && document.querySelector('h1').textContent==='Manual acceptance'`));
+  await main.evaluate(`process.mainModule.require('electron').dialog.showOpenDialog=async()=>({canceled:false,filePaths:${JSON.stringify(fixture.files)}});true`);
+  await wait(()=>renderer.evaluate(`Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Import Numbered Images'&&!b.disabled)`));
+  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Import Numbered Images'&&!b.disabled).click()`);
+  await wait(async()=>{const s=await renderer.evaluate(`window.api.autoStatus(${JSON.stringify(videoId)})`);return s.automation.manual_images?.ready;},120000);
+  const hash=file=>crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+  for(const [name,sha] of Object.entries(fixture.cached_planning))assert.equal(hash(path.join(project,name)),sha);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(project,'flow/mcp-state/jobs/uncertain.json'),'utf8')).phase,'sent');
+  await wait(()=>renderer.evaluate(`Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Resume Video'&&!b.disabled)`));
+  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Resume Video'&&!b.disabled).click()`);
+  await wait(async()=>{const s=await renderer.evaluate(`window.api.autoStatus(${JSON.stringify(videoId)})`);if(s.automation.status==='blocked')throw Error(s.automation.error);return s.automation.status==='awaiting_review';},300000);
+  const state=JSON.parse(fs.readFileSync(path.join(project,'automation/job.json'),'utf8')),native=JSON.parse(fs.readFileSync(state.editable,'utf8'));assert.equal(native.videoClips.length,3);assert.equal(native.textClips.length,3);assert.equal(native.audioClips.length,1);
+  assert.equal(hash(path.join(project,'tts/narration.wav')),fixture.audio_sha256);for(const [name,sha] of Object.entries(fixture.cached_planning))assert.equal(hash(path.join(project,name)),sha);
+  await wait(()=>renderer.evaluate(`!!document.querySelector('.studio-final') && document.querySelector('.studio-final').readyState>=1`));
+  await renderer.evaluate(`document.querySelector('.studio-final').play()`);await wait(()=>renderer.evaluate(`document.querySelector('.studio-final').currentTime>0.2`));await renderer.evaluate(`document.querySelector('.studio-final').pause()`);
+  await wait(()=>renderer.evaluate(`Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Approve Video'&&!b.disabled)`));
+  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Approve Video'&&!b.disabled).click()`);
+  await wait(()=>renderer.evaluate(`Array.from(document.querySelectorAll('button')).some(b=>b.textContent==='Save Approved MP4'&&!b.disabled)`));
+  const saved=path.join(out,'approved-manual.mp4');await main.evaluate(`process.mainModule.require('electron').dialog.showSaveDialog=async()=>({canceled:false,filePath:${JSON.stringify(saved)}});true`);
+  await renderer.evaluate(`Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='Save Approved MP4'&&!b.disabled).click()`);await wait(()=>fs.existsSync(saved));assert.equal(hash(saved),hash(state.final));
+  const skip=await renderer.evaluate(`window.api.autoRun(${JSON.stringify(videoId)})`);assert.equal(skip.automation.status,'approved');assert.equal(hash(state.final),state.final_sha256);
+  result.manualImages={ok:true,project,final:state.final,editable:state.editable,saved,previewPlayed:true,approvalSaved:true,cachedPlanningUnchanged:true,cachedNarrationUnchanged:true,historicalJobPreserved:true,completedVideoSkipped:true};
+ }
+ result.ok=true;
 }catch(e){result.ok=false;result.error=e.message;process.exitCode=1;if(renderer){try{result.visibleText=await renderer.evaluate('document.body.innerText.slice(0,2500)');result.settingsProbe=await renderer.evaluate('window.api.settingsGet()');}catch(probe){result.probeError=probe.message;}}}
 finally{if(main){try{await main.evaluate(`setTimeout(()=>process.mainModule.require('electron').app.quit(),100);true`,{awaitPromise:false});}catch{}}fs.writeFileSync(path.join(out,'result.json'),JSON.stringify(result,null,2));fs.writeFileSync(path.join(root,'test-results/latest-gflow-standalone.txt'),out);console.log(JSON.stringify({out,...result}));renderer?.close();main?.close();if(child){child.stderr.destroy();child.unref();}}})();

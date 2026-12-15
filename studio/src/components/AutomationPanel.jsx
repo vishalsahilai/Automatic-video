@@ -38,10 +38,21 @@ export default function AutomationPanel({project,busy,onBusyChange,onCreated,onR
    <label>Complete script<textarea aria-label="Complete script" rows={12} value={script} disabled={busy||pending||!referenceLoaded} onChange={e=>setScript(e.target.value)} placeholder="Paste the complete approved narration script. Its wording will be preserved." /></label>
    <p>Uses your configured AI API, Google Flow reference, Deepgram narration and local rendering. Configure Settings once before generating.</p>
    <button className="primary" aria-label="Generate Video from title and script" disabled={busy||pending||!title.trim()||!script.trim()||!referenceLoaded} onClick={()=>action(async()=>{const result=await window.api.autoCreate({title,script,character_reference:reference});await onCreated(result.project.id);await run(result.project.id);})}>Generate Video</button>
+   <button disabled={busy||pending||!title.trim()||!script.trim()||!referenceLoaded} onClick={()=>action(async()=>{const result=await window.api.autoCreate({title,script,character_reference:reference});await window.api.manualImagesEnable(result.project.id);await onCreated(result.project.id);await run(result.project.id);})}>Plan with AI, then Import Images</button>
+   <small>Manual-image planning uses your configured AI API for unfinished planning only. It does not call Google Flow. You can import images before narration and rendering continue.</small>
   </>}
   {id&&<>
    <progress aria-label="Automatic production progress" max={100} value={state?.progress||0}/>
    <p className="automation-status" role="status">{state?.stage||'Loading checkpoint…'} · {state?.status||''}{state?.images_total?` · ${state.images_completed||0}/${state.images_total} images`:''}</p>
+   <section aria-label="Manual image import">
+    <h3>Use local images instead of automated Flow</h3>
+    <p>Name images L001.png, 001.jpg, 002.webp, etc. Numbers map to the saved scene prompts; existing different images are never overwritten.</p>
+    {state?.manual_images&&<p role="status">Imported {state.manual_images.completed}/{state.manual_images.total} · {state.manual_images.message}{state.manual_images.missing?.length>0?` Missing: ${state.manual_images.missing.slice(0,20).join(', ')}${state.manual_images.missing.length>20?'…':''}`:''}</p>}
+    <button disabled={busy||active||['awaiting_review','approved'].includes(state?.status)} onClick={()=>action(async()=>{const r=await window.api.manualImagesImport(id);if(!r.canceled){setState(r.automation);await onRefresh();}})}>Import Numbered Images</button>
+    <button disabled={busy||active} onClick={()=>action(()=>window.api.exportImagePrompts(id))}>Export Saved Image Prompts</button>
+    <button disabled={busy||active||state?.manual_images?.enabled||['awaiting_review','approved'].includes(state?.status)} onClick={()=>action(async()=>{const r=await window.api.manualImagesEnable(id);setState(r.automation);})}>Use Manual Images / Skip Flow</button>
+    <small>Resume Video reuses saved planning and imported images. Historical Flow jobs remain preserved and are not retried. Missing narration may require your configured Deepgram API.</small>
+   </section>
    {state?.active_ai&&<p aria-label="Active AI provider">AI for this run: {state.active_ai.provider} · {state.active_ai.model} · {state.active_ai.base_url}{state.active_ai.active_key?` · API Key ${state.active_ai.active_key}`:''}</p>}
    {state?.gemini_interruption&&<p role="status">Gemini paused: {state.gemini_interruption.reason}{state.gemini_interruption.next_retry?` · Next eligibility: ${new Date(state.gemini_interruption.next_retry*1000).toLocaleString()}`:''}</p>}
    {state?.gemini_retry&&<p aria-label="Gemini retry countdown" role="status">{state.gemini_retry.status==='waiting'?`Gemini retry ${state.gemini_retry.attempt}/3 in ${Math.max(0,Math.ceil(state.gemini_retry.next_retry_at-now/1000))} seconds`:state.gemini_retry.status==='retrying'?`Sending Gemini retry ${state.gemini_retry.attempt}/3`:'Gemini automatic retries exhausted. Use Retry Request after review.'}</p>}

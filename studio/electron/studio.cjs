@@ -64,6 +64,21 @@ module.exports = function registerStudio({ ipcMain, dialog, shell, win, initialA
     return bridge('auto-create',null,false,payload);
   });
   ipcMain.handle('studio:autoStatus',(_e,id)=>bridge('auto-status',id));
+  ipcMain.handle('studio:manualImagesEnable',(_e,id)=>{
+    if(running||flowRunning)throw new Error('Wait for the active operation before selecting local images.');
+    return bridge('auto-manual-enable',id);
+  });
+  ipcMain.handle('studio:manualImagesImport',async(_e,id,files)=>{
+    if(running||flowRunning)throw new Error('Wait for the active operation before importing images.');
+    if(!files){const selected=await dialog.showOpenDialog(win(),{title:'Import numbered scene images (L001 or 001)',properties:['openFile','multiSelections'],filters:[{name:'Scene images',extensions:['png','jpg','jpeg','webp']}]});if(selected.canceled)return {canceled:true};files=selected.filePaths;}
+    if(running||flowRunning)throw new Error('Another operation started; try again after it finishes.');
+    running=true;try{return await bridge('auto-manual-import',id,false,{files});}finally{running=false;}
+  });
+  ipcMain.handle('studio:exportImagePrompts',async(_e,id)=>{
+    const result=await bridge('auto-prompts',id);
+    const selected=await dialog.showSaveDialog(win(),{title:'Save numbered image prompts',defaultPath:'image-prompts.txt',filters:[{name:'Text',extensions:['txt']}]});
+    if(selected.canceled)return {canceled:true};await fs.promises.writeFile(selected.filePath,result.prompts,{encoding:'utf8',flag:'wx'});return {file:selected.filePath};
+  });
   ipcMain.handle('studio:autoControl',(_e,id,action)=>bridge('auto-control',id,false,{action}));
   ipcMain.handle('studio:autoApprove',(_e,id)=>bridge('auto-approve',id));
   ipcMain.handle('studio:autoRetryRequest',async(_e,id,requestId)=>{
